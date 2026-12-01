@@ -1,0 +1,13 @@
+{
+  "source": "polymarket_gamma",
+  "markets": [
+    {"market_id": "7500225", "market_slug": "cs2-fal2-100t-2026-12-02", "outcomes": ["Team Falcons", "100 Thieves"], "team1_id": "hltv:11283", "team2_id": "hltv:8474"},
+    {"market_id": "7500660", "market_slug": "cs2-bb3-nemi1-2026-12-02", "outcomes": ["BetBoom Team", "Nemiga"], "team1_id": "hltv:12394", "team2_id": "hltv:7969"},
+    {"market_id": "7499713", "market_slug": "cs2-ts7-ast10-2026-12-02", "outcomes": ["Spirit", "Astralis"], "team1_id": "hltv:7020", "team2_id": "hltv:6665"},
+    {"market_id": "7499702", "market_slug": "cs2-mouz-fut-2026-12-01", "outcomes": ["MOUZ", "FUT Esports"], "team1_id": "hltv:4494", "team2_id": "hltv:13286"},
+    {"market_id": "7499691", "market_slug": "cs2-vit-g2-2026-12-01", "outcomes": ["Vitality", "G2"], "team1_id": "hltv:9565", "team2_id": "hltv:5995"},
+    {"market_id": "7504305", "market_slug": "cs2-lgc-navi-2026-12-02", "outcomes": ["Legacy", "Natus Vincere"], "team1_id": "hltv:12468", "team2_id": "hltv:4608"},
+    {"market_id": "7504316", "market_slug": "cs2-furia-nip-2026-12-02", "outcomes": ["FURIA", "NIP"], "team1_id": "hltv:8297", "team2_id": "hltv:4411"},
+    {"market_id": "7504327", "market_slug": "cs2-aur1-1win-2026-12-02", "outcomes": ["Aurora Gaming", "1WIN"], "team1_id": "hltv:11861", "team2_id": "hltv:10621"}
+  ]
+}

@@ -10,6 +10,10 @@
     "stage2": {
       "config": "stage2/stage.json",
       "result": "stage2/result.json"
+    },
+    "stage3": {
+      "config": "stage3/stage.json",
+      "result": "stage3/result.json"
     }
   }
 }

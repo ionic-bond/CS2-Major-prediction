@@ -287,21 +287,41 @@
       "kind": "matches",
       "source": "hltv",
       "month": "2026-11",
-      "rows": 584,
-      "bytes": 2138798,
+      "rows": 614,
+      "bytes": 2232352,
       "first_date": "2026-11-01",
-      "last_date": "2026-11-27",
-      "sha256": "2ddbc721a0bae8e434d9e2436d62cec7664a501b228a8439b0db5608c39a9928"
+      "last_date": "2026-11-30",
+      "sha256": "12d0d8d39b344ebdb858abb8c46ef7791067d8f9333f755a721a3e627cd0a937"
     },
     "hltv/2026-11/player_stats.jsonl": {
       "kind": "player_stats",
       "source": "hltv",
       "month": "2026-11",
-      "rows": 19109,
-      "bytes": 15292820,
+      "rows": 19859,
+      "bytes": 15895071,
       "first_date": "2026-11-01",
-      "last_date": "2026-11-27",
-      "sha256": "cfa246be0a7088a6beeec7154862ef6c0c20f54ec07956f2f3e482e58204ff40"
+      "last_date": "2026-11-30",
+      "sha256": "a6840fe1fd5cc84ef9a36727c9e8251cb2bd68e5ce6404ecdd4c93d4454ec354"
+    },
+    "hltv/2026-12/matches.jsonl": {
+      "kind": "matches",
+      "source": "hltv",
+      "month": "2026-12",
+      "rows": 3,
+      "bytes": 12428,
+      "first_date": "2026-12-01",
+      "last_date": "2026-12-01",
+      "sha256": "782dca37e15d17d5d74f128e750c3ff3ba301354e6544c457d9c6ef81dd13794"
+    },
+    "hltv/2026-12/player_stats.jsonl": {
+      "kind": "player_stats",
+      "source": "hltv",
+      "month": "2026-12",
+      "rows": 110,
+      "bytes": 88347,
+      "first_date": "2026-12-01",
+      "last_date": "2026-12-01",
+      "sha256": "821101d7d276b6523d840385ebd8f7b428f3b1ba382758bdf966090645ae8582"
     },
     "valve/2026-01/rankings.jsonl": {
       "kind": "rankings",
@@ -385,8 +405,8 @@
     }
   },
   "record_counts": {
-    "matches": 10882,
-    "player_stats": 351699,
+    "matches": 10915,
+    "player_stats": 352559,
     "rankings": 5544
   },
   "archive_count": 985

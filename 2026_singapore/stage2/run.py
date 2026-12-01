@@ -1,4 +1,4 @@
-"""Run the PGL Major Singapore 2026 Stage 2 prediction."""
+"""Run and render the later PGL Major Singapore 2026 forecasts."""
 
 from __future__ import annotations
 
@@ -32,15 +32,15 @@ def unit_float(value):
     return result
 
 
-def build_parser():
-    parser = argparse.ArgumentParser(prog="python -m 2026_singapore.stage2.run")
+def build_parser(stage_dir=STAGE_DIR, seed=20261128):
+    parser = argparse.ArgumentParser(prog=f"python -m 2026_singapore.{stage_dir.name}.run")
     parser.add_argument("--data-dir", type=Path, default=DEFAULT_DATA_DIR)
     commands = parser.add_subparsers(dest="command", required=True)
 
-    predict = commands.add_parser("predict-stage", help="simulate Stage 2 and search Pick'Em")
-    predict.add_argument("--stage-file", type=Path, default=STAGE_DIR / "stage.json")
+    predict = commands.add_parser("predict-stage", help="simulate the stage and search Pick'Em")
+    predict.add_argument("--stage-file", type=Path, default=stage_dir / "stage.json")
     predict.add_argument("--simulations", type=positive_int, default=100000)
-    predict.add_argument("--seed", type=int, default=20261128)
+    predict.add_argument("--seed", type=int, default=seed)
     predict.add_argument("--market-file", type=Path)
     predict.add_argument("--lambda-match", type=unit_float, default=0.25)
     predict.add_argument("--market-lock-at")
@@ -49,20 +49,20 @@ def build_parser():
     predict.add_argument("--validation-simulations", type=positive_int, default=0)
     predict.add_argument("--validation-seed", type=int)
     predict.add_argument("--workers", type=positive_int, default=1)
-    predict.add_argument("--output", type=Path, default=STAGE_DIR / "result.json")
+    predict.add_argument("--output", type=Path, default=stage_dir / "result.json")
 
     report = commands.add_parser("render-report", help="render README and the complete map matrix")
-    report.add_argument("--result-file", type=Path, default=STAGE_DIR / "result.json")
-    report.add_argument("--stage-file", type=Path, default=STAGE_DIR / "stage.json")
-    report.add_argument("--readme", type=Path, default=STAGE_DIR / "README.md")
-    report.add_argument("--matrix", type=Path, default=STAGE_DIR / "matrix_3d.md")
+    report.add_argument("--result-file", type=Path, default=stage_dir / "result.json")
+    report.add_argument("--stage-file", type=Path, default=stage_dir / "stage.json")
+    report.add_argument("--readme", type=Path, default=stage_dir / "README.md")
+    report.add_argument("--matrix", type=Path, default=stage_dir / "matrix_3d.md")
     return parser
 
 
-def main(argv=None):
-    args = build_parser().parse_args(argv)
+def main(argv=None, *, stage_dir=STAGE_DIR, seed=20261128, advancement_calibration=None):
+    args = build_parser(stage_dir, seed).parse_args(argv)
     report_payload = {
-        "stage": "2026_singapore_stage2", "command": args.command,
+        "stage": f"2026_singapore_{stage_dir.name}", "command": args.command,
         "started_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
     if args.command == "render-report":
@@ -79,7 +79,8 @@ def main(argv=None):
             lambda_match=args.lambda_match, market_lock_at=args.market_lock_at,
             candidate_k=args.candidate_k, search_simulations=args.search_simulations,
             validation_simulations=args.validation_simulations,
-            validation_seed=args.validation_seed, workers=args.workers)
+            validation_seed=args.validation_seed, workers=args.workers,
+            advancement_calibration=advancement_calibration)
         report_payload["manifest_sha256"] = dataset.manifest_sha256
         output = args.output.resolve()
         atomic_write(output, json_bytes(result))

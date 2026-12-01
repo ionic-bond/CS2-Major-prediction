@@ -1,4 +1,4 @@
-"""Render the Stage 2 results, matchup tables, and map matrix."""
+"""Render the later Singapore Swiss stages."""
 
 from __future__ import annotations
 
@@ -6,8 +6,20 @@ import json
 from pathlib import Path
 
 from ..stage1.report import (
-    _compact_matrix, _full_map_matrix, _map_strength_table, _pct, _veto_preference_table,
+    _full_map_matrix, _map_strength_table, _pct, _veto_preference_table,
 )
+
+
+def _series_matrix(matrix, teams, ids_by_name, series):
+    names = [team["name"] for team in teams]
+    ids = [ids_by_name[name] for name in names]
+    lines = ["| 队伍 | " + " | ".join(names) + " |",
+             "| :--- | " + " | ".join("---:" for _ in ids) + " |"]
+    for name, team_id in zip(names, ids):
+        opponents = matrix[team_id]["opponents"]
+        cells = ["-" if team_id == other_id else _pct(opponents[other_id][series]) for other_id in ids]
+        lines.append("| " + name + " | " + " | ".join(cells) + " |")
+    return "\n".join(lines)
 
 
 def render(result_path, stage_path, readme_path, matrix_path):
@@ -18,12 +30,26 @@ def render(result_path, stage_path, readme_path, matrix_path):
     by_strength = sorted(teams, key=lambda team: (-team["model_strength_index"], team["seed"]))
     ids_by_name = {team["name"]: team_id for team_id, team in by_id.items()}
     validated = result.get("validation", {}).get("recommendations", [])
-    inputs = result["previous_stage_training"]
+    training = result.get("major_stage_training", {"Stage 1": result["previous_stage_training"]})
+    training_text = "".join(
+        f"本届 {name} 的 {inputs['series']} 场、{inputs['maps']} 张图都纳入训练，"
+        f"其中 {inputs['maps_exempted_from_post_vrs_discount']} 张免除 VRS 截止后折扣。"
+        for name, inputs in training.items()
+    )
+    advances_to = stage.get("advances_to", " Stage 3")
+    best_of = stage.get("swiss_best_of", 1)
+    swiss_format = "，五轮均为 BO3" if best_of == 3 else ""
+    series_matrix = _series_matrix(result["core_matrix"], teams, ids_by_name, f"bo{best_of}")
+    matrix_note = "BO3 概率见结果 JSON，分地图概率见完整矩阵。" if best_of == 1 else "分地图概率见完整矩阵。"
+    format_source = f" · [PGL 赛制]({stage['sources']['format']})" if "format" in stage["sources"] else ""
     prior = result["model"]["global_strength"]["prior"]
     search = result["search"]
+    advancement_market = result.get("advancement_market")
+    opening_note = "单场盘口用于首轮。" if advancement_market else "盘口只用于首轮。"
     lines = [
         f"# {stage['stage']} Pick'Em", "",
-        f"{stage['starts_on']} 至 {stage['ends_on']}，16 队进行瑞士轮，8 队晋级 Stage 3。"
+        f"{stage['starts_on']} 至 {stage['ends_on']}，16 队进行瑞士轮{swiss_format}，"
+        f"8 队晋级{advances_to}。"
         "在 2 个 3–0、6 个 3–1/3–2、2 个 0–3 位置中至少猜中 5 个即通过。",
         "", "## 推荐组合", "",
         "候选按主模拟通过率排列。独立模拟重新估计每个固定组合的通过率。",
@@ -53,7 +79,7 @@ def render(result_path, stage_path, readme_path, matrix_path):
 
     lines += [
         "", "## 首轮对阵", "",
-        "概率从左侧队伍的视角读取。模型概率对赛前地图池和 BP 倾向取平均，盘口只用于首轮。",
+        "概率从左侧队伍的视角读取。模型概率对赛前地图池和 BP 倾向取平均，" + opening_note,
         "", "| 对阵 | 开赛时间 UTC | 数据模型 | 市场 | 融合 |",
         "| :--- | :--- | ---: | ---: | ---: |",
     ]
@@ -77,6 +103,26 @@ def render(result_path, stage_path, readme_path, matrix_path):
             f"{_pct(row['3-0'] + row['advance'])} | {_pct(row['0-3'])} |"
         )
 
+    if advancement_market:
+        lines += [
+            "", "## 冠军盘折算晋级", "",
+            f"取 `{advancement_market['snapshot_at']}` 的 16 队冠军盘口。"
+            f"各队夺冠的胜负比 `p/(1−p)` 乘同一倍数，使折算出的晋级概率之和为 8，再给这组概率 "
+            f"{_pct(advancement_market['weight'])} 的权重。以融合后的总晋级率为目标，"
+            "调整整条瑞士轮路径的权重。上一表展示校准后的各项战绩概率。",
+            "", "| 队伍 | 冠军盘 | 折算晋级率 | 校准前 | 校准后 |",
+            "| :--- | ---: | ---: | ---: | ---: |",
+        ]
+        for team in by_strength:
+            team_id = ids_by_name[team["name"]]
+            row = advancement_market["teams"][team_id]
+            marginal = result["marginals"][team_id]
+            lines.append(
+                f"| {team['name']} | {_pct(row['championship_probability'])} | {_pct(row['market_advancement'])} | "
+                f"{_pct(row['base_advancement'])} | {_pct(marginal['3-0'] + marginal['advance'])} |"
+            )
+        lines += ["", "[冠军盘口清单](championship_markets.json) · [冻结冠军报价](championship_history.json)"]
+
     lines += [
         "", "## 逐图模型强度", "",
         "每张图按对其余 15 队的单图胜率计算强度指数，50 对应平均对数几率为零。",
@@ -84,13 +130,12 @@ def render(result_path, stage_path, readme_path, matrix_path):
         "", "## 队伍 BP 偏好", "",
         "按时间和阵容重合度加权后，各列出占比最高的两张禁图和选图。",
         "", *_veto_preference_table(by_strength),
-        "", "## 队伍 BO1 胜率矩阵", "",
-        "行是预测胜方，列是对手。BO3 概率见结果 JSON，分地图概率见完整矩阵。",
-        "", _compact_matrix(result, teams),
+        "", f"## 队伍 BO{best_of} 胜率矩阵", "",
+        "行是预测胜方，列是对手。" + matrix_note,
+        "", series_matrix,
         "", "## 数据与运行", "",
         f"以 `{result['cutoff']}` 为赛前截止，拟合使用 {result['model']['examples']:,} 张地图。"
-        f"本届 Stage 1 的 {inputs['series']} 场、{inputs['maps']} 张图都纳入训练，"
-        f"其中 {inputs['maps_exempted_from_post_vrs_discount']} 张免除 VRS 截止后折扣。"
+        + training_text +
         f"全球 VRS 快照为 {prior['vrs_date']}，先验系数为 **{prior['strength']:g}**。",
         "", f"数据清单 SHA-256 为 `{result['manifest_sha256']}`。",
         "",
@@ -108,7 +153,8 @@ def render(result_path, stage_path, readme_path, matrix_path):
     lines += [
         "", "[模型与复跑命令](model.md) · [阶段配置](stage.json) · [冻结赔率](market_history.json) · "
         "[结果 JSON](result.json) · [完整地图矩阵](matrix_3d.md)",
-        "", f"[官方瑞士轮规则]({stage['sources']['seeding']}) · [首轮赛程]({stage['sources']['opening_matches']})",
+        "", f"[官方瑞士轮规则]({stage['sources']['seeding']}) · [首轮赛程]({stage['sources']['opening_matches']})"
+        + format_source,
     ]
     Path(readme_path).write_text("\n".join(lines) + "\n", encoding="utf-8")
 

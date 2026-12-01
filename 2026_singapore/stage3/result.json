@@ -1,0 +1,5129 @@
+{
+  "selection": [
+    {
+      "team_id": "hltv:4494",
+      "name": "MOUZ",
+      "slot": "3-0"
+    },
+    {
+      "team_id": "hltv:9565",
+      "name": "Vitality",
+      "slot": "3-0"
+    },
+    {
+      "team_id": "hltv:11283",
+      "name": "Falcons",
+      "slot": "advance"
+    },
+    {
+      "team_id": "hltv:11861",
+      "name": "Aurora",
+      "slot": "advance"
+    },
+    {
+      "team_id": "hltv:13286",
+      "name": "FUT",
+      "slot": "advance"
+    },
+    {
+      "team_id": "hltv:4608",
+      "name": "Natus Vincere",
+      "slot": "advance"
+    },
+    {
+      "team_id": "hltv:7020",
+      "name": "Spirit",
+      "slot": "advance"
+    },
+    {
+      "team_id": "hltv:8297",
+      "name": "FURIA",
+      "slot": "advance"
+    },
+    {
+      "team_id": "hltv:12468",
+      "name": "Legacy",
+      "slot": "0-3"
+    },
+    {
+      "team_id": "hltv:6665",
+      "name": "Astralis",
+      "slot": "0-3"
+    }
+  ],
+  "pass_probability": 0.3151339149541622,
+  "expected_correct": 3.844191273325512,
+  "recommendations": [
+    {
+      "selection": [
+        {
+          "team_id": "hltv:4494",
+          "name": "MOUZ",
+          "slot": "3-0"
+        },
+        {
+          "team_id": "hltv:9565",
+          "name": "Vitality",
+          "slot": "3-0"
+        },
+        {
+          "team_id": "hltv:11283",
+          "name": "Falcons",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:11861",
+          "name": "Aurora",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:13286",
+          "name": "FUT",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:4608",
+          "name": "Natus Vincere",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:7020",
+          "name": "Spirit",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:8297",
+          "name": "FURIA",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:12468",
+          "name": "Legacy",
+          "slot": "0-3"
+        },
+        {
+          "team_id": "hltv:6665",
+          "name": "Astralis",
+          "slot": "0-3"
+        }
+      ],
+      "pass_probability": 0.3151339149541622,
+      "expected_correct": 3.844191273325512
+    },
+    {
+      "selection": [
+        {
+          "team_id": "hltv:11861",
+          "name": "Aurora",
+          "slot": "3-0"
+        },
+        {
+          "team_id": "hltv:9565",
+          "name": "Vitality",
+          "slot": "3-0"
+        },
+        {
+          "team_id": "hltv:11283",
+          "name": "Falcons",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:13286",
+          "name": "FUT",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:4494",
+          "name": "MOUZ",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:4608",
+          "name": "Natus Vincere",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:7020",
+          "name": "Spirit",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:8297",
+          "name": "FURIA",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:12468",
+          "name": "Legacy",
+          "slot": "0-3"
+        },
+        {
+          "team_id": "hltv:6665",
+          "name": "Astralis",
+          "slot": "0-3"
+        }
+      ],
+      "pass_probability": 0.31334233483101404,
+      "expected_correct": 3.837738079654815
+    },
+    {
+      "selection": [
+        {
+          "team_id": "hltv:4494",
+          "name": "MOUZ",
+          "slot": "3-0"
+        },
+        {
+          "team_id": "hltv:9565",
+          "name": "Vitality",
+          "slot": "3-0"
+        },
+        {
+          "team_id": "hltv:11283",
+          "name": "Falcons",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:11861",
+          "name": "Aurora",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:13286",
+          "name": "FUT",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:4608",
+          "name": "Natus Vincere",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:7020",
+          "name": "Spirit",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:8297",
+          "name": "FURIA",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:10621",
+          "name": "1win",
+          "slot": "0-3"
+        },
+        {
+          "team_id": "hltv:12468",
+          "name": "Legacy",
+          "slot": "0-3"
+        }
+      ],
+      "pass_probability": 0.31254274698042595,
+      "expected_correct": 3.8312954426841257
+    },
+    {
+      "selection": [
+        {
+          "team_id": "hltv:11861",
+          "name": "Aurora",
+          "slot": "3-0"
+        },
+        {
+          "team_id": "hltv:9565",
+          "name": "Vitality",
+          "slot": "3-0"
+        },
+        {
+          "team_id": "hltv:11283",
+          "name": "Falcons",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:13286",
+          "name": "FUT",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:4494",
+          "name": "MOUZ",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:4608",
+          "name": "Natus Vincere",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:7020",
+          "name": "Spirit",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:8297",
+          "name": "FURIA",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:10621",
+          "name": "1win",
+          "slot": "0-3"
+        },
+        {
+          "team_id": "hltv:12468",
+          "name": "Legacy",
+          "slot": "0-3"
+        }
+      ],
+      "pass_probability": 0.31139494892068204,
+      "expected_correct": 3.824842249013515
+    },
+    {
+      "selection": [
+        {
+          "team_id": "hltv:4494",
+          "name": "MOUZ",
+          "slot": "3-0"
+        },
+        {
+          "team_id": "hltv:9565",
+          "name": "Vitality",
+          "slot": "3-0"
+        },
+        {
+          "team_id": "hltv:11283",
+          "name": "Falcons",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:11861",
+          "name": "Aurora",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:12394",
+          "name": "BETBOOM",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:13286",
+          "name": "FUT",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:7020",
+          "name": "Spirit",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:8297",
+          "name": "FURIA",
+          "slot": "advance"
+        },
+        {
+          "team_id": "hltv:12468",
+          "name": "Legacy",
+          "slot": "0-3"
+        },
+        {
+          "team_id": "hltv:6665",
+          "name": "Astralis",
+          "slot": "0-3"
+        }
+      ],
+      "pass_probability": 0.3058118252988353,
+      "expected_correct": 3.8063738239108837
+    }
+  ],
+  "marginals": {
+    "hltv:10621": {
+      "name": "1win",
+      "3-0": 0.03559457055845082,
+      "advance": 0.2232566121934056,
+      "0-3": 0.23232060384507994
+    },
+    "hltv:11283": {
+      "name": "Falcons",
+      "3-0": 0.16245082184426926,
+      "advance": 0.47094868602374274,
+      "0-3": 0.05767079327452184
+    },
+    "hltv:11861": {
+      "name": "Aurora",
+      "3-0": 0.16573151507669936,
+      "advance": 0.4101623308461592,
+      "0-3": 0.06400592433753756
+    },
+    "hltv:12394": {
+      "name": "BETBOOM",
+      "3-0": 0.09306006437250788,
+      "advance": 0.36483396553908704,
+      "0-3": 0.10522645393629261
+    },
+    "hltv:12468": {
+      "name": "Legacy",
+      "3-0": 0.03828495197858427,
+      "advance": 0.2135695122598035,
+      "0-3": 0.26975776646268995
+    },
+    "hltv:13286": {
+      "name": "FUT",
+      "3-0": 0.10358023130069709,
+      "advance": 0.4379757181321094,
+      "0-3": 0.1114565263109172
+    },
+    "hltv:4411": {
+      "name": "Ninjas in Pyjamas",
+      "3-0": 0.05592056067372188,
+      "advance": 0.2957726581226755,
+      "0-3": 0.1643494550278688
+    },
+    "hltv:4494": {
+      "name": "MOUZ",
+      "3-0": 0.28165661128612085,
+      "advance": 0.5196342333849335,
+      "0-3": 0.03010944038027986
+    },
+    "hltv:4608": {
+      "name": "Natus Vincere",
+      "3-0": 0.09245761237584042,
+      "advance": 0.40265141495387813,
+      "0-3": 0.10416455888852562
+    },
+    "hltv:5995": {
+      "name": "G2",
+      "3-0": 0.04747413797357292,
+      "advance": 0.3137343919422832,
+      "0-3": 0.1901779887688896
+    },
+    "hltv:6665": {
+      "name": "Astralis",
+      "3-0": 0.039682621542048865,
+      "advance": 0.2346614526986865,
+      "0-3": 0.24521643448638528
+    },
+    "hltv:7020": {
+      "name": "Spirit",
+      "3-0": 0.22107958096474464,
+      "advance": 0.4971241040932134,
+      "0-3": 0.0377132938341393
+    },
+    "hltv:7969": {
+      "name": "Nemiga",
+      "3-0": 0.08524997906235188,
+      "advance": 0.3560601976788417,
+      "0-3": 0.11563983446453076
+    },
+    "hltv:8297": {
+      "name": "FURIA",
+      "3-0": 0.18167413260883183,
+      "advance": 0.47676001073206975,
+      "0-3": 0.05333820931131176
+    },
+    "hltv:8474": {
+      "name": "100 Thieves",
+      "3-0": 0.04416441207229415,
+      "advance": 0.28516000456215057,
+      "0-3": 0.20058840875819442
+    },
+    "hltv:9565": {
+      "name": "Vitality",
+      "3-0": 0.3519381963093175,
+      "advance": 0.49769470683723516,
+      "0-3": 0.018264307912909408
+    }
+  },
+  "simulations": 500000,
+  "search": {
+    "candidate_k": 12,
+    "mode": "exact",
+    "global_optimum_proven": false,
+    "search_simulations": 100000,
+    "evaluation_simulations": 500000
+  },
+  "advancement_market": {
+    "source": "polymarket_championship",
+    "snapshot_at": "2026-12-01T18:00:00+00:00",
+    "weight": 0.25,
+    "weighted_effective_simulations": 451396.73351077695,
+    "teams": {
+      "hltv:10621": {
+        "championship_probability": 0.011,
+        "market_advancement": 0.25788273129275263,
+        "base_advancement": 0.259174,
+        "target_advancement": 0.2588511828231882
+      },
+      "hltv:11283": {
+        "championship_probability": 0.075,
+        "market_advancement": 0.7169720317072185,
+        "base_advancement": 0.605542,
+        "target_advancement": 0.6333995079268047
+      },
+      "hltv:11861": {
+        "championship_probability": 0.023,
+        "market_advancement": 0.4237993837742291,
+        "base_advancement": 0.626592,
+        "target_advancement": 0.5758938459435573
+      },
+      "hltv:12394": {
+        "championship_probability": 0.0185,
+        "market_advancement": 0.3706301196214358,
+        "base_advancement": 0.486982,
+        "target_advancement": 0.457894029905359
+      },
+      "hltv:12468": {
+        "championship_probability": 0.0115,
+        "market_advancement": 0.2665798568594154,
+        "base_advancement": 0.246946,
+        "target_advancement": 0.25185446421485386
+      },
+      "hltv:13286": {
+        "championship_probability": 0.046,
+        "market_advancement": 0.6010337975521548,
+        "base_advancement": 0.52173,
+        "target_advancement": 0.5415559493880387
+      },
+      "hltv:4411": {
+        "championship_probability": 0.0065,
+        "market_advancement": 0.1697168750409068,
+        "base_advancement": 0.412352,
+        "target_advancement": 0.3516932187602267
+      },
+      "hltv:4494": {
+        "championship_probability": 0.165,
+        "market_advancement": 0.8606033785849374,
+        "base_advancement": 0.78152,
+        "target_advancement": 0.8012908446462343
+      },
+      "hltv:4608": {
+        "championship_probability": 0.0655,
+        "market_advancement": 0.6865061092234723,
+        "base_advancement": 0.43131,
+        "target_advancement": 0.4951090273058681
+      },
+      "hltv:5995": {
+        "championship_probability": 0.0185,
+        "market_advancement": 0.3706301196214358,
+        "base_advancement": 0.358068,
+        "target_advancement": 0.36120852990535895
+      },
+      "hltv:6665": {
+        "championship_probability": 0.0055,
+        "market_advancement": 0.14733029694689256,
+        "base_advancement": 0.316682,
+        "target_advancement": 0.27434407423672313
+      },
+      "hltv:7020": {
+        "championship_probability": 0.145,
+        "market_advancement": 0.8412327402508948,
+        "base_advancement": 0.677194,
+        "target_advancement": 0.7182036850627236
+      },
+      "hltv:7969": {
+        "championship_probability": 0.009,
+        "market_advancement": 0.22102670700090477,
+        "base_advancement": 0.514738,
+        "target_advancement": 0.4413101767502262
+      },
+      "hltv:8297": {
+        "championship_probability": 0.135,
+        "market_advancement": 0.8298185733904988,
+        "base_advancement": 0.601306,
+        "target_advancement": 0.6584341433476246
+      },
+      "hltv:8474": {
+        "championship_probability": 0.014,
+        "market_advancement": 0.3072936665466883,
+        "base_advancement": 0.336668,
+        "target_advancement": 0.3293244166366721
+      },
+      "hltv:9565": {
+        "championship_probability": 0.295,
+        "market_advancement": 0.9289436125861539,
+        "base_advancement": 0.823196,
+        "target_advancement": 0.8496329031465384
+      }
+    }
+  },
+  "stage": "PGL Major Singapore 2026 Stage 3",
+  "cutoff": "2026-12-02T04:00:00Z",
+  "seed": 20261202,
+  "manifest_sha256": "72d7c57802081dcf00935a5107b7933ccf754359b184a767599ab279b0ee29ea",
+  "previous_stage_training": {
+    "event_id": "hltv:9304",
+    "series": 33,
+    "maps": 53,
+    "maps_exempted_from_post_vrs_discount": 53
+  },
+  "model": {
+    "examples": 24494,
+    "teams": 934,
+    "maps": {
+      "Dust2": 4753,
+      "Mirage": 4306,
+      "Train": 58,
+      "Nuke": 3695,
+      "Ancient": 3970,
+      "Inferno": 2981,
+      "Overpass": 1336,
+      "Anubis": 2094,
+      "Cobblestone": 1,
+      "Cache": 1300
+    },
+    "reference_date": "2026-12-02",
+    "state_mix": {
+      "recent": 0.4,
+      "long": 0.45,
+      "lan_major": 0.15
+    },
+    "metrics": {
+      "recent": {
+        "log_loss": 0.5976123417553959,
+        "brier": 0.20498473965178182,
+        "weight": 7531.021968984
+      },
+      "long": {
+        "log_loss": 0.5985260983073576,
+        "brier": 0.20538367538510072,
+        "weight": 18418.11652991368
+      },
+      "lan_major": {
+        "log_loss": 0.5842406619474148,
+        "brier": 0.19909053806896235,
+        "weight": 8463.706260591902
+      }
+    },
+    "global_strength": {
+      "examples": 24494,
+      "teams": 934,
+      "rosters": 2843,
+      "reference_date": "2026-12-02",
+      "state_mix": {
+        "recent": 0.4,
+        "long": 0.45,
+        "lan_major": 0.15
+      },
+      "epochs": 14,
+      "l2": 1.0,
+      "optimizer": "symmetric_pairwise_logistic_newton_cg",
+      "iterations": 4,
+      "roster_overlap_exponent": 1.5,
+      "weight_adjustment": {
+        "method": "opponent_adjusted_roster_graph_with_series_and_opponent_saturation",
+        "vrs_date": "2026-11-02",
+        "vrs_region": "global",
+        "matches": 10730,
+        "known_team_fraction": 0.8003184453335511,
+        "mean_series_factor": 0.5507902705935955,
+        "opponent_saturation_exponent": 0.5,
+        "unique_opponent_pairs": 7340,
+        "mean_opponent_pair_factor": 0.9009792193220914
+      },
+      "prior": {
+        "method": "roster_and_age_weighted_vrs_prior",
+        "vrs_date": "2026-11-02",
+        "vrs_region": "global",
+        "center_points": 849.5292553191489,
+        "logit_slope_per_1000_points": 2.201647016187749,
+        "calibration_examples": 16515,
+        "anchored_teams": 345,
+        "strength": 4.0
+      },
+      "score_min": -1.4278173285543454,
+      "score_max": 2.4785924674690984,
+      "score_uncertainty_min": 0.2082972768420485,
+      "score_uncertainty_max": 1.0
+    },
+    "scored_maps": 24494,
+    "round_score_weight": 0.5,
+    "roster_rating_scale": 1.0,
+    "residual_precision": {
+      "team_map": 4.0,
+      "style": 8.0
+    },
+    "residual_scale": {
+      "team_map": 0.2960113082029133,
+      "style": 0.2960113082029133
+    },
+    "population_sigma": 0.1,
+    "stability": {
+      "window_starts": [
+        "2026-09-30",
+        "2026-10-21",
+        "2026-11-11"
+      ],
+      "window_days": 21,
+      "series_pairs": 3941,
+      "population_form_variance": 0.06363899338184324,
+      "population_sigma": 0.1
+    },
+    "team_sigma_count": 259,
+    "team_sigma_min": 0.1,
+    "team_sigma_max": 0.11952606460359655,
+    "strength_uncertainty": true,
+    "strength_uncertainty_scale": 1.0
+  },
+  "map_pool": [
+    "Ancient",
+    "Anubis",
+    "Cache",
+    "Dust2",
+    "Inferno",
+    "Mirage",
+    "Nuke"
+  ],
+  "pairing_rule_version": "valve-major-swiss-2026",
+  "core_matrix": {
+    "hltv:4494": {
+      "name": "MOUZ",
+      "opponents": {
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.48193831688578875,
+          "bo3": 0.4747592762656495,
+          "maps": {
+            "Ancient": 0.4780445695060356,
+            "Anubis": 0.4978581947129969,
+            "Cache": 0.4753858904358643,
+            "Dust2": 0.4720913561934863,
+            "Inferno": 0.4790460800643067,
+            "Mirage": 0.49764242897328925,
+            "Nuke": 0.4897583407769152
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.5983699271271663,
+          "bo3": 0.6408410224091082,
+          "maps": {
+            "Ancient": 0.596834769254726,
+            "Anubis": 0.599931461055576,
+            "Cache": 0.5839878049202818,
+            "Dust2": 0.5852050153255436,
+            "Inferno": 0.586831254639898,
+            "Mirage": 0.6112147337959134,
+            "Nuke": 0.5940481600995272
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.5875376786703318,
+          "bo3": 0.6261945745359454,
+          "maps": {
+            "Ancient": 0.5798318043103553,
+            "Anubis": 0.5692269156902202,
+            "Cache": 0.5793824956097933,
+            "Dust2": 0.578510453488084,
+            "Inferno": 0.588472779274234,
+            "Mirage": 0.5915943664046039,
+            "Nuke": 0.5899096168967678
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.5677753209332064,
+          "bo3": 0.5972067000875333,
+          "maps": {
+            "Ancient": 0.5514982919810113,
+            "Anubis": 0.5603375696426711,
+            "Cache": 0.5678781388609538,
+            "Dust2": 0.5558207376601774,
+            "Inferno": 0.567275322504672,
+            "Mirage": 0.579136034651779,
+            "Nuke": 0.568361428095699
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.6314991314165262,
+          "bo3": 0.6890191203072229,
+          "maps": {
+            "Ancient": 0.6220171826130945,
+            "Anubis": 0.621796994066265,
+            "Cache": 0.6231096383619376,
+            "Dust2": 0.6230120116970089,
+            "Inferno": 0.6290744488636867,
+            "Mirage": 0.6376619232303509,
+            "Nuke": 0.6321509050899103
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.5923658617909573,
+          "bo3": 0.6334042699102587,
+          "maps": {
+            "Ancient": 0.5843337414383417,
+            "Anubis": 0.5824375514126132,
+            "Cache": 0.5841108182095137,
+            "Dust2": 0.5786030878546072,
+            "Inferno": 0.5897389496879176,
+            "Mirage": 0.6053023885825533,
+            "Nuke": 0.5928763282484114
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.722851354776134,
+          "bo3": 0.8118311810525581,
+          "maps": {
+            "Ancient": 0.723323449660587,
+            "Anubis": 0.7215317394244264,
+            "Cache": 0.713164727415617,
+            "Dust2": 0.7226601195057571,
+            "Inferno": 0.7226396671707437,
+            "Mirage": 0.7242129264218095,
+            "Nuke": 0.7265587831839168
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.6007350319253575,
+          "bo3": 0.6465520327877603,
+          "maps": {
+            "Ancient": 0.5887510530956445,
+            "Anubis": 0.597771877654693,
+            "Cache": 0.5748708077863567,
+            "Dust2": 0.6052936471235246,
+            "Inferno": 0.6018784780623831,
+            "Mirage": 0.6022579859558899,
+            "Nuke": 0.6120729957383559
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.6547098652464193,
+          "bo3": 0.725980432290313,
+          "maps": {
+            "Ancient": 0.6375732303148657,
+            "Anubis": 0.6598015344587654,
+            "Cache": 0.6578759857624092,
+            "Dust2": 0.65521451751496,
+            "Inferno": 0.6522848143615786,
+            "Mirage": 0.6633487016104244,
+            "Nuke": 0.6752977843334597
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.6413654436139035,
+          "bo3": 0.7083859944352348,
+          "maps": {
+            "Ancient": 0.6388569908940939,
+            "Anubis": 0.6433830130552003,
+            "Cache": 0.648086451866995,
+            "Dust2": 0.6500228493027986,
+            "Inferno": 0.6437631584240965,
+            "Mirage": 0.6469357308631738,
+            "Nuke": 0.6344006744004319
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.7026290254457935,
+          "bo3": 0.7887641271260275,
+          "maps": {
+            "Ancient": 0.7057846073630283,
+            "Anubis": 0.7074078634552046,
+            "Cache": 0.6940800447613077,
+            "Dust2": 0.7017746206908554,
+            "Inferno": 0.7067453716340237,
+            "Mirage": 0.7058914405635329,
+            "Nuke": 0.7128009547667659
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.677923574500296,
+          "bo3": 0.7575045962816478,
+          "maps": {
+            "Ancient": 0.6626108367212784,
+            "Anubis": 0.6835461333797725,
+            "Cache": 0.667870542214085,
+            "Dust2": 0.6800413442798402,
+            "Inferno": 0.6760859881935283,
+            "Mirage": 0.6961185617132217,
+            "Nuke": 0.6944044913660717
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.6070432345455952,
+          "bo3": 0.6538883443762742,
+          "maps": {
+            "Ancient": 0.5856299663268927,
+            "Anubis": 0.5978547878161987,
+            "Cache": 0.5970068429085431,
+            "Dust2": 0.5981926202728064,
+            "Inferno": 0.6036942492910241,
+            "Mirage": 0.6277291378461862,
+            "Nuke": 0.6051636407349759
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.6647400660263043,
+          "bo3": 0.7352649485037939,
+          "maps": {
+            "Ancient": 0.6531816256072317,
+            "Anubis": 0.663743195656629,
+            "Cache": 0.6523270998444461,
+            "Dust2": 0.6361204101558402,
+            "Inferno": 0.6672940631590306,
+            "Mirage": 0.6777560384758676,
+            "Nuke": 0.6836605000125023
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.6495286105230398,
+          "bo3": 0.7133769455757183,
+          "maps": {
+            "Ancient": 0.6371809986679604,
+            "Anubis": 0.6397497471821503,
+            "Cache": 0.6346565368081817,
+            "Dust2": 0.645161630638464,
+            "Inferno": 0.6467864320142922,
+            "Mirage": 0.6609342585408962,
+            "Nuke": 0.6460489528817993
+          }
+        }
+      }
+    },
+    "hltv:9565": {
+      "name": "Vitality",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.5180616831142113,
+          "bo3": 0.5252407237343505,
+          "maps": {
+            "Ancient": 0.5219554304939644,
+            "Anubis": 0.5021418052870031,
+            "Cache": 0.5246141095641357,
+            "Dust2": 0.5279086438065138,
+            "Inferno": 0.5209539199356932,
+            "Mirage": 0.5023575710267107,
+            "Nuke": 0.5102416592230847
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.6092076904993197,
+          "bo3": 0.6615980477217337,
+          "maps": {
+            "Ancient": 0.618233418239227,
+            "Anubis": 0.6028434442480443,
+            "Cache": 0.610166944829326,
+            "Dust2": 0.613896793534346,
+            "Inferno": 0.605707158752481,
+            "Mirage": 0.6118198863522955,
+            "Nuke": 0.6046373364145092
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.595980160901329,
+          "bo3": 0.643611006335356,
+          "maps": {
+            "Ancient": 0.6011782234841705,
+            "Anubis": 0.5702156450102563,
+            "Cache": 0.6032954101774458,
+            "Dust2": 0.6052698678257674,
+            "Inferno": 0.6079389174704307,
+            "Mirage": 0.5948533471822228,
+            "Nuke": 0.5990257675047729
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.5803700372495653,
+          "bo3": 0.6189485882888539,
+          "maps": {
+            "Ancient": 0.574946397156397,
+            "Anubis": 0.561044538014257,
+            "Cache": 0.5918565006807659,
+            "Dust2": 0.5822892426594116,
+            "Inferno": 0.5870818236522991,
+            "Mirage": 0.5810688648202168,
+            "Nuke": 0.5814873364448776
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.6395063818282833,
+          "bo3": 0.7054634393055162,
+          "maps": {
+            "Ancient": 0.6406032516869994,
+            "Anubis": 0.6230617470338712,
+            "Cache": 0.6459340754901584,
+            "Dust2": 0.6489012008455279,
+            "Inferno": 0.6478084625699094,
+            "Mirage": 0.6388755683449132,
+            "Nuke": 0.6417680138835242
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.6036798186714232,
+          "bo3": 0.6529204476334026,
+          "maps": {
+            "Ancient": 0.6045549290079082,
+            "Anubis": 0.5834183561647777,
+            "Cache": 0.6078105088657769,
+            "Dust2": 0.6065583645852339,
+            "Inferno": 0.6085657438073061,
+            "Mirage": 0.6079092138917706,
+            "Nuke": 0.6044701024721802
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.7393407571142534,
+          "bo3": 0.8280277506063329,
+          "maps": {
+            "Ancient": 0.7405608445295143,
+            "Anubis": 0.7232498363014056,
+            "Cache": 0.7328734461527479,
+            "Dust2": 0.7448476084752568,
+            "Inferno": 0.738549495865448,
+            "Mirage": 0.7260191940131805,
+            "Nuke": 0.7352464888241887
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.6139689218953372,
+          "bo3": 0.6682354293700923,
+          "maps": {
+            "Ancient": 0.6113148654434966,
+            "Anubis": 0.599293064875938,
+            "Cache": 0.5992361048250817,
+            "Dust2": 0.6318025233890726,
+            "Inferno": 0.6211588679214384,
+            "Mirage": 0.606728424876938,
+            "Nuke": 0.6217905442847966
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.6737816509882636,
+          "bo3": 0.7486426730623896,
+          "maps": {
+            "Ancient": 0.6586120216030762,
+            "Anubis": 0.6618166129342288,
+            "Cache": 0.6796773258811364,
+            "Dust2": 0.6805908203781508,
+            "Inferno": 0.6710782163123347,
+            "Mirage": 0.665970899914791,
+            "Nuke": 0.6841077886855792
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.6591773387014015,
+          "bo3": 0.7301880568166363,
+          "maps": {
+            "Ancient": 0.6588749948357959,
+            "Anubis": 0.6453462758516829,
+            "Cache": 0.6701988852289736,
+            "Dust2": 0.6750246734574299,
+            "Inferno": 0.6621537256509971,
+            "Mirage": 0.6497742653633143,
+            "Nuke": 0.6442152621800318
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.7201220101200861,
+          "bo3": 0.8068260484149398,
+          "maps": {
+            "Ancient": 0.7236973000384943,
+            "Anubis": 0.7091779785024807,
+            "Cache": 0.7158960546966567,
+            "Dust2": 0.725806855737779,
+            "Inferno": 0.7232821181439476,
+            "Mirage": 0.7084695822117436,
+            "Nuke": 0.721435031156252
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.6948904687131606,
+          "bo3": 0.7777515603592633,
+          "maps": {
+            "Ancient": 0.6824765997155076,
+            "Anubis": 0.6853964064670367,
+            "Cache": 0.6893357475031554,
+            "Dust2": 0.7036963597206336,
+            "Inferno": 0.6936020955174838,
+            "Mirage": 0.6985544320281913,
+            "Nuke": 0.7033614631280459
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.6169484241494569,
+          "bo3": 0.6729285112795022,
+          "maps": {
+            "Ancient": 0.6067823750901884,
+            "Anubis": 0.5999128318193275,
+            "Cache": 0.6188062921837977,
+            "Dust2": 0.623096201858306,
+            "Inferno": 0.6229417927378956,
+            "Mirage": 0.630633924742625,
+            "Nuke": 0.6152871397447127
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.671671816375653,
+          "bo3": 0.7524151601065653,
+          "maps": {
+            "Ancient": 0.6728122689601912,
+            "Anubis": 0.66565261944547,
+            "Cache": 0.6743069812881463,
+            "Dust2": 0.661598359757334,
+            "Inferno": 0.6850641377082712,
+            "Mirage": 0.6804691718552281,
+            "Nuke": 0.6942960738472882
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.6607081927867915,
+          "bo3": 0.7323352860899145,
+          "maps": {
+            "Ancient": 0.657396425340695,
+            "Anubis": 0.6425032399153278,
+            "Cache": 0.6580226363122859,
+            "Dust2": 0.6725266734522954,
+            "Inferno": 0.6641450308915159,
+            "Mirage": 0.6639999806214344,
+            "Nuke": 0.6550306083381597
+          }
+        }
+      }
+    },
+    "hltv:8297": {
+      "name": "FURIA",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.40163007287283364,
+          "bo3": 0.35915897759089166,
+          "maps": {
+            "Ancient": 0.40316523074527405,
+            "Anubis": 0.40006853894442396,
+            "Cache": 0.4160121950797182,
+            "Dust2": 0.4147949846744565,
+            "Inferno": 0.413168745360102,
+            "Mirage": 0.3887852662040866,
+            "Nuke": 0.40595183990047273
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.39079230950068045,
+          "bo3": 0.3384019522782663,
+          "maps": {
+            "Ancient": 0.3817665817607731,
+            "Anubis": 0.3971565557519558,
+            "Cache": 0.3898330551706741,
+            "Dust2": 0.38610320646565394,
+            "Inferno": 0.3942928412475189,
+            "Mirage": 0.38818011364770466,
+            "Nuke": 0.3953626635854908
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.48989557269107437,
+          "bo3": 0.48358206053905944,
+          "maps": {
+            "Ancient": 0.4832906283356979,
+            "Anubis": 0.468421624545238,
+            "Cache": 0.4928728115196773,
+            "Dust2": 0.4938315803168121,
+            "Inferno": 0.5041806923966305,
+            "Mirage": 0.4805117081750071,
+            "Nuke": 0.4934684729379573
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.4685850632695512,
+          "bo3": 0.45314001993798064,
+          "maps": {
+            "Ancient": 0.4567634722680445,
+            "Anubis": 0.4594275628307129,
+            "Cache": 0.4812096076165285,
+            "Dust2": 0.4667229540846161,
+            "Inferno": 0.481488193066718,
+            "Mirage": 0.46813875006041983,
+            "Nuke": 0.4734473380470605
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.5355833377621605,
+          "bo3": 0.5524594188722093,
+          "maps": {
+            "Ancient": 0.524233679501348,
+            "Anubis": 0.5229845449181165,
+            "Cache": 0.5424537647440655,
+            "Dust2": 0.5409791047143447,
+            "Inferno": 0.5457278804453861,
+            "Mirage": 0.5313679554570526,
+            "Nuke": 0.5380907666599481
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.4943705250709036,
+          "bo3": 0.49097606278089395,
+          "maps": {
+            "Ancient": 0.4869334781563711,
+            "Anubis": 0.4809434576703715,
+            "Cache": 0.49893670214166486,
+            "Dust2": 0.4922446294423822,
+            "Inferno": 0.5023076907410507,
+            "Mirage": 0.4946336828211313,
+            "Nuke": 0.4992557816859794
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.638643024959097,
+          "bo3": 0.7040786757167041,
+          "maps": {
+            "Ancient": 0.6380266669609875,
+            "Anubis": 0.633414383750761,
+            "Cache": 0.6372152631043203,
+            "Dust2": 0.6466676635165581,
+            "Inferno": 0.6495463597587027,
+            "Mirage": 0.6277433155408363,
+            "Nuke": 0.6434947551880097
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.5019903057020794,
+          "bo3": 0.5055705532297291,
+          "maps": {
+            "Ancient": 0.49250496979809255,
+            "Anubis": 0.49797344889517087,
+            "Cache": 0.48997933498503154,
+            "Dust2": 0.5194215251855225,
+            "Inferno": 0.5171118384114124,
+            "Mirage": 0.4927938774868302,
+            "Nuke": 0.5181891904907024
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.5650987548308564,
+          "bo3": 0.5981641062858356,
+          "maps": {
+            "Ancient": 0.5437157146200267,
+            "Anubis": 0.5624667068141832,
+            "Cache": 0.5768652630616373,
+            "Dust2": 0.571907748977502,
+            "Inferno": 0.571476028165104,
+            "Mirage": 0.5579516833747769,
+            "Nuke": 0.585997154327212
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.5473155436796304,
+          "bo3": 0.5761536197399346,
+          "maps": {
+            "Ancient": 0.5444108474653154,
+            "Anubis": 0.5460933409461689,
+            "Cache": 0.5662858899734362,
+            "Dust2": 0.5669794495183182,
+            "Inferno": 0.5614160279638282,
+            "Mirage": 0.5402174829106483,
+            "Nuke": 0.5420094029334231
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.6167785085932876,
+          "bo3": 0.6747933240309864,
+          "maps": {
+            "Ancient": 0.6183862163491467,
+            "Anubis": 0.617192387696723,
+            "Cache": 0.6166465797553512,
+            "Dust2": 0.6239060969725969,
+            "Inferno": 0.6306031034056464,
+            "Mirage": 0.6061443950349138,
+            "Nuke": 0.6286240895445122
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.5927600714993578,
+          "bo3": 0.6372507183164633,
+          "maps": {
+            "Ancient": 0.5707727545063936,
+            "Anubis": 0.5902350494437848,
+            "Cache": 0.5877433897168132,
+            "Dust2": 0.5996447553564529,
+            "Inferno": 0.5963028352948754,
+            "Mirage": 0.5949019353405921,
+            "Nuke": 0.607717840878885
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.5112259819236475,
+          "bo3": 0.5144848861750172,
+          "maps": {
+            "Ancient": 0.4866417834303518,
+            "Anubis": 0.49783879087627264,
+            "Cache": 0.5141930025085057,
+            "Dust2": 0.5140101356668783,
+            "Inferno": 0.519005257501633,
+            "Mirage": 0.5173858646696511,
+            "Nuke": 0.5130165133211524
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.5730705931984295,
+          "bo3": 0.6081371485847465,
+          "maps": {
+            "Ancient": 0.5599009746260039,
+            "Anubis": 0.5682808812751339,
+            "Cache": 0.5708595474284099,
+            "Dust2": 0.5520515024865834,
+            "Inferno": 0.5868958461737221,
+            "Mirage": 0.5742224556273517,
+            "Nuke": 0.5957860727141406
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.5548858510046658,
+          "bo3": 0.5807183168854817,
+          "maps": {
+            "Ancient": 0.5404506306026599,
+            "Anubis": 0.542174204038637,
+            "Cache": 0.5540663310606891,
+            "Dust2": 0.5610191746596608,
+            "Inferno": 0.5627249755575169,
+            "Mirage": 0.5541147044057253,
+            "Nuke": 0.5557693966060331
+          }
+        }
+      }
+    },
+    "hltv:11861": {
+      "name": "Aurora",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.41246232132966804,
+          "bo3": 0.3738054254640545,
+          "maps": {
+            "Ancient": 0.4201681956896446,
+            "Anubis": 0.4307730843097798,
+            "Cache": 0.42061750439020673,
+            "Dust2": 0.42148954651191606,
+            "Inferno": 0.41152722072576603,
+            "Mirage": 0.40840563359539594,
+            "Nuke": 0.41009038310323215
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.40401983909867106,
+          "bo3": 0.35638899366464394,
+          "maps": {
+            "Ancient": 0.39882177651582956,
+            "Anubis": 0.4297843549897437,
+            "Cache": 0.3967045898225543,
+            "Dust2": 0.3947301321742326,
+            "Inferno": 0.3920610825295693,
+            "Mirage": 0.4051466528177772,
+            "Nuke": 0.4009742324952272
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.5101044273089257,
+          "bo3": 0.5164179394609406,
+          "maps": {
+            "Ancient": 0.5167093716643021,
+            "Anubis": 0.531578375454762,
+            "Cache": 0.5071271884803227,
+            "Dust2": 0.5061684196831879,
+            "Inferno": 0.49581930760336945,
+            "Mirage": 0.519488291824993,
+            "Nuke": 0.5065315270620426
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.48581106849731553,
+          "bo3": 0.47543011165096893,
+          "maps": {
+            "Ancient": 0.47305122166725627,
+            "Anubis": 0.4926500631705134,
+            "Cache": 0.4894477713175266,
+            "Dust2": 0.4759005448995253,
+            "Inferno": 0.4782338249944347,
+            "Mirage": 0.49006860407776676,
+            "Nuke": 0.4787132885516416
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.5497955644844236,
+          "bo3": 0.5712417820733263,
+          "maps": {
+            "Ancient": 0.5419070006301777,
+            "Anubis": 0.5557623749085603,
+            "Cache": 0.5455521351150397,
+            "Dust2": 0.5465499814273903,
+            "Inferno": 0.5424935943908693,
+            "Mirage": 0.5479171122268387,
+            "Nuke": 0.5433870371836365
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.5085866341058329,
+          "bo3": 0.5102273874559305,
+          "maps": {
+            "Ancient": 0.503629795246705,
+            "Anubis": 0.5121507796204914,
+            "Cache": 0.5060640744440771,
+            "Dust2": 0.5005238269816723,
+            "Inferno": 0.5002723319933982,
+            "Mirage": 0.5131171429735008,
+            "Nuke": 0.506607063172231
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.6496502451330269,
+          "bo3": 0.718642620008566,
+          "maps": {
+            "Ancient": 0.654510276188158,
+            "Anubis": 0.6622583749050601,
+            "Cache": 0.6446008903493794,
+            "Dust2": 0.655178090114046,
+            "Inferno": 0.6456313161437514,
+            "Mirage": 0.6454849809887139,
+            "Nuke": 0.6487569604788396
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.5199193937767551,
+          "bo3": 0.5276196444653816,
+          "maps": {
+            "Ancient": 0.5107186968890093,
+            "Anubis": 0.5294238853633368,
+            "Cache": 0.49710569663039683,
+            "Dust2": 0.5288280036261146,
+            "Inferno": 0.5138553080177456,
+            "Mirage": 0.5127444293277917,
+            "Nuke": 0.5227592709203004
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.5780133384173973,
+          "bo3": 0.6174005940493479,
+          "maps": {
+            "Ancient": 0.561475835914232,
+            "Anubis": 0.594339860340044,
+            "Cache": 0.5847951142862504,
+            "Dust2": 0.581637383196842,
+            "Inferno": 0.5668155509301346,
+            "Mirage": 0.5763193023990042,
+            "Nuke": 0.59129875341577
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.5570786238421048,
+          "bo3": 0.5938670795414397,
+          "maps": {
+            "Ancient": 0.5617638459428214,
+            "Anubis": 0.5772221129419297,
+            "Cache": 0.5756231230944501,
+            "Dust2": 0.577604540105948,
+            "Inferno": 0.5582030136255451,
+            "Mirage": 0.5596431370370125,
+            "Nuke": 0.546977368951417
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.6352846356595425,
+          "bo3": 0.6950780146132055,
+          "maps": {
+            "Ancient": 0.6348116292272798,
+            "Anubis": 0.6482782883580162,
+            "Cache": 0.6233635291556636,
+            "Dust2": 0.6337876547259338,
+            "Inferno": 0.6275607006060454,
+            "Mirage": 0.624719624838483,
+            "Nuke": 0.6332881891329607
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.6044301521653839,
+          "bo3": 0.6543514558223855,
+          "maps": {
+            "Ancient": 0.587881754702792,
+            "Anubis": 0.6204406537589808,
+            "Cache": 0.594633855892998,
+            "Dust2": 0.6077921925882892,
+            "Inferno": 0.593450536619703,
+            "Mirage": 0.6135099596588904,
+            "Nuke": 0.6124811271851125
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.527848397384145,
+          "bo3": 0.5364347524642757,
+          "maps": {
+            "Ancient": 0.5059611639577777,
+            "Anubis": 0.5321856869629022,
+            "Cache": 0.519388921112666,
+            "Dust2": 0.5205704393634475,
+            "Inferno": 0.5157495385483276,
+            "Mirage": 0.5416524818273136,
+            "Nuke": 0.516081978592281
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.5858285839001666,
+          "bo3": 0.6256033646412913,
+          "maps": {
+            "Ancient": 0.5771222615189878,
+            "Anubis": 0.5990053556139178,
+            "Cache": 0.5778295111589594,
+            "Dust2": 0.560441263126172,
+            "Inferno": 0.5837310910050758,
+            "Mirage": 0.5932930409686847,
+            "Nuke": 0.6006005561865423
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.5681790381773066,
+          "bo3": 0.599412979086629,
+          "maps": {
+            "Ancient": 0.5601453567929797,
+            "Anubis": 0.5731684151160292,
+            "Cache": 0.560436923793754,
+            "Dust2": 0.5697880291143935,
+            "Inferno": 0.5598275354009493,
+            "Mirage": 0.5747576696394524,
+            "Nuke": 0.5602286595260089
+          }
+        }
+      }
+    },
+    "hltv:7020": {
+      "name": "Spirit",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.4322246790667937,
+          "bo3": 0.4027932999124667,
+          "maps": {
+            "Ancient": 0.4485017080189887,
+            "Anubis": 0.4396624303573289,
+            "Cache": 0.4321218611390462,
+            "Dust2": 0.4441792623398225,
+            "Inferno": 0.43272467749532795,
+            "Mirage": 0.420863965348221,
+            "Nuke": 0.43163857190430105
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.4196299627504348,
+          "bo3": 0.38105141171114604,
+          "maps": {
+            "Ancient": 0.4250536028436031,
+            "Anubis": 0.43895546198574303,
+            "Cache": 0.40814349931923416,
+            "Dust2": 0.4177107573405883,
+            "Inferno": 0.41291817634770084,
+            "Mirage": 0.4189311351797832,
+            "Nuke": 0.4185126635551224
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.5314149367304488,
+          "bo3": 0.5468599800620194,
+          "maps": {
+            "Ancient": 0.5432365277319555,
+            "Anubis": 0.540572437169287,
+            "Cache": 0.5187903923834716,
+            "Dust2": 0.5332770459153838,
+            "Inferno": 0.5185118069332819,
+            "Mirage": 0.5318612499395802,
+            "Nuke": 0.5265526619529396
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.5141889315026844,
+          "bo3": 0.5245698883490311,
+          "maps": {
+            "Ancient": 0.5269487783327438,
+            "Anubis": 0.5073499368294866,
+            "Cache": 0.5105522286824734,
+            "Dust2": 0.5240994551004746,
+            "Inferno": 0.5217661750055653,
+            "Mirage": 0.5099313959222331,
+            "Nuke": 0.5212867114483585
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.5649541225950447,
+          "bo3": 0.5965444191451262,
+          "maps": {
+            "Ancient": 0.5665488409579611,
+            "Anubis": 0.5648378054773664,
+            "Cache": 0.5571415005861988,
+            "Dust2": 0.570806984713392,
+            "Inferno": 0.5640229043662285,
+            "Mirage": 0.5588748265274937,
+            "Nuke": 0.5653209075077716
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.525883626086412,
+          "bo3": 0.5392210830700229,
+          "maps": {
+            "Ancient": 0.5320163901345182,
+            "Anubis": 0.5224388164056157,
+            "Cache": 0.5166120511391464,
+            "Dust2": 0.5252967280435274,
+            "Inferno": 0.5219250084750469,
+            "Mirage": 0.5290390043848688,
+            "Nuke": 0.5271462234122106
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.6720893042776948,
+          "bo3": 0.7439903265284544,
+          "maps": {
+            "Ancient": 0.6792863096035793,
+            "Anubis": 0.670299531764637,
+            "Cache": 0.6542118949580846,
+            "Dust2": 0.677759932967412,
+            "Inferno": 0.665194203837652,
+            "Mirage": 0.6563621125476534,
+            "Nuke": 0.6676526298172274
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.5360660120617254,
+          "bo3": 0.5546551170550156,
+          "maps": {
+            "Ancient": 0.5385699777548493,
+            "Anubis": 0.5388525674357341,
+            "Cache": 0.5073768592207714,
+            "Dust2": 0.5532581303496322,
+            "Inferno": 0.5355785643081509,
+            "Mirage": 0.5248064258866462,
+            "Nuke": 0.5432581901773682
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.5972432229805111,
+          "bo3": 0.6435463492683515,
+          "maps": {
+            "Ancient": 0.5887352630167405,
+            "Anubis": 0.6035835700255436,
+            "Cache": 0.5947581879647896,
+            "Dust2": 0.6062984768712503,
+            "Inferno": 0.5895140727615809,
+            "Mirage": 0.5886477929290402,
+            "Nuke": 0.6113981622723516
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.5810266137398814,
+          "bo3": 0.6219746092741456,
+          "maps": {
+            "Ancient": 0.5881258960913962,
+            "Anubis": 0.5860222903750896,
+            "Cache": 0.5835683742899958,
+            "Dust2": 0.5991516492042215,
+            "Inferno": 0.5795659936930524,
+            "Mirage": 0.5714052469006392,
+            "Nuke": 0.5676998953702029
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.6496725250834081,
+          "bo3": 0.7155315931119167,
+          "maps": {
+            "Ancient": 0.6594433709368266,
+            "Anubis": 0.6514056989492351,
+            "Cache": 0.6300802132301395,
+            "Dust2": 0.6544266765152242,
+            "Inferno": 0.6476866624969464,
+            "Mirage": 0.6358744682978206,
+            "Nuke": 0.6525703739343293
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.6193226765148787,
+          "bo3": 0.6781657830600744,
+          "maps": {
+            "Ancient": 0.6133581147967277,
+            "Anubis": 0.6289195597668273,
+            "Cache": 0.6047676016684255,
+            "Dust2": 0.6306043811494697,
+            "Inferno": 0.6142231246318686,
+            "Mirage": 0.6247978841452771,
+            "Nuke": 0.6323060095489847
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.5396448952256739,
+          "bo3": 0.5593027433288683,
+          "maps": {
+            "Ancient": 0.5328888084571005,
+            "Anubis": 0.5384247052067997,
+            "Cache": 0.5299166664345674,
+            "Dust2": 0.5450603879562183,
+            "Inferno": 0.5374643413681925,
+            "Mirage": 0.5509418880353346,
+            "Nuke": 0.5370215355029854
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.5937683007333554,
+          "bo3": 0.6481439190938488,
+          "maps": {
+            "Ancient": 0.6032129886900929,
+            "Anubis": 0.6085723970807396,
+            "Cache": 0.5880923477403468,
+            "Dust2": 0.5856210839248625,
+            "Inferno": 0.6047337546018428,
+            "Mirage": 0.6032964418419813,
+            "Nuke": 0.620571722473601
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.584546115540692,
+          "bo3": 0.6252954797307255,
+          "maps": {
+            "Ancient": 0.586533108485743,
+            "Anubis": 0.581574219288152,
+            "Cache": 0.5692510420484761,
+            "Dust2": 0.5965644016418499,
+            "Inferno": 0.5814743838000963,
+            "Mirage": 0.5859031676022405,
+            "Nuke": 0.5800666042008913
+          }
+        }
+      }
+    },
+    "hltv:12394": {
+      "name": "BETBOOM",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.36850086858347375,
+          "bo3": 0.3109808796927772,
+          "maps": {
+            "Ancient": 0.37798281738690553,
+            "Anubis": 0.37820300593373507,
+            "Cache": 0.3768903616380625,
+            "Dust2": 0.37698798830299113,
+            "Inferno": 0.37092555113631337,
+            "Mirage": 0.36233807676964924,
+            "Nuke": 0.3678490949100897
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.36049361817171666,
+          "bo3": 0.29453656069448364,
+          "maps": {
+            "Ancient": 0.35939674831300056,
+            "Anubis": 0.37693825296612893,
+            "Cache": 0.3540659245098417,
+            "Dust2": 0.35109879915447206,
+            "Inferno": 0.35219153743009063,
+            "Mirage": 0.3611244316550867,
+            "Nuke": 0.35823198611647566
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.46441666223783956,
+          "bo3": 0.4475405811277908,
+          "maps": {
+            "Ancient": 0.4757663204986519,
+            "Anubis": 0.4770154550818835,
+            "Cache": 0.4575462352559346,
+            "Dust2": 0.4590208952856553,
+            "Inferno": 0.45427211955461383,
+            "Mirage": 0.4686320445429474,
+            "Nuke": 0.46190923334005185
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.45020443551557654,
+          "bo3": 0.4287582179266737,
+          "maps": {
+            "Ancient": 0.4580929993698223,
+            "Anubis": 0.4442376250914397,
+            "Cache": 0.4544478648849603,
+            "Dust2": 0.45345001857260964,
+            "Inferno": 0.4575064056091307,
+            "Mirage": 0.4520828877731613,
+            "Nuke": 0.4566129628163636
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.43504587740495515,
+          "bo3": 0.40345558085487376,
+          "maps": {
+            "Ancient": 0.4334511590420389,
+            "Anubis": 0.43516219452263355,
+            "Cache": 0.4428584994138012,
+            "Dust2": 0.42919301528660797,
+            "Inferno": 0.43597709563377157,
+            "Mirage": 0.44112517347250635,
+            "Nuke": 0.43467909249222836
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.4601700772496585,
+          "bo3": 0.44122342208397575,
+          "maps": {
+            "Ancient": 0.4627396627429899,
+            "Anubis": 0.4574506457831895,
+            "Cache": 0.4593160757217927,
+            "Dust2": 0.45600601854301437,
+            "Inferno": 0.45766439770831974,
+            "Mirage": 0.46874417806297997,
+            "Nuke": 0.4616530221244937
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.6073876829882995,
+          "bo3": 0.6590769731131135,
+          "maps": {
+            "Ancient": 0.6155972737273493,
+            "Anubis": 0.6118011781742938,
+            "Cache": 0.6006168981845387,
+            "Dust2": 0.6105745866095791,
+            "Inferno": 0.6056404008748677,
+            "Mirage": 0.6010299070294366,
+            "Nuke": 0.6076202928004039
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.4714348881116698,
+          "bo3": 0.45684307078489933,
+          "maps": {
+            "Ancient": 0.46875555768997157,
+            "Anubis": 0.4747732506942751,
+            "Cache": 0.4504305863781378,
+            "Dust2": 0.48250684880622946,
+            "Inferno": 0.47129410989627823,
+            "Mirage": 0.4652279977824321,
+            "Nuke": 0.47809454998629725
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.5298392859342891,
+          "bo3": 0.5480433382647474,
+          "maps": {
+            "Ancient": 0.5186432522111145,
+            "Anubis": 0.5405432314732322,
+            "Cache": 0.5376970773529475,
+            "Dust2": 0.5349233578959294,
+            "Inferno": 0.5260892328472895,
+            "Mirage": 0.5308388511664436,
+            "Nuke": 0.5470342191029065
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.5092743775369653,
+          "bo3": 0.5232302390723518,
+          "maps": {
+            "Ancient": 0.5200645809442385,
+            "Anubis": 0.5222331200382334,
+            "Cache": 0.5269414799276937,
+            "Dust2": 0.5291636532869856,
+            "Inferno": 0.5158663857220293,
+            "Mirage": 0.5118877578135059,
+            "Nuke": 0.5014851250900261
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.5875724059945849,
+          "bo3": 0.6299108813633115,
+          "maps": {
+            "Ancient": 0.5950526477330947,
+            "Anubis": 0.5952339365227453,
+            "Cache": 0.5784699781069893,
+            "Dust2": 0.5874443273578045,
+            "Inferno": 0.5869524128376862,
+            "Mirage": 0.578708926868818,
+            "Nuke": 0.5908720006873376
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.5577229171903665,
+          "bo3": 0.588063925691212,
+          "maps": {
+            "Ancient": 0.5472771308075832,
+            "Anubis": 0.5683729445496853,
+            "Cache": 0.548794550609588,
+            "Dust2": 0.5623609467221605,
+            "Inferno": 0.5517129046789496,
+            "Mirage": 0.5670773202840933,
+            "Nuke": 0.5693836529069267
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.47625377329855345,
+          "bo3": 0.46385620517673004,
+          "maps": {
+            "Ancient": 0.4640182082340738,
+            "Anubis": 0.4780477115157397,
+            "Cache": 0.4725877225357909,
+            "Dust2": 0.4739205681236364,
+            "Inferno": 0.4731841576645283,
+            "Mirage": 0.49401310136244136,
+            "Nuke": 0.47142421092451403
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.5396899760807246,
+          "bo3": 0.5575054196813666,
+          "maps": {
+            "Ancient": 0.5360631396917104,
+            "Anubis": 0.5455824858788692,
+            "Cache": 0.5315868456300387,
+            "Dust2": 0.5144695966154182,
+            "Inferno": 0.5418328678492301,
+            "Mirage": 0.5462280092997204,
+            "Nuke": 0.5565888919658758
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.5196585930036669,
+          "bo3": 0.529363478830737,
+          "maps": {
+            "Ancient": 0.5168026916502616,
+            "Anubis": 0.519264355107603,
+            "Cache": 0.5138918525691032,
+            "Dust2": 0.5255107200520082,
+            "Inferno": 0.5178233622242805,
+            "Mirage": 0.5249464272328198,
+            "Nuke": 0.5163282488581399
+          }
+        }
+      }
+    },
+    "hltv:11283": {
+      "name": "Falcons",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.4076341382090427,
+          "bo3": 0.36659573008974133,
+          "maps": {
+            "Ancient": 0.41566625856165823,
+            "Anubis": 0.41756244858738667,
+            "Cache": 0.41588918179048623,
+            "Dust2": 0.42139691214539277,
+            "Inferno": 0.4102610503120823,
+            "Mirage": 0.3946976114174467,
+            "Nuke": 0.40712367175158853
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.39632018132857694,
+          "bo3": 0.34707955236659743,
+          "maps": {
+            "Ancient": 0.3954450709920919,
+            "Anubis": 0.41658164383522245,
+            "Cache": 0.39218949113422313,
+            "Dust2": 0.3934416354147661,
+            "Inferno": 0.3914342561926939,
+            "Mirage": 0.3920907861082294,
+            "Nuke": 0.3955298975278198
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.5056294749290964,
+          "bo3": 0.5090239372191061,
+          "maps": {
+            "Ancient": 0.5130665218436289,
+            "Anubis": 0.5190565423296284,
+            "Cache": 0.5010632978583351,
+            "Dust2": 0.5077553705576179,
+            "Inferno": 0.49769230925894925,
+            "Mirage": 0.5053663171788687,
+            "Nuke": 0.5007442183140206
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.49141336589416706,
+          "bo3": 0.48977261254406934,
+          "maps": {
+            "Ancient": 0.49637020475329496,
+            "Anubis": 0.48784922037950856,
+            "Cache": 0.49393592555592286,
+            "Dust2": 0.49947617301832775,
+            "Inferno": 0.49972766800660184,
+            "Mirage": 0.48688285702649925,
+            "Nuke": 0.4933929368277689
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.47411637391358785,
+          "bo3": 0.46077891692997724,
+          "maps": {
+            "Ancient": 0.4679836098654819,
+            "Anubis": 0.4775611835943844,
+            "Cache": 0.4833879488608537,
+            "Dust2": 0.47470327195647255,
+            "Inferno": 0.47807499152495314,
+            "Mirage": 0.4709609956151313,
+            "Nuke": 0.47285377658778943
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.5398299227503414,
+          "bo3": 0.5587765779160243,
+          "maps": {
+            "Ancient": 0.5372603372570101,
+            "Anubis": 0.5425493542168105,
+            "Cache": 0.5406839242782073,
+            "Dust2": 0.5439939814569856,
+            "Inferno": 0.5423356022916803,
+            "Mirage": 0.5312558219370201,
+            "Nuke": 0.5383469778755062
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.6482405066763646,
+          "bo3": 0.7125911899141023,
+          "maps": {
+            "Ancient": 0.6505628358616431,
+            "Anubis": 0.6500557834990356,
+            "Cache": 0.639024441667467,
+            "Dust2": 0.6545120693657746,
+            "Inferno": 0.645375325814451,
+            "Mirage": 0.631817702083639,
+            "Nuke": 0.6441160779885405
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.5106296511050528,
+          "bo3": 0.5170945120208694,
+          "maps": {
+            "Ancient": 0.5070900050363916,
+            "Anubis": 0.5158451795324771,
+            "Cache": 0.49104225106583954,
+            "Dust2": 0.528156897653395,
+            "Inferno": 0.5136962915676547,
+            "Mirage": 0.4978960441027682,
+            "Nuke": 0.5175627234897406
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.5713265507722186,
+          "bo3": 0.6069512613146432,
+          "maps": {
+            "Ancient": 0.558492375417387,
+            "Anubis": 0.5823825805912758,
+            "Cache": 0.5779030926322754,
+            "Dust2": 0.5810587203377344,
+            "Inferno": 0.568702471739745,
+            "Mirage": 0.5633644680112786,
+            "Nuke": 0.585805585807658
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.5558457758303113,
+          "bo3": 0.5863077757610233,
+          "maps": {
+            "Ancient": 0.5607235859349275,
+            "Anubis": 0.5639700002308305,
+            "Cache": 0.5673302056572009,
+            "Dust2": 0.5768790683442239,
+            "Inferno": 0.558046026931148,
+            "Mirage": 0.5448450970177585,
+            "Nuke": 0.5418133950190273
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.6282544682164457,
+          "bo3": 0.6857147244621373,
+          "maps": {
+            "Ancient": 0.6314391069005661,
+            "Anubis": 0.634144852159413,
+            "Cache": 0.6176515083198785,
+            "Dust2": 0.6312208530584693,
+            "Inferno": 0.6274119090333787,
+            "Mirage": 0.6105867786855081,
+            "Nuke": 0.6284397388927873
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.59625326880935,
+          "bo3": 0.6447476020997024,
+          "maps": {
+            "Ancient": 0.5848639544336284,
+            "Anubis": 0.6076223579422108,
+            "Cache": 0.5887735582212481,
+            "Dust2": 0.6074516568752636,
+            "Inferno": 0.5932320563383888,
+            "Mirage": 0.5992257840632721,
+            "Nuke": 0.607614211416885
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.5151485183072108,
+          "bo3": 0.5222070734980934,
+          "maps": {
+            "Ancient": 0.5023315705113413,
+            "Anubis": 0.5159313018594652,
+            "Cache": 0.5133311163385161,
+            "Dust2": 0.5198982496830026,
+            "Inferno": 0.5155905576035066,
+            "Mirage": 0.5241696286578186,
+            "Nuke": 0.5108807523849046
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.5691430061100244,
+          "bo3": 0.612531965788305,
+          "maps": {
+            "Ancient": 0.5735748518651873,
+            "Anubis": 0.5844661164548721,
+            "Cache": 0.5719011757664688,
+            "Dust2": 0.558473073878698,
+            "Inferno": 0.5835764082934529,
+            "Mirage": 0.5787746826674675,
+            "Nuke": 0.5964854804748048
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.5594586588140318,
+          "bo3": 0.5886107269054244,
+          "maps": {
+            "Ancient": 0.5560018661231473,
+            "Anubis": 0.5596295497742999,
+            "Cache": 0.554452675666441,
+            "Dust2": 0.5697640826599246,
+            "Inferno": 0.5598278588444046,
+            "Mirage": 0.5573961517007404,
+            "Nuke": 0.5543392963649701
+          }
+        }
+      }
+    },
+    "hltv:12468": {
+      "name": "Legacy",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.27714864522386595,
+          "bo3": 0.18816881894744197,
+          "maps": {
+            "Ancient": 0.27667655033941296,
+            "Anubis": 0.27846826057557367,
+            "Cache": 0.28683527258438296,
+            "Dust2": 0.2773398804942429,
+            "Inferno": 0.2773603328292564,
+            "Mirage": 0.2757870735781906,
+            "Nuke": 0.27344121681608324
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.2606592428857467,
+          "bo3": 0.17197224939366704,
+          "maps": {
+            "Ancient": 0.2594391554704856,
+            "Anubis": 0.27675016369859434,
+            "Cache": 0.2671265538472522,
+            "Dust2": 0.2551523915247433,
+            "Inferno": 0.26145050413455195,
+            "Mirage": 0.2739808059868195,
+            "Nuke": 0.26475351117581114
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.361356975040903,
+          "bo3": 0.2959213242832959,
+          "maps": {
+            "Ancient": 0.36197333303901247,
+            "Anubis": 0.36658561624923897,
+            "Cache": 0.36278473689567975,
+            "Dust2": 0.3533323364834418,
+            "Inferno": 0.3504536402412974,
+            "Mirage": 0.3722566844591638,
+            "Nuke": 0.35650524481199036
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.350349754866973,
+          "bo3": 0.28135737999143395,
+          "maps": {
+            "Ancient": 0.345489723811842,
+            "Anubis": 0.3377416250949399,
+            "Cache": 0.3553991096506205,
+            "Dust2": 0.344821909885954,
+            "Inferno": 0.35436868385624865,
+            "Mirage": 0.3545150190112861,
+            "Nuke": 0.3512430395211603
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.3279106957223052,
+          "bo3": 0.2560096734715456,
+          "maps": {
+            "Ancient": 0.3207136903964207,
+            "Anubis": 0.329700468235363,
+            "Cache": 0.3457881050419153,
+            "Dust2": 0.32224006703258795,
+            "Inferno": 0.334805796162348,
+            "Mirage": 0.34363788745234647,
+            "Nuke": 0.33234737018277266
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.3926123170117005,
+          "bo3": 0.3409230268868865,
+          "maps": {
+            "Ancient": 0.3844027262726507,
+            "Anubis": 0.3881988218257061,
+            "Cache": 0.3993831018154614,
+            "Dust2": 0.3894254133904209,
+            "Inferno": 0.39435959912513235,
+            "Mirage": 0.3989700929705634,
+            "Nuke": 0.39237970719959603
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.3517594933236354,
+          "bo3": 0.2874088100858977,
+          "maps": {
+            "Ancient": 0.34943716413835696,
+            "Anubis": 0.3499442165009644,
+            "Cache": 0.36097555833253303,
+            "Dust2": 0.3454879306342254,
+            "Inferno": 0.35462467418554894,
+            "Mirage": 0.3681822979163611,
+            "Nuke": 0.3558839220114594
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.36418154602532904,
+          "bo3": 0.30184676469119076,
+          "maps": {
+            "Ancient": 0.3558577195608554,
+            "Anubis": 0.36450071062236705,
+            "Cache": 0.35275131168438423,
+            "Dust2": 0.37202463847424777,
+            "Inferno": 0.3672638000496053,
+            "Mirage": 0.36637104125237463,
+            "Nuke": 0.3722725745733374
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.419334210875368,
+          "bo3": 0.3835831071818698,
+          "maps": {
+            "Ancient": 0.40416022280882014,
+            "Anubis": 0.4280865274865669,
+            "Cache": 0.4361108626334407,
+            "Dust2": 0.4227997877617241,
+            "Inferno": 0.419606447921576,
+            "Mirage": 0.4293102956689049,
+            "Nuke": 0.4387819240819009
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.40880636706135587,
+          "bo3": 0.36566430566188374,
+          "maps": {
+            "Ancient": 0.4035836310164253,
+            "Anubis": 0.4104768617857655,
+            "Cache": 0.42581734241226205,
+            "Dust2": 0.4163236833356473,
+            "Inferno": 0.40962003004362096,
+            "Mirage": 0.4110715636157631,
+            "Nuke": 0.3952713725350709
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.4761801912741774,
+          "bo3": 0.4664278109072848,
+          "maps": {
+            "Ancient": 0.47795242331345705,
+            "Anubis": 0.48269578814097774,
+            "Cache": 0.47713083455673017,
+            "Dust2": 0.47417571951636506,
+            "Inferno": 0.4805991721769849,
+            "Mirage": 0.47760956079649347,
+            "Nuke": 0.4831987157137993
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.44456942152735673,
+          "bo3": 0.4222241663383947,
+          "maps": {
+            "Ancient": 0.42960822614156374,
+            "Anubis": 0.4546361888762004,
+            "Cache": 0.4471395673377796,
+            "Dust2": 0.4493565146583605,
+            "Inferno": 0.44486776028080777,
+            "Mirage": 0.46576344989380475,
+            "Nuke": 0.4613098736365311
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.368527750251221,
+          "bo3": 0.30688165155167096,
+          "maps": {
+            "Ancient": 0.34975959567337,
+            "Anubis": 0.36458059249432034,
+            "Cache": 0.3733678997496037,
+            "Dust2": 0.3624807390262959,
+            "Inferno": 0.3690278474793326,
+            "Mirage": 0.39111038634863743,
+            "Nuke": 0.36604315492051
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.41667559916326175,
+          "bo3": 0.3897935359217108,
+          "maps": {
+            "Ancient": 0.41873868697197425,
+            "Anubis": 0.43240337052257494,
+            "Cache": 0.43008109060393457,
+            "Dust2": 0.40168279971451487,
+            "Inferno": 0.4350442464760869,
+            "Mirage": 0.4448118427614755,
+            "Nuke": 0.4487774043805749
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.4143042111278979,
+          "bo3": 0.3699965927636447,
+          "maps": {
+            "Ancient": 0.4023670244944376,
+            "Anubis": 0.4066590342089992,
+            "Cache": 0.4127873466551542,
+            "Dust2": 0.4115499930180077,
+            "Inferno": 0.4122410766691373,
+            "Mirage": 0.4250912057797007,
+            "Nuke": 0.40744433619973225
+          }
+        }
+      }
+    },
+    "hltv:13286": {
+      "name": "FUT",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.39926496807464257,
+          "bo3": 0.3534479672122396,
+          "maps": {
+            "Ancient": 0.41124894690435554,
+            "Anubis": 0.402228122345307,
+            "Cache": 0.4251291922136433,
+            "Dust2": 0.3947063528764753,
+            "Inferno": 0.3981215219376168,
+            "Mirage": 0.3977420140441102,
+            "Nuke": 0.387927004261644
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.38603107810466286,
+          "bo3": 0.33176457062990766,
+          "maps": {
+            "Ancient": 0.3886851345565034,
+            "Anubis": 0.400706935124062,
+            "Cache": 0.4007638951749182,
+            "Dust2": 0.36819747661092744,
+            "Inferno": 0.37884113207856157,
+            "Mirage": 0.39327157512306204,
+            "Nuke": 0.3782094557152034
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.4980096942979207,
+          "bo3": 0.49442944677027084,
+          "maps": {
+            "Ancient": 0.5074950302019073,
+            "Anubis": 0.5020265511048291,
+            "Cache": 0.5100206650149685,
+            "Dust2": 0.48057847481447746,
+            "Inferno": 0.4828881615885876,
+            "Mirage": 0.5072061225131698,
+            "Nuke": 0.4818108095092976
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.4800806062232448,
+          "bo3": 0.4723803555346183,
+          "maps": {
+            "Ancient": 0.48928130311099066,
+            "Anubis": 0.4705761146366632,
+            "Cache": 0.5028943033696032,
+            "Dust2": 0.4711719963738854,
+            "Inferno": 0.48614469198225446,
+            "Mirage": 0.48725557067220815,
+            "Nuke": 0.47724072907969955
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.46393398793827456,
+          "bo3": 0.4453448829449845,
+          "maps": {
+            "Ancient": 0.46143002224515073,
+            "Anubis": 0.4611474325642659,
+            "Cache": 0.4926231407792286,
+            "Dust2": 0.44674186965036783,
+            "Inferno": 0.4644214356918491,
+            "Mirage": 0.4751935741133538,
+            "Nuke": 0.45674180982263185
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.5285651118883302,
+          "bo3": 0.5431569292151007,
+          "maps": {
+            "Ancient": 0.5312444423100284,
+            "Anubis": 0.5252267493057249,
+            "Cache": 0.5495694136218622,
+            "Dust2": 0.5174931511937705,
+            "Inferno": 0.5287058901037218,
+            "Mirage": 0.5347720022175679,
+            "Nuke": 0.5219054500137027
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.48937034889494724,
+          "bo3": 0.4829054879791304,
+          "maps": {
+            "Ancient": 0.49290999496360843,
+            "Anubis": 0.4841548204675228,
+            "Cache": 0.5089577489341605,
+            "Dust2": 0.4718431023466049,
+            "Inferno": 0.48630370843234527,
+            "Mirage": 0.5021039558972318,
+            "Nuke": 0.48243727651025936
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.635818453974671,
+          "bo3": 0.6981532353088092,
+          "maps": {
+            "Ancient": 0.6441422804391447,
+            "Anubis": 0.635499289377633,
+            "Cache": 0.6472486883156157,
+            "Dust2": 0.6279753615257523,
+            "Inferno": 0.6327361999503947,
+            "Mirage": 0.6336289587476254,
+            "Nuke": 0.6277274254266627
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.5571662624572636,
+          "bo3": 0.5900710178935317,
+          "maps": {
+            "Ancient": 0.5512314405230574,
+            "Anubis": 0.5663469403788809,
+            "Cache": 0.5866190578594618,
+            "Dust2": 0.5527906874511704,
+            "Inferno": 0.5546314657306451,
+            "Mirage": 0.5644838783406545,
+            "Nuke": 0.5686567194692124
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.543633199667316,
+          "bo3": 0.5691583893728981,
+          "maps": {
+            "Ancient": 0.5511806812183191,
+            "Anubis": 0.5483207354072563,
+            "Cache": 0.5761043522090891,
+            "Dust2": 0.5468838236302661,
+            "Inferno": 0.5444912201681266,
+            "Mirage": 0.5469313406316239,
+            "Nuke": 0.5243221160030848
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.616175236943795,
+          "bo3": 0.6708052767275035,
+          "maps": {
+            "Ancient": 0.6248143618414083,
+            "Anubis": 0.6193141046571614,
+            "Cache": 0.6260777675122728,
+            "Dust2": 0.604609995792788,
+            "Inferno": 0.6145149642807662,
+            "Mirage": 0.6125859532205709,
+            "Nuke": 0.6118865686365518
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.5850989850468095,
+          "bo3": 0.6308150452322555,
+          "maps": {
+            "Ancient": 0.5774213356490845,
+            "Anubis": 0.5924075068630035,
+            "Cache": 0.5974214247050915,
+            "Dust2": 0.5811660149366101,
+            "Inferno": 0.5799440979345301,
+            "Mirage": 0.6023635005325503,
+            "Nuke": 0.5906283963521892
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.5049895125479762,
+          "bo3": 0.5061347410683705,
+          "maps": {
+            "Ancient": 0.4952412508103369,
+            "Anubis": 0.500086209375815,
+            "Cache": 0.522278223696551,
+            "Dust2": 0.48883657666811015,
+            "Inferno": 0.5018958853708704,
+            "Mirage": 0.5262682414021768,
+            "Nuke": 0.4903940573445535
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.566342663591781,
+          "bo3": 0.5985865758233369,
+          "maps": {
+            "Ancient": 0.5666238631343583,
+            "Anubis": 0.5704850328073627,
+            "Cache": 0.5850418373646329,
+            "Dust2": 0.5318351377977533,
+            "Inferno": 0.5702015519007708,
+            "Mirage": 0.5808250552845281,
+            "Nuke": 0.5785607747932455
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.5529164989554489,
+          "bo3": 0.5753557167293444,
+          "maps": {
+            "Ancient": 0.5499707085796848,
+            "Anubis": 0.5444047855852951,
+            "Cache": 0.5632869458462522,
+            "Dust2": 0.5413060496046577,
+            "Inferno": 0.5464342227451353,
+            "Mirage": 0.5606908340179998,
+            "Nuke": 0.5369175011588907
+          }
+        }
+      }
+    },
+    "hltv:5995": {
+      "name": "G2",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.34529013475358084,
+          "bo3": 0.2740195677096871,
+          "maps": {
+            "Ancient": 0.36242676968513426,
+            "Anubis": 0.34019846554123456,
+            "Cache": 0.34212401423759087,
+            "Dust2": 0.3447854824850401,
+            "Inferno": 0.3477151856384214,
+            "Mirage": 0.33665129838957564,
+            "Nuke": 0.3247022156665403
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.32621834901173635,
+          "bo3": 0.2513573269376103,
+          "maps": {
+            "Ancient": 0.34138797839692386,
+            "Anubis": 0.33818338706577133,
+            "Cache": 0.32032267411886356,
+            "Dust2": 0.3194091796218492,
+            "Inferno": 0.3289217836876652,
+            "Mirage": 0.3340291000852089,
+            "Nuke": 0.31589221131442075
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.4349012451691435,
+          "bo3": 0.4018358937141644,
+          "maps": {
+            "Ancient": 0.4562842853799733,
+            "Anubis": 0.4375332931858168,
+            "Cache": 0.4231347369383626,
+            "Dust2": 0.4280922510224981,
+            "Inferno": 0.4285239718348961,
+            "Mirage": 0.44204831662522304,
+            "Nuke": 0.41400284567278794
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.4219866615826028,
+          "bo3": 0.3825994059506522,
+          "maps": {
+            "Ancient": 0.43852416408576794,
+            "Anubis": 0.40566013965995606,
+            "Cache": 0.4152048857137495,
+            "Dust2": 0.4183626168031581,
+            "Inferno": 0.4331844490698654,
+            "Mirage": 0.4236806976009958,
+            "Nuke": 0.40870124658423007
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.40275677701948887,
+          "bo3": 0.3564536507316487,
+          "maps": {
+            "Ancient": 0.41126473698325955,
+            "Anubis": 0.39641642997445625,
+            "Cache": 0.40524181203521037,
+            "Dust2": 0.39370152312874984,
+            "Inferno": 0.41048592723841903,
+            "Mirage": 0.41135220707095976,
+            "Nuke": 0.3886018377276485
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.47016071406571086,
+          "bo3": 0.4519566617352526,
+          "maps": {
+            "Ancient": 0.48135674778888543,
+            "Anubis": 0.45945676852676776,
+            "Cache": 0.4623029226470525,
+            "Dust2": 0.4650766421040707,
+            "Inferno": 0.4739107671527104,
+            "Mirage": 0.4691611488335564,
+            "Nuke": 0.4529657808970935
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.42867344922778144,
+          "bo3": 0.3930487386853569,
+          "maps": {
+            "Ancient": 0.44150762458261295,
+            "Anubis": 0.4176174194087242,
+            "Cache": 0.42209690736772454,
+            "Dust2": 0.41894127966226563,
+            "Inferno": 0.43129752826025497,
+            "Mirage": 0.43663553198872146,
+            "Nuke": 0.4141944141923421
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.580665789124632,
+          "bo3": 0.6164168928181303,
+          "maps": {
+            "Ancient": 0.5958397771911798,
+            "Anubis": 0.5719134725134332,
+            "Cache": 0.5638891373665593,
+            "Dust2": 0.5772002122382759,
+            "Inferno": 0.580393552078424,
+            "Mirage": 0.5706897043310951,
+            "Nuke": 0.5612180759180991
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.4428337375427364,
+          "bo3": 0.40992898210646833,
+          "maps": {
+            "Ancient": 0.44876855947694266,
+            "Anubis": 0.43365305962111905,
+            "Cache": 0.4133809421405382,
+            "Dust2": 0.4472093125488296,
+            "Inferno": 0.4453685342693548,
+            "Mirage": 0.43551612165934545,
+            "Nuke": 0.43134328053078763
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.493292111560358,
+          "bo3": 0.48234518435913015,
+          "maps": {
+            "Ancient": 0.5042163294467207,
+            "Anubis": 0.4819415087134819,
+            "Cache": 0.4892005301582102,
+            "Dust2": 0.49403317834390936,
+            "Inferno": 0.4897601981454022,
+            "Mirage": 0.482098913373758,
+            "Nuke": 0.4553672719240216
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.5572425540797928,
+          "bo3": 0.5848790596565902,
+          "maps": {
+            "Ancient": 0.5770646866914501,
+            "Anubis": 0.5548824448210035,
+            "Cache": 0.5412611169514681,
+            "Dust2": 0.5538724839120808,
+            "Inferno": 0.5639121770086719,
+            "Mirage": 0.5476832668216806,
+            "Nuke": 0.5446002847491813
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.5261513031332423,
+          "bo3": 0.5393182604857583,
+          "maps": {
+            "Ancient": 0.5261540997655234,
+            "Anubis": 0.5269006905651072,
+            "Cache": 0.5111797297707362,
+            "Dust2": 0.5278983713624569,
+            "Inferno": 0.5256156716026075,
+            "Mirage": 0.5378963399425648,
+            "Nuke": 0.5226450335513972
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.4444845562491205,
+          "bo3": 0.41482254770343047,
+          "maps": {
+            "Ancient": 0.44493376219237235,
+            "Anubis": 0.43303073657941393,
+            "Cache": 0.435158663667788,
+            "Dust2": 0.43902199436785677,
+            "Inferno": 0.44724256223446207,
+            "Mirage": 0.4618898449033736,
+            "Nuke": 0.4247943096232457
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.5018377329047294,
+          "bo3": 0.5062500922351556,
+          "maps": {
+            "Ancient": 0.5159488902798808,
+            "Anubis": 0.504402446106222,
+            "Cache": 0.49386052641225375,
+            "Dust2": 0.47888573333063617,
+            "Inferno": 0.5158126659814878,
+            "Mirage": 0.5165556160131749,
+            "Nuke": 0.5101224460892521
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.4923724257386121,
+          "bo3": 0.4837014941282543,
+          "maps": {
+            "Ancient": 0.4996044094249761,
+            "Anubis": 0.4779813072007475,
+            "Cache": 0.4751181370377953,
+            "Dust2": 0.48681299155071334,
+            "Inferno": 0.49199338569897116,
+            "Mirage": 0.4968780001398887,
+            "Nuke": 0.4668739428047758
+          }
+        }
+      }
+    },
+    "hltv:4411": {
+      "name": "Ninjas in Pyjamas",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.3586345563860966,
+          "bo3": 0.2916140055647653,
+          "maps": {
+            "Ancient": 0.36114300910590613,
+            "Anubis": 0.35661698694479965,
+            "Cache": 0.3519135481330051,
+            "Dust2": 0.3499771506972014,
+            "Inferno": 0.3562368415759035,
+            "Mirage": 0.35306426913682615,
+            "Nuke": 0.36559932559956815
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.3408226612985984,
+          "bo3": 0.26981194318336366,
+          "maps": {
+            "Ancient": 0.341125005164204,
+            "Anubis": 0.3546537241483171,
+            "Cache": 0.3298011147710264,
+            "Dust2": 0.32497532654257005,
+            "Inferno": 0.33784627434900294,
+            "Mirage": 0.35022573463668577,
+            "Nuke": 0.3557847378199681
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.4526844563203697,
+          "bo3": 0.4238463802600654,
+          "maps": {
+            "Ancient": 0.4555891525346847,
+            "Anubis": 0.45390665905383115,
+            "Cache": 0.43371411002656385,
+            "Dust2": 0.4330205504816818,
+            "Inferno": 0.4385839720361717,
+            "Mirage": 0.45978251708935175,
+            "Nuke": 0.4579905970665769
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.4429213761578953,
+          "bo3": 0.40613292045856025,
+          "maps": {
+            "Ancient": 0.43823615405717864,
+            "Anubis": 0.42277788705807035,
+            "Cache": 0.4243768769055499,
+            "Dust2": 0.422395459894052,
+            "Inferno": 0.44179698637445497,
+            "Mirage": 0.44035686296298754,
+            "Nuke": 0.4530226310485829
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.4189733862601186,
+          "bo3": 0.37802539072585445,
+          "maps": {
+            "Ancient": 0.41187410390860374,
+            "Anubis": 0.41397770962491054,
+            "Cache": 0.41643162571000425,
+            "Dust2": 0.4008483507957786,
+            "Inferno": 0.42043400630694755,
+            "Mirage": 0.42859475309936074,
+            "Nuke": 0.4323001046297972
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.49072562246303475,
+          "bo3": 0.4767697609276483,
+          "maps": {
+            "Ancient": 0.47993541905576154,
+            "Anubis": 0.4777668799617666,
+            "Cache": 0.47305852007230637,
+            "Dust2": 0.4708363467130145,
+            "Inferno": 0.4841336142779707,
+            "Mirage": 0.48811224218649407,
+            "Nuke": 0.498514874909974
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.44415422416968875,
+          "bo3": 0.41369222423897667,
+          "maps": {
+            "Ancient": 0.43927641406507245,
+            "Anubis": 0.4360299997691694,
+            "Cache": 0.432669794342799,
+            "Dust2": 0.4231209316557761,
+            "Inferno": 0.44195397306885204,
+            "Mirage": 0.45515490298224154,
+            "Nuke": 0.4581866049809727
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.5911936329386441,
+          "bo3": 0.6343356943381162,
+          "maps": {
+            "Ancient": 0.5964163689835746,
+            "Anubis": 0.5895231382142344,
+            "Cache": 0.5741826575877379,
+            "Dust2": 0.5836763166643527,
+            "Inferno": 0.5903799699563791,
+            "Mirage": 0.5889284363842369,
+            "Nuke": 0.6047286274649291
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.4563668003326839,
+          "bo3": 0.43084161062710186,
+          "maps": {
+            "Ancient": 0.4488193187816809,
+            "Anubis": 0.45167926459274366,
+            "Cache": 0.423895647790911,
+            "Dust2": 0.4531161763697339,
+            "Inferno": 0.4555087798318735,
+            "Mirage": 0.45306865936837615,
+            "Nuke": 0.4756778839969153
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.506707888439642,
+          "bo3": 0.5176548156408699,
+          "maps": {
+            "Ancient": 0.4957836705532793,
+            "Anubis": 0.518058491286518,
+            "Cache": 0.5107994698417897,
+            "Dust2": 0.5059668216560907,
+            "Inferno": 0.5102398018545977,
+            "Mirage": 0.5179010866262421,
+            "Nuke": 0.5446327280759784
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.5647615369807901,
+          "bo3": 0.6002807841626695,
+          "maps": {
+            "Ancient": 0.5765793595431009,
+            "Anubis": 0.5726692218716141,
+            "Cache": 0.5519679594789141,
+            "Dust2": 0.5581553359705835,
+            "Inferno": 0.571480490924334,
+            "Mirage": 0.5663387145248774,
+            "Nuke": 0.588528105173895
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.5361540161319988,
+          "bo3": 0.5593257819994054,
+          "maps": {
+            "Ancient": 0.5266975570585997,
+            "Anubis": 0.5448885160273724,
+            "Cache": 0.5218340430572336,
+            "Dust2": 0.5334405632368895,
+            "Inferno": 0.5361667777049935,
+            "Mirage": 0.5553661581334444,
+            "Nuke": 0.5668519494685466
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.45775749543097966,
+          "bo3": 0.43661034424362954,
+          "maps": {
+            "Ancient": 0.4441150140921786,
+            "Anubis": 0.4517646702328212,
+            "Cache": 0.44580633661269337,
+            "Dust2": 0.44492447035146204,
+            "Inferno": 0.45739028864293435,
+            "Mirage": 0.48468746808887275,
+            "Nuke": 0.4690109621267473
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.5253625836092375,
+          "bo3": 0.5321020168133206,
+          "maps": {
+            "Ancient": 0.5156316094941003,
+            "Anubis": 0.5228609484426628,
+            "Cache": 0.5046612324699453,
+            "Dust2": 0.48483886530369164,
+            "Inferno": 0.5258982058999869,
+            "Mirage": 0.5345575816349898,
+            "Nuke": 0.5549816285544766
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.5036817780982008,
+          "bo3": 0.5039471132121716,
+          "maps": {
+            "Ancient": 0.5018257360754151,
+            "Anubis": 0.4960501498481968,
+            "Cache": 0.4869308071675239,
+            "Dust2": 0.49467491157425103,
+            "Inferno": 0.49849685472486427,
+            "Mirage": 0.5173815195399709,
+            "Nuke": 0.5126407863981347
+          }
+        }
+      }
+    },
+    "hltv:10621": {
+      "name": "1win",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.29737097455420647,
+          "bo3": 0.21123587287397244,
+          "maps": {
+            "Ancient": 0.2942153926369717,
+            "Anubis": 0.29259213654479554,
+            "Cache": 0.30591995523869225,
+            "Dust2": 0.2982253793091446,
+            "Inferno": 0.2932546283659764,
+            "Mirage": 0.2941085594364671,
+            "Nuke": 0.2871990452332341
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.2798779898799138,
+          "bo3": 0.19317395158506018,
+          "maps": {
+            "Ancient": 0.27630269996150564,
+            "Anubis": 0.29082202149751935,
+            "Cache": 0.28410394530334326,
+            "Dust2": 0.27419314426222097,
+            "Inferno": 0.27671788185605234,
+            "Mirage": 0.29153041778825645,
+            "Nuke": 0.278564968843748
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.3832214914067124,
+          "bo3": 0.3252066759690136,
+          "maps": {
+            "Ancient": 0.3816137836508533,
+            "Anubis": 0.38280761230327687,
+            "Cache": 0.38335342024464875,
+            "Dust2": 0.37609390302740314,
+            "Inferno": 0.36939689659435365,
+            "Mirage": 0.39385560496508615,
+            "Nuke": 0.37137591045548773
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.3647153643404575,
+          "bo3": 0.3049219853867945,
+          "maps": {
+            "Ancient": 0.3651883707727201,
+            "Anubis": 0.3517217116419838,
+            "Cache": 0.3766364708443363,
+            "Dust2": 0.3662123452740662,
+            "Inferno": 0.37243929939395454,
+            "Mirage": 0.3752803751615171,
+            "Nuke": 0.3667118108670392
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.3503274749165918,
+          "bo3": 0.2844684068880832,
+          "maps": {
+            "Ancient": 0.3405566290631734,
+            "Anubis": 0.3485943010507649,
+            "Cache": 0.3699197867698605,
+            "Dust2": 0.3455733234847758,
+            "Inferno": 0.3523133375030537,
+            "Mirage": 0.3641255317021793,
+            "Nuke": 0.3474296260656707
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.41242759400541507,
+          "bo3": 0.3700891186366884,
+          "maps": {
+            "Ancient": 0.4049473522669052,
+            "Anubis": 0.40476606347725474,
+            "Cache": 0.42153002189301064,
+            "Dust2": 0.4125556726421955,
+            "Inferno": 0.4130475871623138,
+            "Mirage": 0.42129107313118197,
+            "Nuke": 0.40912799931266236
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.37174553178355435,
+          "bo3": 0.31428527553786273,
+          "maps": {
+            "Ancient": 0.36856089309943385,
+            "Anubis": 0.3658551478405871,
+            "Cache": 0.38234849168012164,
+            "Dust2": 0.3687791469415307,
+            "Inferno": 0.3725880909666212,
+            "Mirage": 0.38941322131449185,
+            "Nuke": 0.37156026110721285
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.5238198087258226,
+          "bo3": 0.5335721890927152,
+          "maps": {
+            "Ancient": 0.5220475766865429,
+            "Anubis": 0.5173042118590222,
+            "Cache": 0.5228691654432698,
+            "Dust2": 0.5258242804836349,
+            "Inferno": 0.5194008278230151,
+            "Mirage": 0.5223904392035065,
+            "Nuke": 0.5168012842862008
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.38382476305620494,
+          "bo3": 0.32919472327249644,
+          "maps": {
+            "Ancient": 0.37518563815859163,
+            "Anubis": 0.38068589534283853,
+            "Cache": 0.37392223248772716,
+            "Dust2": 0.395390004207212,
+            "Inferno": 0.3854850357192338,
+            "Mirage": 0.3874140467794291,
+            "Nuke": 0.3881134313634483
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.44275744592020716,
+          "bo3": 0.4151209403434098,
+          "maps": {
+            "Ancient": 0.4229353133085499,
+            "Anubis": 0.44511755517899654,
+            "Cache": 0.45873888304853183,
+            "Dust2": 0.4461275160879192,
+            "Inferno": 0.43608782299132814,
+            "Mirage": 0.4523167331783194,
+            "Nuke": 0.45539971525081874
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.43523846301920993,
+          "bo3": 0.39971921583733055,
+          "maps": {
+            "Ancient": 0.42342064045689903,
+            "Anubis": 0.427330778128386,
+            "Cache": 0.448032040521086,
+            "Dust2": 0.4418446640294165,
+            "Inferno": 0.42851950907566616,
+            "Mirage": 0.4336612854751226,
+            "Nuke": 0.41147189482610497
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.4683581974478227,
+          "bo3": 0.4545061658803105,
+          "maps": {
+            "Ancient": 0.45073548348007264,
+            "Anubis": 0.4718520177600461,
+            "Cache": 0.4698630054669492,
+            "Dust2": 0.47435728916623326,
+            "Inferno": 0.46411505636909484,
+            "Mirage": 0.48811745381736,
+            "Nuke": 0.4779556920072457
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.39034405621760404,
+          "bo3": 0.33678452802909076,
+          "maps": {
+            "Ancient": 0.3699071196078368,
+            "Anubis": 0.38109315405183036,
+            "Cache": 0.39650977292999995,
+            "Dust2": 0.3892711626102586,
+            "Inferno": 0.3872830344104115,
+            "Mirage": 0.4126489479479096,
+            "Nuke": 0.38178015462825715
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.43778315305765436,
+          "bo3": 0.4190672537188135,
+          "maps": {
+            "Ancient": 0.4379536547580252,
+            "Anubis": 0.4474736448342744,
+            "Cache": 0.45264739120348807,
+            "Dust2": 0.4262426128792613,
+            "Inferno": 0.45421427847830176,
+            "Mirage": 0.4670393658459697,
+            "Nuke": 0.4654597866916746
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.4343699977081335,
+          "bo3": 0.39997373506988954,
+          "maps": {
+            "Ancient": 0.42283088832712823,
+            "Anubis": 0.4234687957594466,
+            "Cache": 0.435139056525086,
+            "Dust2": 0.4358740282988849,
+            "Inferno": 0.4304397357508553,
+            "Mirage": 0.4469658179268697,
+            "Nuke": 0.4237714625113502
+          }
+        }
+      }
+    },
+    "hltv:6665": {
+      "name": "Astralis",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.32207642549970406,
+          "bo3": 0.24249540371835218,
+          "maps": {
+            "Ancient": 0.3373891632787216,
+            "Anubis": 0.31645386662022756,
+            "Cache": 0.33212945778591496,
+            "Dust2": 0.3199586557201598,
+            "Inferno": 0.3239140118064718,
+            "Mirage": 0.3038814382867782,
+            "Nuke": 0.3055955086339283
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.3051095312868394,
+          "bo3": 0.22224843964073673,
+          "maps": {
+            "Ancient": 0.3175234002844925,
+            "Anubis": 0.31460359353296335,
+            "Cache": 0.3106642524968446,
+            "Dust2": 0.29630364027936634,
+            "Inferno": 0.30639790448251614,
+            "Mirage": 0.30144556797180866,
+            "Nuke": 0.29663853687195413
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.40723992850064217,
+          "bo3": 0.3627492816835367,
+          "maps": {
+            "Ancient": 0.42922724549360636,
+            "Anubis": 0.4097649505562152,
+            "Cache": 0.4122566102831868,
+            "Dust2": 0.40035524464354705,
+            "Inferno": 0.4036971647051247,
+            "Mirage": 0.40509806465940795,
+            "Nuke": 0.39228215912111497
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.3955698478346162,
+          "bo3": 0.34564854417761454,
+          "maps": {
+            "Ancient": 0.4121182452972079,
+            "Anubis": 0.3795593462410193,
+            "Cache": 0.4053661441070021,
+            "Dust2": 0.39220780741171074,
+            "Inferno": 0.40654946338029707,
+            "Mirage": 0.3864900403411097,
+            "Nuke": 0.3875188728148875
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.38067732348512107,
+          "bo3": 0.3218342169399256,
+          "maps": {
+            "Ancient": 0.3866418852032722,
+            "Anubis": 0.3710804402331726,
+            "Cache": 0.3952323983315746,
+            "Dust2": 0.3693956188505302,
+            "Inferno": 0.38577687536813154,
+            "Mirage": 0.37520211585472274,
+            "Nuke": 0.3676939904510152
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.44227708280963346,
+          "bo3": 0.41193607430878804,
+          "maps": {
+            "Ancient": 0.45272286919241667,
+            "Anubis": 0.43162705545031455,
+            "Cache": 0.4512054493904119,
+            "Dust2": 0.4376390532778394,
+            "Inferno": 0.4482870953210505,
+            "Mirage": 0.4329226797159067,
+            "Nuke": 0.43061634709307334
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.40374673119064985,
+          "bo3": 0.35525239790029767,
+          "maps": {
+            "Ancient": 0.41513604556637157,
+            "Anubis": 0.3923776420577893,
+            "Cache": 0.4112264417787519,
+            "Dust2": 0.3925483431247364,
+            "Inferno": 0.4067679436616112,
+            "Mirage": 0.40077421593672796,
+            "Nuke": 0.3923857885831149
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.5554305784726433,
+          "bo3": 0.5777758336616053,
+          "maps": {
+            "Ancient": 0.5703917738584362,
+            "Anubis": 0.5453638111237996,
+            "Cache": 0.5528604326622204,
+            "Dust2": 0.5506434853416395,
+            "Inferno": 0.5551322397191921,
+            "Mirage": 0.5342365501061952,
+            "Nuke": 0.5386901263634689
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.41490101495319054,
+          "bo3": 0.36918495476774454,
+          "maps": {
+            "Ancient": 0.42257866435091557,
+            "Anubis": 0.40759249313699647,
+            "Cache": 0.40257857529490837,
+            "Dust2": 0.41883398506339,
+            "Inferno": 0.42005590206547005,
+            "Mirage": 0.3976364994674497,
+            "Nuke": 0.4093716036478107
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.4738486968667577,
+          "bo3": 0.46068173951424185,
+          "maps": {
+            "Ancient": 0.4738459002344766,
+            "Anubis": 0.4730993094348927,
+            "Cache": 0.4888202702292639,
+            "Dust2": 0.4721016286375432,
+            "Inferno": 0.47438432839739253,
+            "Mirage": 0.4621036600574352,
+            "Nuke": 0.47735496644860276
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.46384598386800113,
+          "bo3": 0.4406742180005945,
+          "maps": {
+            "Ancient": 0.4733024429414003,
+            "Anubis": 0.4551114839726275,
+            "Cache": 0.47816595694276637,
+            "Dust2": 0.46655943676311057,
+            "Inferno": 0.46383322229500645,
+            "Mirage": 0.44463384186655563,
+            "Nuke": 0.4331480505314534
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.5316418025521774,
+          "bo3": 0.5454938341196894,
+          "maps": {
+            "Ancient": 0.5492645165199275,
+            "Anubis": 0.5281479822399539,
+            "Cache": 0.5301369945330507,
+            "Dust2": 0.5256427108337668,
+            "Inferno": 0.5358849436309052,
+            "Mirage": 0.5118825461826401,
+            "Nuke": 0.5220443079927543
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.41852102187981277,
+          "bo3": 0.3765243533386612,
+          "maps": {
+            "Ancient": 0.41749543767916547,
+            "Anubis": 0.4076757605479319,
+            "Cache": 0.4249324209420117,
+            "Dust2": 0.41213123864560647,
+            "Inferno": 0.4219044412710868,
+            "Mirage": 0.42493040558087264,
+            "Nuke": 0.4035780256657233
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.4791450961404113,
+          "bo3": 0.46777270021344436,
+          "maps": {
+            "Ancient": 0.48970047843400455,
+            "Anubis": 0.4769155308128229,
+            "Cache": 0.482685550334453,
+            "Dust2": 0.4515185441724609,
+            "Inferno": 0.4894309299197984,
+            "Mirage": 0.4788888387549872,
+            "Nuke": 0.4874659201337145
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.46556073496621314,
+          "bo3": 0.4444951070513085,
+          "maps": {
+            "Ancient": 0.4758440837486997,
+            "Anubis": 0.45119624601158875,
+            "Cache": 0.4650024099553823,
+            "Dust2": 0.4612619412948448,
+            "Inferno": 0.4659850515283155,
+            "Mirage": 0.4585078446585397,
+            "Nuke": 0.4452368814023356
+          }
+        }
+      }
+    },
+    "hltv:7969": {
+      "name": "Nemiga",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.3929567654544047,
+          "bo3": 0.34611165562372576,
+          "maps": {
+            "Ancient": 0.41437003367310726,
+            "Anubis": 0.4021452121838013,
+            "Cache": 0.4029931570914569,
+            "Dust2": 0.40180737972719366,
+            "Inferno": 0.39630575070897595,
+            "Mirage": 0.3722708621538138,
+            "Nuke": 0.39483635926502425
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.38305157585054306,
+          "bo3": 0.3270714887204977,
+          "maps": {
+            "Ancient": 0.39321762490981155,
+            "Anubis": 0.4000871681806724,
+            "Cache": 0.38119370781620227,
+            "Dust2": 0.376903798141694,
+            "Inferno": 0.3770582072621044,
+            "Mirage": 0.36936607525737497,
+            "Nuke": 0.38471286025528717
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.48877401807635257,
+          "bo3": 0.4855151138249828,
+          "maps": {
+            "Ancient": 0.5133582165696482,
+            "Anubis": 0.5021612091237273,
+            "Cache": 0.4858069974914942,
+            "Dust2": 0.48598986433312186,
+            "Inferno": 0.4809947424983671,
+            "Mirage": 0.48261413533034897,
+            "Nuke": 0.48698348667884767
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.4721516026158552,
+          "bo3": 0.4635652475357241,
+          "maps": {
+            "Ancient": 0.49403883604222226,
+            "Anubis": 0.4678143130370977,
+            "Cache": 0.48061107888733395,
+            "Dust2": 0.4794295606365525,
+            "Inferno": 0.48425046145167244,
+            "Mirage": 0.4583475181726863,
+            "Nuke": 0.4839180214077191
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.460355104774326,
+          "bo3": 0.4406972566711316,
+          "maps": {
+            "Ancient": 0.4671111915428995,
+            "Anubis": 0.4615752947932002,
+            "Cache": 0.4700833335654327,
+            "Dust2": 0.4549396120437817,
+            "Inferno": 0.4625356586318074,
+            "Mirage": 0.44905811196466544,
+            "Nuke": 0.4629784644970146
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.5237462267014464,
+          "bo3": 0.5361437948232699,
+          "maps": {
+            "Ancient": 0.5359817917659262,
+            "Anubis": 0.5219522884842602,
+            "Cache": 0.5274122774642092,
+            "Dust2": 0.5260794318763636,
+            "Inferno": 0.5268158423354717,
+            "Mirage": 0.5059868986375586,
+            "Nuke": 0.528575789075486
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.48485148169278935,
+          "bo3": 0.4777929265019066,
+          "maps": {
+            "Ancient": 0.4976684294886588,
+            "Anubis": 0.48406869814053477,
+            "Cache": 0.4866688836614838,
+            "Dust2": 0.48010175031699737,
+            "Inferno": 0.48440944239649353,
+            "Mirage": 0.4758303713421815,
+            "Nuke": 0.4891192476150954
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.631472249748779,
+          "bo3": 0.6931183484483291,
+          "maps": {
+            "Ancient": 0.65024040432663,
+            "Anubis": 0.6354194075056797,
+            "Cache": 0.6266321002503964,
+            "Dust2": 0.637519260973704,
+            "Inferno": 0.6309721525206674,
+            "Mirage": 0.6088896136513625,
+            "Nuke": 0.63395684507949
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.49501048745202375,
+          "bo3": 0.4938652589316294,
+          "maps": {
+            "Ancient": 0.5047587491896631,
+            "Anubis": 0.499913790624185,
+            "Cache": 0.47772177630344903,
+            "Dust2": 0.5111634233318898,
+            "Inferno": 0.4981041146291297,
+            "Mirage": 0.4737317585978232,
+            "Nuke": 0.5096059426554465
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.5555154437508795,
+          "bo3": 0.5851774522965695,
+          "maps": {
+            "Ancient": 0.5550662378076276,
+            "Anubis": 0.5669692634205861,
+            "Cache": 0.564841336332212,
+            "Dust2": 0.5609780056321433,
+            "Inferno": 0.552757437765538,
+            "Mirage": 0.5381101550966264,
+            "Nuke": 0.5752056903767543
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.5422425045690202,
+          "bo3": 0.5633896557563703,
+          "maps": {
+            "Ancient": 0.5558849859078213,
+            "Anubis": 0.5482353297671788,
+            "Cache": 0.5541936633873067,
+            "Dust2": 0.555075529648538,
+            "Inferno": 0.5426097113570657,
+            "Mirage": 0.5153125319111272,
+            "Nuke": 0.5309890378732526
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.609655943782396,
+          "bo3": 0.6632154719709092,
+          "maps": {
+            "Ancient": 0.6300928803921633,
+            "Anubis": 0.6189068459481697,
+            "Cache": 0.6034902270700001,
+            "Dust2": 0.6107288373897414,
+            "Inferno": 0.6127169655895885,
+            "Mirage": 0.5873510520520904,
+            "Nuke": 0.6182198453717429
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.5814789781201872,
+          "bo3": 0.6234756466613389,
+          "maps": {
+            "Ancient": 0.5825045623208346,
+            "Anubis": 0.5923242394520681,
+            "Cache": 0.5750675790579883,
+            "Dust2": 0.5878687613543936,
+            "Inferno": 0.5780955587289133,
+            "Mirage": 0.5750695944191273,
+            "Nuke": 0.5964219743342768
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.5619428259148236,
+          "bo3": 0.5939623728505974,
+          "maps": {
+            "Ancient": 0.571292200623233,
+            "Anubis": 0.5704005345786854,
+            "Cache": 0.558795486718876,
+            "Dust2": 0.5400701009236842,
+            "Inferno": 0.5683420502232714,
+            "Mirage": 0.5550241076714146,
+            "Nuke": 0.589271675702998
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.5439101844873769,
+          "bo3": 0.5665590276736793,
+          "maps": {
+            "Ancient": 0.5542620124470887,
+            "Anubis": 0.5443192548452067,
+            "Cache": 0.5412413100627549,
+            "Dust2": 0.5498088734198909,
+            "Inferno": 0.5445540264444357,
+            "Mirage": 0.5349647801663721,
+            "Nuke": 0.5435615675103876
+          }
+        }
+      }
+    },
+    "hltv:8474": {
+      "name": "100 Thieves",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.33525993397369575,
+          "bo3": 0.26473505149620613,
+          "maps": {
+            "Ancient": 0.34681837439276836,
+            "Anubis": 0.33625680434337096,
+            "Cache": 0.34767290015555385,
+            "Dust2": 0.36387958984415986,
+            "Inferno": 0.3327059368409694,
+            "Mirage": 0.32224396152413237,
+            "Nuke": 0.31633949998749766
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.3283281836243471,
+          "bo3": 0.24758483989343477,
+          "maps": {
+            "Ancient": 0.3271877310398088,
+            "Anubis": 0.3343473805545299,
+            "Cache": 0.3256930187118538,
+            "Dust2": 0.338401640242666,
+            "Inferno": 0.31493586229172876,
+            "Mirage": 0.3195308281447719,
+            "Nuke": 0.3057039261527117
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.4269294068015705,
+          "bo3": 0.39186285141525345,
+          "maps": {
+            "Ancient": 0.44009902537399626,
+            "Anubis": 0.43171911872486607,
+            "Cache": 0.42914045257159,
+            "Dust2": 0.44794849751341664,
+            "Inferno": 0.41310415382627785,
+            "Mirage": 0.4257775443726483,
+            "Nuke": 0.4042139272858593
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.4141714160998335,
+          "bo3": 0.3743966353587087,
+          "maps": {
+            "Ancient": 0.4228777384810122,
+            "Anubis": 0.40099464438608223,
+            "Cache": 0.4221704888410406,
+            "Dust2": 0.43955873687382796,
+            "Inferno": 0.41626890899492414,
+            "Mirage": 0.4067069590313153,
+            "Nuke": 0.3993994438134576
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.40623169926664454,
+          "bo3": 0.3518560809061512,
+          "maps": {
+            "Ancient": 0.3967870113099071,
+            "Anubis": 0.39142760291926026,
+            "Cache": 0.41190765225965315,
+            "Dust2": 0.4143789160751375,
+            "Inferno": 0.39526624539815725,
+            "Mirage": 0.3967035581580187,
+            "Nuke": 0.379428277526399
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.46031002391927545,
+          "bo3": 0.4424945803186334,
+          "maps": {
+            "Ancient": 0.46393686030828957,
+            "Anubis": 0.4544175141211309,
+            "Cache": 0.46841315436996134,
+            "Dust2": 0.4855304033845817,
+            "Inferno": 0.45816713215076993,
+            "Mirage": 0.4537719907002797,
+            "Nuke": 0.44341110803412415
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.4308569938899756,
+          "bo3": 0.38746803421169485,
+          "maps": {
+            "Ancient": 0.4264251481348126,
+            "Anubis": 0.41553388354512777,
+            "Cache": 0.4280988242335312,
+            "Dust2": 0.4415269261213019,
+            "Inferno": 0.4164235917065471,
+            "Mirage": 0.4212253173325325,
+            "Nuke": 0.4035145195251952
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.5833244008367383,
+          "bo3": 0.6102064640782893,
+          "maps": {
+            "Ancient": 0.5812613130280258,
+            "Anubis": 0.5675966294774251,
+            "Cache": 0.5699189093960654,
+            "Dust2": 0.5983172002854852,
+            "Inferno": 0.564955753523913,
+            "Mirage": 0.5551881572385245,
+            "Nuke": 0.5512225956194251
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.43365733640821896,
+          "bo3": 0.4014134241766632,
+          "maps": {
+            "Ancient": 0.4333761368656417,
+            "Anubis": 0.42951496719263726,
+            "Cache": 0.414958162635367,
+            "Dust2": 0.46816486220224673,
+            "Inferno": 0.42979844809922924,
+            "Mirage": 0.41917494471547195,
+            "Nuke": 0.42143922520675453
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.4981622670952706,
+          "bo3": 0.4937499077648445,
+          "maps": {
+            "Ancient": 0.4840511097201192,
+            "Anubis": 0.495597553893778,
+            "Cache": 0.5061394735877462,
+            "Dust2": 0.5211142666693638,
+            "Inferno": 0.48418733401851227,
+            "Mirage": 0.48344438398682504,
+            "Nuke": 0.489877553910748
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.4746374163907624,
+          "bo3": 0.4678979831866794,
+          "maps": {
+            "Ancient": 0.4843683905058997,
+            "Anubis": 0.47713905155733727,
+            "Cache": 0.4953387675300547,
+            "Dust2": 0.5151611346963083,
+            "Inferno": 0.4741017941000131,
+            "Mirage": 0.46544241836501016,
+            "Nuke": 0.44501837144552336
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.5622168469423455,
+          "bo3": 0.5809327462811865,
+          "maps": {
+            "Ancient": 0.5620463452419747,
+            "Anubis": 0.5525263551657256,
+            "Cache": 0.547352608796512,
+            "Dust2": 0.5737573871207386,
+            "Inferno": 0.5457857215216982,
+            "Mirage": 0.5329606341540302,
+            "Nuke": 0.5345402133083254
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.5208549038595888,
+          "bo3": 0.5322272997865558,
+          "maps": {
+            "Ancient": 0.5102995215659953,
+            "Anubis": 0.5230844691871771,
+            "Cache": 0.5173144496655471,
+            "Dust2": 0.5484814558275392,
+            "Inferno": 0.5105690700802017,
+            "Mirage": 0.5211111612450128,
+            "Nuke": 0.5125340798662855
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.43805717408517647,
+          "bo3": 0.4060376271494027,
+          "maps": {
+            "Ancient": 0.42870779937676706,
+            "Anubis": 0.42959946542131466,
+            "Cache": 0.44120451328112403,
+            "Dust2": 0.4599298990763158,
+            "Inferno": 0.4316579497767285,
+            "Mirage": 0.44497589232858525,
+            "Nuke": 0.4107283242970021
+          }
+        },
+        "hltv:4608": {
+          "name": "Natus Vincere",
+          "bo1": 0.4813602104420323,
+          "bo3": 0.47285450357770725,
+          "maps": {
+            "Ancient": 0.482702147744892,
+            "Anubis": 0.47358910177329705,
+            "Cache": 0.48227389409197025,
+            "Dust2": 0.509817146570025,
+            "Inferno": 0.4759186740013961,
+            "Mirage": 0.4797851062876076,
+            "Nuke": 0.45786794949947657
+          }
+        }
+      }
+    },
+    "hltv:4608": {
+      "name": "Natus Vincere",
+      "opponents": {
+        "hltv:4494": {
+          "name": "MOUZ",
+          "bo1": 0.35047138947696016,
+          "bo3": 0.2866230544242816,
+          "maps": {
+            "Ancient": 0.36281900133203965,
+            "Anubis": 0.36025025281784967,
+            "Cache": 0.3653434631918183,
+            "Dust2": 0.354838369361536,
+            "Inferno": 0.35321356798570774,
+            "Mirage": 0.33906574145910373,
+            "Nuke": 0.35395104711820075
+          }
+        },
+        "hltv:9565": {
+          "name": "Vitality",
+          "bo1": 0.33929180721320856,
+          "bo3": 0.26766471391008545,
+          "maps": {
+            "Ancient": 0.34260357465930497,
+            "Anubis": 0.35749676008467224,
+            "Cache": 0.34197736368771414,
+            "Dust2": 0.3274733265477045,
+            "Inferno": 0.33585496910848417,
+            "Mirage": 0.3360000193785656,
+            "Nuke": 0.34496939166184015
+          }
+        },
+        "hltv:8297": {
+          "name": "FURIA",
+          "bo1": 0.445114148995334,
+          "bo3": 0.41928168311451813,
+          "maps": {
+            "Ancient": 0.45954936939734004,
+            "Anubis": 0.4578257959613629,
+            "Cache": 0.4459336689393109,
+            "Dust2": 0.43898082534033916,
+            "Inferno": 0.4372750244424831,
+            "Mirage": 0.44588529559427464,
+            "Nuke": 0.4442306033939669
+          }
+        },
+        "hltv:11861": {
+          "name": "Aurora",
+          "bo1": 0.43182096182269336,
+          "bo3": 0.40058702091337095,
+          "maps": {
+            "Ancient": 0.4398546432070203,
+            "Anubis": 0.42683158488397077,
+            "Cache": 0.43956307620624596,
+            "Dust2": 0.4302119708856064,
+            "Inferno": 0.4401724645990507,
+            "Mirage": 0.4252423303605476,
+            "Nuke": 0.4397713404739912
+          }
+        },
+        "hltv:7020": {
+          "name": "Spirit",
+          "bo1": 0.41545388445930814,
+          "bo3": 0.37470452026927453,
+          "maps": {
+            "Ancient": 0.413466891514257,
+            "Anubis": 0.41842578071184805,
+            "Cache": 0.43074895795152385,
+            "Dust2": 0.40343559835815024,
+            "Inferno": 0.4185256161999036,
+            "Mirage": 0.41409683239775963,
+            "Nuke": 0.41993339579910866
+          }
+        },
+        "hltv:12394": {
+          "name": "BETBOOM",
+          "bo1": 0.48034140699633315,
+          "bo3": 0.470636521169263,
+          "maps": {
+            "Ancient": 0.4831973083497384,
+            "Anubis": 0.480735644892397,
+            "Cache": 0.48610814743089675,
+            "Dust2": 0.4744892799479918,
+            "Inferno": 0.4821766377757195,
+            "Mirage": 0.47505357276718024,
+            "Nuke": 0.48367175114186006
+          }
+        },
+        "hltv:11283": {
+          "name": "Falcons",
+          "bo1": 0.44054134118596816,
+          "bo3": 0.4113892730945757,
+          "maps": {
+            "Ancient": 0.44399813387685266,
+            "Anubis": 0.4403704502257001,
+            "Cache": 0.4455473243335591,
+            "Dust2": 0.4302359173400753,
+            "Inferno": 0.44017214115559544,
+            "Mirage": 0.4426038482992596,
+            "Nuke": 0.44566070363502985
+          }
+        },
+        "hltv:12468": {
+          "name": "Legacy",
+          "bo1": 0.585695788872102,
+          "bo3": 0.6300034072363553,
+          "maps": {
+            "Ancient": 0.5976329755055624,
+            "Anubis": 0.5933409657910008,
+            "Cache": 0.5872126533448457,
+            "Dust2": 0.5884500069819923,
+            "Inferno": 0.5877589233308627,
+            "Mirage": 0.5749087942202992,
+            "Nuke": 0.5925556638002678
+          }
+        },
+        "hltv:13286": {
+          "name": "FUT",
+          "bo1": 0.447083501044551,
+          "bo3": 0.4246442832706555,
+          "maps": {
+            "Ancient": 0.45002929142031517,
+            "Anubis": 0.4555952144147048,
+            "Cache": 0.43671305415374795,
+            "Dust2": 0.45869395039534233,
+            "Inferno": 0.45356577725486474,
+            "Mirage": 0.43930916598200026,
+            "Nuke": 0.46308249884110925
+          }
+        },
+        "hltv:5995": {
+          "name": "G2",
+          "bo1": 0.5076275742613878,
+          "bo3": 0.5162985058717456,
+          "maps": {
+            "Ancient": 0.5003955905750239,
+            "Anubis": 0.5220186927992525,
+            "Cache": 0.5248818629622046,
+            "Dust2": 0.5131870084492867,
+            "Inferno": 0.5080066143010288,
+            "Mirage": 0.5031219998601113,
+            "Nuke": 0.5331260571952243
+          }
+        },
+        "hltv:4411": {
+          "name": "Ninjas in Pyjamas",
+          "bo1": 0.4963182219017992,
+          "bo3": 0.4960528867878285,
+          "maps": {
+            "Ancient": 0.4981742639245849,
+            "Anubis": 0.5039498501518033,
+            "Cache": 0.5130691928324761,
+            "Dust2": 0.505325088425749,
+            "Inferno": 0.5015031452751358,
+            "Mirage": 0.4826184804600291,
+            "Nuke": 0.4873592136018654
+          }
+        },
+        "hltv:10621": {
+          "name": "1win",
+          "bo1": 0.5656300022918663,
+          "bo3": 0.6000262649301104,
+          "maps": {
+            "Ancient": 0.5771691116728717,
+            "Anubis": 0.5765312042405533,
+            "Cache": 0.564860943474914,
+            "Dust2": 0.5641259717011151,
+            "Inferno": 0.5695602642491447,
+            "Mirage": 0.5530341820731303,
+            "Nuke": 0.5762285374886498
+          }
+        },
+        "hltv:6665": {
+          "name": "Astralis",
+          "bo1": 0.5344392650337869,
+          "bo3": 0.5555048929486914,
+          "maps": {
+            "Ancient": 0.5241559162513003,
+            "Anubis": 0.5488037539884112,
+            "Cache": 0.5349975900446178,
+            "Dust2": 0.5387380587051552,
+            "Inferno": 0.5340149484716846,
+            "Mirage": 0.5414921553414602,
+            "Nuke": 0.5547631185976644
+          }
+        },
+        "hltv:7969": {
+          "name": "Nemiga",
+          "bo1": 0.456089815512623,
+          "bo3": 0.4334409723263206,
+          "maps": {
+            "Ancient": 0.4457379875529113,
+            "Anubis": 0.4556807451547933,
+            "Cache": 0.45875868993724506,
+            "Dust2": 0.450191126580109,
+            "Inferno": 0.45544597355556427,
+            "Mirage": 0.465035219833628,
+            "Nuke": 0.4564384324896123
+          }
+        },
+        "hltv:8474": {
+          "name": "100 Thieves",
+          "bo1": 0.5186397895579676,
+          "bo3": 0.5271454964222928,
+          "maps": {
+            "Ancient": 0.517297852255108,
+            "Anubis": 0.526410898226703,
+            "Cache": 0.5177261059080297,
+            "Dust2": 0.490182853429975,
+            "Inferno": 0.524081325998604,
+            "Mirage": 0.5202148937123925,
+            "Nuke": 0.5421320505005234
+          }
+        }
+      }
+    }
+  },
+  "team_intermediates": {
+    "hltv:4494": {
+      "name": "MOUZ",
+      "seed": 1,
+      "map_battles": 198,
+      "map_wins": 125,
+      "map_win_rate": 0.6313131313131313,
+      "recent_map_battles": 67,
+      "recent_map_wins": 45,
+      "recent_map_win_rate": 0.6716417910447762,
+      "model_strength_logit": 0.5196077739244727,
+      "model_strength_index": 62.70560461655623,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 5.871768915402266,
+          "Anubis": 18.695077188568515,
+          "Cache": 2.956936129139077,
+          "Dust2": 5.154652496677526,
+          "Inferno": 1.491770868826441,
+          "Mirage": 0.1966762465753668,
+          "Nuke": 1.6302534953380556
+        },
+        "pick": {
+          "Ancient": 0.7253649953263428,
+          "Anubis": 0.0,
+          "Cache": 0.0,
+          "Dust2": 0.385998371681084,
+          "Inferno": 3.351146852499133,
+          "Mirage": 8.323296785806177,
+          "Nuke": 6.36036536893579
+        }
+      },
+      "global_score": 2.4159433832169643,
+      "global_score_uncertainty": 0.2814587550225972,
+      "stage_form_sigma": 0.1
+    },
+    "hltv:9565": {
+      "name": "Vitality",
+      "seed": 2,
+      "map_battles": 178,
+      "map_wins": 129,
+      "map_win_rate": 0.7247191011235955,
+      "recent_map_battles": 57,
+      "recent_map_wins": 37,
+      "recent_map_win_rate": 0.6491228070175439,
+      "model_strength_logit": 0.5827903969234705,
+      "model_strength_index": 64.17092235726975,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 17.98366545544713,
+          "Anubis": 4.495623114880001,
+          "Cache": 2.1425683157165345,
+          "Dust2": 0.4539193005889626,
+          "Inferno": 0.3823363551445823,
+          "Mirage": 4.9612400898445035,
+          "Nuke": 4.5232979183841
+        },
+        "pick": {
+          "Ancient": 0.0,
+          "Anubis": 0.5093279049786462,
+          "Cache": 3.609411289021767,
+          "Dust2": 7.2293369412538,
+          "Inferno": 3.067433041329214,
+          "Mirage": 0.7247252809995408,
+          "Nuke": 2.630213051579074
+        }
+      },
+      "global_score": 2.4785924674690984,
+      "global_score_uncertainty": 0.28544576771877544,
+      "stage_form_sigma": 0.1
+    },
+    "hltv:8297": {
+      "name": "FURIA",
+      "seed": 3,
+      "map_battles": 230,
+      "map_wins": 132,
+      "map_win_rate": 0.5739130434782609,
+      "recent_map_battles": 93,
+      "recent_map_wins": 56,
+      "recent_map_win_rate": 0.6021505376344086,
+      "model_strength_logit": 0.10342105358512108,
+      "model_strength_index": 52.5832242545361,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 11.477101149898637,
+          "Anubis": 16.661722629411244,
+          "Cache": 5.131497432672706,
+          "Dust2": 5.47592965350421,
+          "Inferno": 5.650911120042732,
+          "Mirage": 2.29861233463844,
+          "Nuke": 1.958907839861952
+        },
+        "pick": {
+          "Ancient": 0.12158186842653569,
+          "Anubis": 0.3824474233809979,
+          "Cache": 4.0766575356741495,
+          "Dust2": 5.264470781518423,
+          "Inferno": 3.707027575344522,
+          "Mirage": 6.293321776812755,
+          "Nuke": 5.529882063552617
+        }
+      },
+      "global_score": 2.03963272986689,
+      "global_score_uncertainty": 0.24040874225092115,
+      "stage_form_sigma": 0.10089890485260093
+    },
+    "hltv:11861": {
+      "name": "Aurora",
+      "seed": 4,
+      "map_battles": 200,
+      "map_wins": 115,
+      "map_win_rate": 0.575,
+      "recent_map_battles": 58,
+      "recent_map_wins": 33,
+      "recent_map_win_rate": 0.5689655172413793,
+      "model_strength_logit": 0.1618709148035017,
+      "model_strength_index": 54.037959767960345,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 18.39310365425282,
+          "Anubis": 0.0,
+          "Cache": 6.13013777293455,
+          "Dust2": 5.181632308686931,
+          "Inferno": 5.519603536781894,
+          "Mirage": 3.9894915635249077,
+          "Nuke": 1.4444872488817855
+        },
+        "pick": {
+          "Ancient": 0.40744453889193505,
+          "Anubis": 8.609540639841887,
+          "Cache": 2.0818713402680045,
+          "Dust2": 3.9431933407834703,
+          "Inferno": 0.223405142477679,
+          "Mirage": 2.575154486548745,
+          "Nuke": 2.7323790400018813
+        }
+      },
+      "global_score": 2.082960824208413,
+      "global_score_uncertainty": 0.2907711213312287,
+      "stage_form_sigma": 0.1
+    },
+    "hltv:7020": {
+      "name": "Spirit",
+      "seed": 5,
+      "map_battles": 172,
+      "map_wins": 115,
+      "map_win_rate": 0.6686046511627907,
+      "recent_map_battles": 50,
+      "recent_map_wins": 27,
+      "recent_map_win_rate": 0.54,
+      "model_strength_logit": 0.2345204403501529,
+      "model_strength_index": 55.83628593249663,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 2.111394086025392,
+          "Anubis": 2.1462981127821004,
+          "Cache": 6.393484979338787,
+          "Dust2": 0.11716931206999752,
+          "Inferno": 19.184470582356173,
+          "Mirage": 2.3888433084704053,
+          "Nuke": 4.452524088415122
+        },
+        "pick": {
+          "Ancient": 3.819475405739072,
+          "Anubis": 2.3678060518708746,
+          "Cache": 0.0,
+          "Dust2": 10.617617438402256,
+          "Inferno": 0.0,
+          "Mirage": 2.3737975101501565,
+          "Nuke": 0.47566872837029645
+        }
+      },
+      "global_score": 2.1551434165493197,
+      "global_score_uncertainty": 0.2577296495175173,
+      "stage_form_sigma": 0.1
+    },
+    "hltv:12394": {
+      "name": "BETBOOM",
+      "seed": 6,
+      "map_battles": 221,
+      "map_wins": 132,
+      "map_win_rate": 0.5972850678733032,
+      "recent_map_battles": 60,
+      "recent_map_wins": 32,
+      "recent_map_win_rate": 0.5333333333333333,
+      "model_strength_logit": -0.04454051781308922,
+      "model_strength_index": 48.8866711057648,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 3.3471017044181166,
+          "Anubis": 0.7432005067059322,
+          "Cache": 6.351125085235315,
+          "Dust2": 4.4537012355745205,
+          "Inferno": 15.613522399855167,
+          "Mirage": 2.4178394430050245,
+          "Nuke": 0.36503298489498326
+        },
+        "pick": {
+          "Ancient": 1.924529495959356,
+          "Anubis": 4.662925233516162,
+          "Cache": 0.7303534223050364,
+          "Dust2": 1.1047105561645993,
+          "Inferno": 0.0,
+          "Mirage": 3.837944191969133,
+          "Nuke": 3.4557165798578606
+        }
+      },
+      "global_score": 1.8976382643164942,
+      "global_score_uncertainty": 0.2574235369383154,
+      "stage_form_sigma": 0.1
+    },
+    "hltv:11283": {
+      "name": "Falcons",
+      "seed": 7,
+      "map_battles": 172,
+      "map_wins": 102,
+      "map_win_rate": 0.5930232558139535,
+      "recent_map_battles": 46,
+      "recent_map_wins": 24,
+      "recent_map_win_rate": 0.5217391304347826,
+      "model_strength_logit": 0.12717296022067623,
+      "model_strength_index": 53.17504600037453,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 2.6638920833472217,
+          "Anubis": 0.8709155487614123,
+          "Cache": 9.432018956002404,
+          "Dust2": 0.22315541732107352,
+          "Inferno": 4.235929837020677,
+          "Mirage": 2.5334485807903113,
+          "Nuke": 3.7152021191814257
+        },
+        "pick": {
+          "Ancient": 2.440946198530284,
+          "Anubis": 3.0359367178473113,
+          "Cache": 0.0,
+          "Dust2": 6.11780435685816,
+          "Inferno": 0.0927829993898314,
+          "Mirage": 1.832932924675339,
+          "Nuke": 0.6023480903798206
+        }
+      },
+      "global_score": 2.0568702367619385,
+      "global_score_uncertainty": 0.27496939613887933,
+      "stage_form_sigma": 0.1
+    },
+    "hltv:12468": {
+      "name": "Legacy",
+      "seed": 8,
+      "map_battles": 190,
+      "map_wins": 108,
+      "map_win_rate": 0.5684210526315789,
+      "recent_map_battles": 49,
+      "recent_map_wins": 23,
+      "recent_map_win_rate": 0.46938775510204084,
+      "model_strength_logit": -0.516287779597382,
+      "model_strength_index": 37.37206838857281,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 1.9445707981504587,
+          "Anubis": 11.04463588510179,
+          "Cache": 3.3545168736819315,
+          "Dust2": 0.139807079790686,
+          "Inferno": 2.3147101722689256,
+          "Mirage": 0.8641270224619746,
+          "Nuke": 4.397517528385276
+        },
+        "pick": {
+          "Ancient": 2.809126734108822,
+          "Anubis": 0.04740615765936407,
+          "Cache": 0.0,
+          "Dust2": 3.7858284981622865,
+          "Inferno": 1.7988011591729711,
+          "Mirage": 3.9666901761466073,
+          "Nuke": 0.07881158951396619
+        }
+      },
+      "global_score": 1.464028927434823,
+      "global_score_uncertainty": 0.4257623620763192,
+      "stage_form_sigma": 0.1
+    },
+    "hltv:13286": {
+      "name": "FUT",
+      "seed": 9,
+      "map_battles": 164,
+      "map_wins": 92,
+      "map_win_rate": 0.5609756097560976,
+      "recent_map_battles": 19,
+      "recent_map_wins": 12,
+      "recent_map_win_rate": 0.631578947368421,
+      "model_strength_logit": 0.08303119254938242,
+      "model_strength_index": 52.07458806888238,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 0.4013697399581698,
+          "Anubis": 3.3325212666063737,
+          "Cache": 4.118142583487582,
+          "Dust2": 3.991093213911803,
+          "Inferno": 10.385643432729356,
+          "Mirage": 0.17774550018654503,
+          "Nuke": 1.7516530684947664
+        },
+        "pick": {
+          "Ancient": 2.861319080137784,
+          "Anubis": 1.1178859843520597,
+          "Cache": 0.28135064794345865,
+          "Dust2": 1.6892839150121315,
+          "Inferno": 0.0,
+          "Mirage": 2.9580263136996727,
+          "Nuke": 0.05010916387964488
+        }
+      },
+      "global_score": 2.0125882319416553,
+      "global_score_uncertainty": 0.35944721045579553,
+      "stage_form_sigma": 0.1
+    },
+    "hltv:5995": {
+      "name": "G2",
+      "seed": 10,
+      "map_battles": 212,
+      "map_wins": 114,
+      "map_win_rate": 0.5377358490566038,
+      "recent_map_battles": 57,
+      "recent_map_wins": 26,
+      "recent_map_win_rate": 0.45614035087719296,
+      "model_strength_logit": -0.17232441224971232,
+      "model_strength_index": 45.702519160290514,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 0.395098329997874,
+          "Anubis": 9.135667192833374,
+          "Cache": 9.716772364383043,
+          "Dust2": 1.70092447154058,
+          "Inferno": 0.40445768135471916,
+          "Mirage": 2.737447413603114,
+          "Nuke": 15.152516261687927
+        },
+        "pick": {
+          "Ancient": 4.884828902608235,
+          "Anubis": 0.6190117279791006,
+          "Cache": 0.41179550863378656,
+          "Dust2": 2.1042401748766877,
+          "Inferno": 4.758972045554669,
+          "Mirage": 3.145229537223318,
+          "Nuke": 0.0
+        }
+      },
+      "global_score": 1.7673160598852804,
+      "global_score_uncertainty": 0.2837515346037047,
+      "stage_form_sigma": 0.1
+    },
+    "hltv:4411": {
+      "name": "Ninjas in Pyjamas",
+      "seed": 11,
+      "map_battles": 219,
+      "map_wins": 122,
+      "map_win_rate": 0.5570776255707762,
+      "recent_map_battles": 87,
+      "recent_map_wins": 53,
+      "recent_map_win_rate": 0.6091954022988506,
+      "model_strength_logit": -0.11169688488154207,
+      "model_strength_index": 47.21047749376339,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 4.1914511422023315,
+          "Anubis": 19.927156336326025,
+          "Cache": 7.5445132689577825,
+          "Dust2": 14.227601848193267,
+          "Inferno": 10.938012050447242,
+          "Mirage": 6.379860393522613,
+          "Nuke": 1.1381310345878224
+        },
+        "pick": {
+          "Ancient": 2.810578794700647,
+          "Anubis": 0.4362245290582019,
+          "Cache": 4.82938012684907,
+          "Dust2": 0.0,
+          "Inferno": 1.1177166087615464,
+          "Mirage": 2.579335638329385,
+          "Nuke": 5.483304960483927
+        }
+      },
+      "global_score": 1.8188411725464517,
+      "global_score_uncertainty": 0.26995290698861024,
+      "stage_form_sigma": 0.10321040774151322
+    },
+    "hltv:10621": {
+      "name": "1win",
+      "seed": 12,
+      "map_battles": 242,
+      "map_wins": 141,
+      "map_win_rate": 0.5826446280991735,
+      "recent_map_battles": 50,
+      "recent_map_wins": 29,
+      "recent_map_win_rate": 0.58,
+      "model_strength_logit": -0.4191556660578153,
+      "model_strength_index": 39.6718809474665,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 5.559849693836776,
+          "Anubis": 3.309554718838608,
+          "Cache": 1.6519727313438142,
+          "Dust2": 0.7602434069879288,
+          "Inferno": 9.748462138057088,
+          "Mirage": 2.6420394125064233,
+          "Nuke": 20.16692216322905
+        },
+        "pick": {
+          "Ancient": 1.030107521845806,
+          "Anubis": 1.1241478366752795,
+          "Cache": 1.9994857730939697,
+          "Dust2": 12.373133409162577,
+          "Inferno": 0.0,
+          "Mirage": 1.171282344085667,
+          "Nuke": 0.0
+        }
+      },
+      "global_score": 1.5448038782843958,
+      "global_score_uncertainty": 0.2722910156825516,
+      "stage_form_sigma": 0.1
+    },
+    "hltv:6665": {
+      "name": "Astralis",
+      "seed": 13,
+      "map_battles": 189,
+      "map_wins": 101,
+      "map_win_rate": 0.5343915343915344,
+      "recent_map_battles": 63,
+      "recent_map_wins": 36,
+      "recent_map_win_rate": 0.5714285714285714,
+      "model_strength_logit": -0.2846253881136796,
+      "model_strength_index": 42.93201672202731,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 0.0,
+          "Anubis": 12.10733402613142,
+          "Cache": 0.5896542032325551,
+          "Dust2": 4.601496734205756,
+          "Inferno": 3.202336896319808,
+          "Mirage": 5.6577402718796375,
+          "Nuke": 4.303985083164652
+        },
+        "pick": {
+          "Ancient": 7.074588817222131,
+          "Anubis": 0.0,
+          "Cache": 2.049028210034085,
+          "Dust2": 0.9726549474122855,
+          "Inferno": 0.39023668245402243,
+          "Mirage": 0.45494830360484345,
+          "Nuke": 0.48904359889097326
+        }
+      },
+      "global_score": 1.6598564690432298,
+      "global_score_uncertainty": 0.38451750179566585,
+      "stage_form_sigma": 0.1
+    },
+    "hltv:7969": {
+      "name": "Nemiga",
+      "seed": 14,
+      "map_battles": 321,
+      "map_wins": 212,
+      "map_win_rate": 0.660436137071651,
+      "recent_map_battles": 109,
+      "recent_map_wins": 80,
+      "recent_map_win_rate": 0.7339449541284404,
+      "model_strength_logit": 0.06122580501703754,
+      "model_strength_index": 51.53016715667208,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 6.5238076077067815,
+          "Anubis": 3.143838507652351,
+          "Cache": 5.925095530366516,
+          "Dust2": 10.479564249349465,
+          "Inferno": 28.096620851382504,
+          "Mirage": 9.133311657219151,
+          "Nuke": 10.2500385986555
+        },
+        "pick": {
+          "Ancient": 8.524784683537893,
+          "Anubis": 7.723596266815181,
+          "Cache": 8.340399186529613,
+          "Dust2": 0.7319027405175103,
+          "Inferno": 0.0,
+          "Mirage": 4.4943554824171414,
+          "Nuke": 3.9790993337827336
+        }
+      },
+      "global_score": 1.99769340519362,
+      "global_score_uncertainty": 0.23695020126030442,
+      "stage_form_sigma": 0.1
+    },
+    "hltv:8474": {
+      "name": "100 Thieves",
+      "seed": 15,
+      "map_battles": 225,
+      "map_wins": 144,
+      "map_win_rate": 0.64,
+      "recent_map_battles": 80,
+      "recent_map_wins": 54,
+      "recent_map_win_rate": 0.675,
+      "model_strength_logit": -0.19252061950952193,
+      "model_strength_index": 45.201795495258544,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 10.71280823938682,
+          "Anubis": 13.517238030481867,
+          "Cache": 20.13416815418459,
+          "Dust2": 1.600244538391495,
+          "Inferno": 6.697569373814899,
+          "Mirage": 12.043761583295534,
+          "Nuke": 10.895508879428064
+        },
+        "pick": {
+          "Ancient": 1.4399680048377943,
+          "Anubis": 1.6093241051287013,
+          "Cache": 0.0,
+          "Dust2": 14.581720056876181,
+          "Inferno": 2.583085853491542,
+          "Mirage": 2.7842856218791634,
+          "Nuke": 1.3419742116669398
+        }
+      },
+      "global_score": 1.7441932972557992,
+      "global_score_uncertainty": 0.23519458777663432,
+      "stage_form_sigma": 0.1
+    },
+    "hltv:4608": {
+      "name": "Natus Vincere",
+      "seed": 16,
+      "map_battles": 186,
+      "map_wins": 104,
+      "map_win_rate": 0.5591397849462365,
+      "recent_map_battles": 60,
+      "recent_map_wins": 33,
+      "recent_map_win_rate": 0.55,
+      "model_strength_logit": -0.13248926915107256,
+      "model_strength_index": 46.69260486068511,
+      "veto_preferences": {
+        "ban": {
+          "Ancient": 5.466248369664054,
+          "Anubis": 4.348884846906537,
+          "Cache": 4.206469957045038,
+          "Dust2": 10.178110646440468,
+          "Inferno": 3.7971198659705316,
+          "Mirage": 3.125706513493089,
+          "Nuke": 8.937742063892786
+        },
+        "pick": {
+          "Ancient": 4.571400718219511,
+          "Anubis": 1.3953450282695383,
+          "Cache": 4.700180930153822,
+          "Dust2": 0.7103818695644879,
+          "Inferno": 2.9629277483381324,
+          "Mirage": 2.9902959527877657,
+          "Nuke": 0.951611868845527
+        }
+      },
+      "global_score": 1.8166505244431443,
+      "global_score_uncertainty": 0.2550233093125464,
+      "stage_form_sigma": 0.1
+    }
+  },
+  "opening_predictions": [
+    {
+      "team1_id": "hltv:11283",
+      "team2_id": "hltv:8474",
+      "start": "2026-12-02T04:00:00Z",
+      "model_probability": 0.612531965788305,
+      "market_probability": 0.705,
+      "blended_probability": 0.6367489899166022,
+      "lambda_match": 0.25,
+      "market_id": "7500225",
+      "snapshot_at": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "team1_id": "hltv:12394",
+      "team2_id": "hltv:7969",
+      "start": "2026-12-02T04:00:00Z",
+      "model_probability": 0.46385620517673004,
+      "market_probability": 0.565,
+      "blended_probability": 0.4891889544780993,
+      "lambda_match": 0.25,
+      "market_id": "7500660",
+      "snapshot_at": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "team1_id": "hltv:7020",
+      "team2_id": "hltv:6665",
+      "start": "2026-12-02T06:30:00Z",
+      "model_probability": 0.6781657830600744,
+      "market_probability": 0.795,
+      "blended_probability": 0.7105073628519454,
+      "lambda_match": 0.25,
+      "market_id": "7499713",
+      "snapshot_at": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "team1_id": "hltv:4494",
+      "team2_id": "hltv:13286",
+      "start": "2026-12-02T06:30:00Z",
+      "model_probability": 0.6465520327877603,
+      "market_probability": 0.645,
+      "blended_probability": 0.6461643126249417,
+      "lambda_match": 0.25,
+      "market_id": "7499702",
+      "snapshot_at": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "team1_id": "hltv:9565",
+      "team2_id": "hltv:5995",
+      "start": "2026-12-02T09:00:00Z",
+      "model_probability": 0.7486426730623896,
+      "market_probability": 0.775,
+      "blended_probability": 0.7554198000509161,
+      "lambda_match": 0.25,
+      "market_id": "7499691",
+      "snapshot_at": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "team1_id": "hltv:12468",
+      "team2_id": "hltv:4608",
+      "start": "2026-12-02T09:00:00Z",
+      "model_probability": 0.3699965927636447,
+      "market_probability": 0.285,
+      "blended_probability": 0.34770966785317786,
+      "lambda_match": 0.25,
+      "market_id": "7504305",
+      "snapshot_at": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "team1_id": "hltv:8297",
+      "team2_id": "hltv:4411",
+      "start": "2026-12-02T11:30:00Z",
+      "model_probability": 0.5761536197399346,
+      "market_probability": 0.745,
+      "blended_probability": 0.6220556518983421,
+      "lambda_match": 0.25,
+      "market_id": "7504316",
+      "snapshot_at": "2026-12-01T17:00:00+00:00"
+    },
+    {
+      "team1_id": "hltv:11861",
+      "team2_id": "hltv:10621",
+      "start": "2026-12-02T11:30:00Z",
+      "model_probability": 0.6950780146132055,
+      "market_probability": 0.635,
+      "blended_probability": 0.680573366484142,
+      "lambda_match": 0.25,
+      "market_id": "7504327",
+      "snapshot_at": "2026-12-01T17:00:00+00:00"
+    }
+  ],
+  "opening_market_count": 8,
+  "market_lambda_match": 0.25,
+  "market_lock_at": "2026-12-02T04:00:00Z",
+  "market_snapshot_at": "2026-12-01T17:00:00+00:00",
+  "simulation_workers": 8,
+  "major_stage_training": {
+    "Stage 1": {
+      "event_id": "hltv:9303",
+      "series": 33,
+      "maps": 53,
+      "maps_exempted_from_post_vrs_discount": 53
+    },
+    "Stage 2": {
+      "event_id": "hltv:9304",
+      "series": 33,
+      "maps": 53,
+      "maps_exempted_from_post_vrs_discount": 53
+    }
+  },
+  "validation": {
+    "seed": 20261203,
+    "simulations": 500000,
+    "recommendations": [
+      {
+        "selection": [
+          {
+            "team_id": "hltv:4494",
+            "name": "MOUZ",
+            "slot": "3-0"
+          },
+          {
+            "team_id": "hltv:9565",
+            "name": "Vitality",
+            "slot": "3-0"
+          },
+          {
+            "team_id": "hltv:11283",
+            "name": "Falcons",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:11861",
+            "name": "Aurora",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:13286",
+            "name": "FUT",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:4608",
+            "name": "Natus Vincere",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:7020",
+            "name": "Spirit",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:8297",
+            "name": "FURIA",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:12468",
+            "name": "Legacy",
+            "slot": "0-3"
+          },
+          {
+            "team_id": "hltv:6665",
+            "name": "Astralis",
+            "slot": "0-3"
+          }
+        ],
+        "pass_probability": 0.314949546399615,
+        "expected_correct": 3.8442897640755813,
+        "standard_error": 0.0007121973096449414,
+        "confidence_interval_95": [
+          0.3135536396727109,
+          0.31634545312651907
+        ]
+      },
+      {
+        "selection": [
+          {
+            "team_id": "hltv:11861",
+            "name": "Aurora",
+            "slot": "3-0"
+          },
+          {
+            "team_id": "hltv:9565",
+            "name": "Vitality",
+            "slot": "3-0"
+          },
+          {
+            "team_id": "hltv:11283",
+            "name": "Falcons",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:13286",
+            "name": "FUT",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:4494",
+            "name": "MOUZ",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:4608",
+            "name": "Natus Vincere",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:7020",
+            "name": "Spirit",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:8297",
+            "name": "FURIA",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:12468",
+            "name": "Legacy",
+            "slot": "0-3"
+          },
+          {
+            "team_id": "hltv:6665",
+            "name": "Astralis",
+            "slot": "0-3"
+          }
+        ],
+        "pass_probability": 0.3139278782550925,
+        "expected_correct": 3.8397815156595754,
+        "standard_error": 0.0007185274603985784,
+        "confidence_interval_95": [
+          0.3125195644327113,
+          0.3153361920774737
+        ],
+        "primary_pass_gap": 0.0010216681445224807,
+        "primary_pass_gap_interval_95": [
+          -0.0004233787978409004,
+          0.0024667150868858618
+        ]
+      },
+      {
+        "selection": [
+          {
+            "team_id": "hltv:4494",
+            "name": "MOUZ",
+            "slot": "3-0"
+          },
+          {
+            "team_id": "hltv:9565",
+            "name": "Vitality",
+            "slot": "3-0"
+          },
+          {
+            "team_id": "hltv:11283",
+            "name": "Falcons",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:11861",
+            "name": "Aurora",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:13286",
+            "name": "FUT",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:4608",
+            "name": "Natus Vincere",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:7020",
+            "name": "Spirit",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:8297",
+            "name": "FURIA",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:10621",
+            "name": "1win",
+            "slot": "0-3"
+          },
+          {
+            "team_id": "hltv:12468",
+            "name": "Legacy",
+            "slot": "0-3"
+          }
+        ],
+        "pass_probability": 0.3115073830464814,
+        "expected_correct": 3.8305504210868424,
+        "standard_error": 0.0007071856281731432,
+        "confidence_interval_95": [
+          0.31012129921526205,
+          0.31289346687770075
+        ],
+        "primary_pass_gap": 0.003442163353133576,
+        "primary_pass_gap_interval_95": [
+          0.002472887862657793,
+          0.004411438843609359
+        ]
+      },
+      {
+        "selection": [
+          {
+            "team_id": "hltv:11861",
+            "name": "Aurora",
+            "slot": "3-0"
+          },
+          {
+            "team_id": "hltv:9565",
+            "name": "Vitality",
+            "slot": "3-0"
+          },
+          {
+            "team_id": "hltv:11283",
+            "name": "Falcons",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:13286",
+            "name": "FUT",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:4494",
+            "name": "MOUZ",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:4608",
+            "name": "Natus Vincere",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:7020",
+            "name": "Spirit",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:8297",
+            "name": "FURIA",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:10621",
+            "name": "1win",
+            "slot": "0-3"
+          },
+          {
+            "team_id": "hltv:12468",
+            "name": "Legacy",
+            "slot": "0-3"
+          }
+        ],
+        "pass_probability": 0.3112594743844975,
+        "expected_correct": 3.8260421726707805,
+        "standard_error": 0.0007135735076312287,
+        "confidence_interval_95": [
+          0.3098608703095403,
+          0.31265807845945476
+        ],
+        "primary_pass_gap": 0.0036900720151174515,
+        "primary_pass_gap_interval_95": [
+          0.0021494120322409055,
+          0.005230731997993997
+        ]
+      },
+      {
+        "selection": [
+          {
+            "team_id": "hltv:4494",
+            "name": "MOUZ",
+            "slot": "3-0"
+          },
+          {
+            "team_id": "hltv:9565",
+            "name": "Vitality",
+            "slot": "3-0"
+          },
+          {
+            "team_id": "hltv:11283",
+            "name": "Falcons",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:11861",
+            "name": "Aurora",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:12394",
+            "name": "BETBOOM",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:13286",
+            "name": "FUT",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:7020",
+            "name": "Spirit",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:8297",
+            "name": "FURIA",
+            "slot": "advance"
+          },
+          {
+            "team_id": "hltv:12468",
+            "name": "Legacy",
+            "slot": "0-3"
+          },
+          {
+            "team_id": "hltv:6665",
+            "name": "Astralis",
+            "slot": "0-3"
+          }
+        ],
+        "pass_probability": 0.3047998265103973,
+        "expected_correct": 3.806190282322136,
+        "standard_error": 0.0006946695623163905,
+        "confidence_interval_95": [
+          0.30343827416825714,
+          0.3061613788525374
+        ],
+        "primary_pass_gap": 0.010149719889217701,
+        "primary_pass_gap_interval_95": [
+          0.00909506696098334,
+          0.011204372817452062
+        ]
+      }
+    ],
+    "same_model_and_markets": true,
+    "selection_fixed_from_primary_run": true,
+    "weighted_effective_simulations": 451098.3059968453,
+    "elapsed_seconds": 131.77877949999674
+  },
+  "elapsed_seconds": {
+    "setup": 42.84816619999765,
+    "primary_simulation": 138.24681569999666,
+    "total": 361.59452359999705
+  }
+}

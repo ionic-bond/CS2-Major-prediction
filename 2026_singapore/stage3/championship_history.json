@@ -1,0 +1,1570 @@
+{
+  "schema_version": 1,
+  "source": "polymarket_clob_prices_history",
+  "collected_at": "2026-12-01T18:37:35+00:00",
+  "start_ts": 1796146200,
+  "end_ts": 1796150205,
+  "interval": "",
+  "fidelity": 5,
+  "bucket_seconds": 3600,
+  "market_file": "Z:\\Program\\Github\\CS2-Major-prediction\\2026_singapore\\stage3\\championship_markets.json",
+  "markets": [
+    {
+      "market_id": "6684987",
+      "market_slug": "will-mouz-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:4494",
+      "team2_id": null,
+      "yes_token_id": "28156084479458453900166131626962611451986165185010360331286965073737503053773",
+      "no_token_id": "35682859727525593806209021522198839576573577569683632853700444357759960285993",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.165,
+      "no_price": 0.835,
+      "market_probability": 0.165,
+      "price_pair_complete": true,
+      "liquidity": "110625.7958",
+      "volume": "128332.35557100001",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=28156084479458453900166131626962611451986165185010360331286965073737503053773&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "d71a85355c242da8daa7daf5c358a218462f7d3ce113ae10b3818e8fb509061b",
+        "fetched_at": "2026-12-01T18:36:47+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=35682859727525593806209021522198839576573577569683632853700444357759960285993&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "da8cc4652a1bcdc58e5942c632b553087c368286f6553dedfc294f593582b148",
+        "fetched_at": "2026-12-01T18:36:48+00:00"
+      }
+    },
+    {
+      "market_id": "6684987",
+      "market_slug": "will-mouz-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:4494",
+      "team2_id": null,
+      "yes_token_id": "28156084479458453900166131626962611451986165185010360331286965073737503053773",
+      "no_token_id": "35682859727525593806209021522198839576573577569683632853700444357759960285993",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.165,
+      "no_price": 0.835,
+      "market_probability": 0.165,
+      "price_pair_complete": true,
+      "liquidity": "110625.7958",
+      "volume": "128332.35557100001",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=28156084479458453900166131626962611451986165185010360331286965073737503053773&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "d71a85355c242da8daa7daf5c358a218462f7d3ce113ae10b3818e8fb509061b",
+        "fetched_at": "2026-12-01T18:36:47+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=35682859727525593806209021522198839576573577569683632853700444357759960285993&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "da8cc4652a1bcdc58e5942c632b553087c368286f6553dedfc294f593582b148",
+        "fetched_at": "2026-12-01T18:36:48+00:00"
+      }
+    },
+    {
+      "market_id": "6684985",
+      "market_slug": "will-vitality-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:9565",
+      "team2_id": null,
+      "yes_token_id": "17398589075818351186214348193436104679000612043849277413206521415465817153618",
+      "no_token_id": "36777485366349545580637329130993657010868529857067013533047242155658425412116",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.295,
+      "no_price": 0.705,
+      "market_probability": 0.295,
+      "price_pair_complete": true,
+      "liquidity": "95114.9415",
+      "volume": "128044.134803",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=17398589075818351186214348193436104679000612043849277413206521415465817153618&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "aeef1fa7c478cc34d2c5559779dc57cef572efa0aa8601865046d90a23f6a33c",
+        "fetched_at": "2026-12-01T18:36:50+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=36777485366349545580637329130993657010868529857067013533047242155658425412116&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "8cd938dd4db4e48e897423bdb48fb1c0fd18ab1d780313448b7f27da663c2963",
+        "fetched_at": "2026-12-01T18:36:51+00:00"
+      }
+    },
+    {
+      "market_id": "6684985",
+      "market_slug": "will-vitality-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:9565",
+      "team2_id": null,
+      "yes_token_id": "17398589075818351186214348193436104679000612043849277413206521415465817153618",
+      "no_token_id": "36777485366349545580637329130993657010868529857067013533047242155658425412116",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.295,
+      "no_price": 0.705,
+      "market_probability": 0.295,
+      "price_pair_complete": true,
+      "liquidity": "95114.9415",
+      "volume": "128044.134803",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=17398589075818351186214348193436104679000612043849277413206521415465817153618&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "aeef1fa7c478cc34d2c5559779dc57cef572efa0aa8601865046d90a23f6a33c",
+        "fetched_at": "2026-12-01T18:36:50+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=36777485366349545580637329130993657010868529857067013533047242155658425412116&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "8cd938dd4db4e48e897423bdb48fb1c0fd18ab1d780313448b7f27da663c2963",
+        "fetched_at": "2026-12-01T18:36:51+00:00"
+      }
+    },
+    {
+      "market_id": "6684984",
+      "market_slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:8297",
+      "team2_id": null,
+      "yes_token_id": "21449974998058969470633012519434032326778555080921351600243940089382423955930",
+      "no_token_id": "107284318603127824141296897317338592741299671696589656327590665033388481497376",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.165,
+      "no_price": 0.835,
+      "market_probability": 0.165,
+      "price_pair_complete": true,
+      "liquidity": "124410.0955",
+      "volume": "311209.058039",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=21449974998058969470633012519434032326778555080921351600243940089382423955930&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "f4ca52acc8c228c4fc5a30f2f6bcbd3766d3e5d450d4c7a851da71a98ff43170",
+        "fetched_at": "2026-12-01T18:36:53+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=107284318603127824141296897317338592741299671696589656327590665033388481497376&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "480ef09d4bfc696de963bc20b9e0a018008e8f3aef05436fab57072452e24a22",
+        "fetched_at": "2026-12-01T18:36:54+00:00"
+      }
+    },
+    {
+      "market_id": "6684984",
+      "market_slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:8297",
+      "team2_id": null,
+      "yes_token_id": "21449974998058969470633012519434032326778555080921351600243940089382423955930",
+      "no_token_id": "107284318603127824141296897317338592741299671696589656327590665033388481497376",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.135,
+      "no_price": 0.865,
+      "market_probability": 0.135,
+      "price_pair_complete": true,
+      "liquidity": "124410.0955",
+      "volume": "311209.058039",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=21449974998058969470633012519434032326778555080921351600243940089382423955930&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "f4ca52acc8c228c4fc5a30f2f6bcbd3766d3e5d450d4c7a851da71a98ff43170",
+        "fetched_at": "2026-12-01T18:36:53+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=107284318603127824141296897317338592741299671696589656327590665033388481497376&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "480ef09d4bfc696de963bc20b9e0a018008e8f3aef05436fab57072452e24a22",
+        "fetched_at": "2026-12-01T18:36:54+00:00"
+      }
+    },
+    {
+      "market_id": "6684988",
+      "market_slug": "will-aurora-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:11861",
+      "team2_id": null,
+      "yes_token_id": "2198747309080498868041720534147596376739821460553495976107542057130088083171",
+      "no_token_id": "40287841181956166512677833772473768479760240466582396725689826667188629800757",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.023,
+      "no_price": 0.977,
+      "market_probability": 0.023,
+      "price_pair_complete": true,
+      "liquidity": "56190.95471",
+      "volume": "84619.704813",
+      "spread": 0.002,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=2198747309080498868041720534147596376739821460553495976107542057130088083171&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "763e9ebab7ae3bfbb8df7072197b9e167e30ca909f144c7b1ef97892b49788b8",
+        "fetched_at": "2026-12-01T18:36:56+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=40287841181956166512677833772473768479760240466582396725689826667188629800757&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "d8f81244be700b2db4997e1cccb804858d5c1b5db22d7d81f94080436e4df02c",
+        "fetched_at": "2026-12-01T18:36:57+00:00"
+      }
+    },
+    {
+      "market_id": "6684988",
+      "market_slug": "will-aurora-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:11861",
+      "team2_id": null,
+      "yes_token_id": "2198747309080498868041720534147596376739821460553495976107542057130088083171",
+      "no_token_id": "40287841181956166512677833772473768479760240466582396725689826667188629800757",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.023,
+      "no_price": 0.977,
+      "market_probability": 0.023,
+      "price_pair_complete": true,
+      "liquidity": "56190.95471",
+      "volume": "84619.704813",
+      "spread": 0.002,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=2198747309080498868041720534147596376739821460553495976107542057130088083171&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "763e9ebab7ae3bfbb8df7072197b9e167e30ca909f144c7b1ef97892b49788b8",
+        "fetched_at": "2026-12-01T18:36:56+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=40287841181956166512677833772473768479760240466582396725689826667188629800757&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "d8f81244be700b2db4997e1cccb804858d5c1b5db22d7d81f94080436e4df02c",
+        "fetched_at": "2026-12-01T18:36:57+00:00"
+      }
+    },
+    {
+      "market_id": "6684986",
+      "market_slug": "will-spirit-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:7020",
+      "team2_id": null,
+      "yes_token_id": "35890925428683820969643047597154941081449004447609238803696007879631237882551",
+      "no_token_id": "16164489746425838433589760162477021563252229776914369677965792264740316637907",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.145,
+      "no_price": 0.855,
+      "market_probability": 0.145,
+      "price_pair_complete": true,
+      "liquidity": "57586.9799",
+      "volume": "133526.73839199997",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=35890925428683820969643047597154941081449004447609238803696007879631237882551&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "c124bad238e1e14e336f54eb8a3a1386d71dcf53e5d0d63d91082a57e0abeb11",
+        "fetched_at": "2026-12-01T18:36:59+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=16164489746425838433589760162477021563252229776914369677965792264740316637907&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "56f6485c664e21f6e53b0dfcae244836b8296ee6c08a69b60f905bb6d13ee5fb",
+        "fetched_at": "2026-12-01T18:37:00+00:00"
+      }
+    },
+    {
+      "market_id": "6684986",
+      "market_slug": "will-spirit-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:7020",
+      "team2_id": null,
+      "yes_token_id": "35890925428683820969643047597154941081449004447609238803696007879631237882551",
+      "no_token_id": "16164489746425838433589760162477021563252229776914369677965792264740316637907",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.145,
+      "no_price": 0.855,
+      "market_probability": 0.145,
+      "price_pair_complete": true,
+      "liquidity": "57586.9799",
+      "volume": "133526.73839199997",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=35890925428683820969643047597154941081449004447609238803696007879631237882551&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "c124bad238e1e14e336f54eb8a3a1386d71dcf53e5d0d63d91082a57e0abeb11",
+        "fetched_at": "2026-12-01T18:36:59+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=16164489746425838433589760162477021563252229776914369677965792264740316637907&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "56f6485c664e21f6e53b0dfcae244836b8296ee6c08a69b60f905bb6d13ee5fb",
+        "fetched_at": "2026-12-01T18:37:00+00:00"
+      }
+    },
+    {
+      "market_id": "6684990",
+      "market_slug": "will-betboom-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:12394",
+      "team2_id": null,
+      "yes_token_id": "93839123996452253886189201200651566471608012670067071961481987957270548766711",
+      "no_token_id": "40740948594165620249939638819684989206145428400708697656464983732601437226713",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.0185,
+      "no_price": 0.9815,
+      "market_probability": 0.0185,
+      "price_pair_complete": true,
+      "liquidity": "44743.47389",
+      "volume": "85688.200572",
+      "spread": 0.005,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=93839123996452253886189201200651566471608012670067071961481987957270548766711&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "dfa770ab76af468f793461f0b6ad7775ca0b0a2cb5ed21358f672a39a8b9a202",
+        "fetched_at": "2026-12-01T18:37:03+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=40740948594165620249939638819684989206145428400708697656464983732601437226713&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "3b061253aa69d57a999ff82ea074b58b29d6e605849d23242cb3aaa082b199ae",
+        "fetched_at": "2026-12-01T18:37:03+00:00"
+      }
+    },
+    {
+      "market_id": "6684990",
+      "market_slug": "will-betboom-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:12394",
+      "team2_id": null,
+      "yes_token_id": "93839123996452253886189201200651566471608012670067071961481987957270548766711",
+      "no_token_id": "40740948594165620249939638819684989206145428400708697656464983732601437226713",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.0185,
+      "no_price": 0.9815,
+      "market_probability": 0.0185,
+      "price_pair_complete": true,
+      "liquidity": "44743.47389",
+      "volume": "85688.200572",
+      "spread": 0.005,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=93839123996452253886189201200651566471608012670067071961481987957270548766711&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "dfa770ab76af468f793461f0b6ad7775ca0b0a2cb5ed21358f672a39a8b9a202",
+        "fetched_at": "2026-12-01T18:37:03+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=40740948594165620249939638819684989206145428400708697656464983732601437226713&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "3b061253aa69d57a999ff82ea074b58b29d6e605849d23242cb3aaa082b199ae",
+        "fetched_at": "2026-12-01T18:37:03+00:00"
+      }
+    },
+    {
+      "market_id": "6684989",
+      "market_slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:11283",
+      "team2_id": null,
+      "yes_token_id": "68083851799138952935037671207478892387577818798843594388346445204050555389517",
+      "no_token_id": "46326583747362320487792250903792661153994213707333979364388453821224380711650",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.075,
+      "no_price": 0.925,
+      "market_probability": 0.075,
+      "price_pair_complete": true,
+      "liquidity": "67178.9562",
+      "volume": "140289.658786",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=68083851799138952935037671207478892387577818798843594388346445204050555389517&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "a2b05313b3e7f17de7db3b7dfa5cf75d5d6ea7f853054634609c25500af7506a",
+        "fetched_at": "2026-12-01T18:37:05+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=46326583747362320487792250903792661153994213707333979364388453821224380711650&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "dbacd52f97431e2dc98080ed776f4aa7225792ca07aa2692a6b50f6f582d0583",
+        "fetched_at": "2026-12-01T18:37:07+00:00"
+      }
+    },
+    {
+      "market_id": "6684989",
+      "market_slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:11283",
+      "team2_id": null,
+      "yes_token_id": "68083851799138952935037671207478892387577818798843594388346445204050555389517",
+      "no_token_id": "46326583747362320487792250903792661153994213707333979364388453821224380711650",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.075,
+      "no_price": 0.925,
+      "market_probability": 0.075,
+      "price_pair_complete": true,
+      "liquidity": "67178.9562",
+      "volume": "140289.658786",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=68083851799138952935037671207478892387577818798843594388346445204050555389517&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "a2b05313b3e7f17de7db3b7dfa5cf75d5d6ea7f853054634609c25500af7506a",
+        "fetched_at": "2026-12-01T18:37:05+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=46326583747362320487792250903792661153994213707333979364388453821224380711650&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "dbacd52f97431e2dc98080ed776f4aa7225792ca07aa2692a6b50f6f582d0583",
+        "fetched_at": "2026-12-01T18:37:07+00:00"
+      }
+    },
+    {
+      "market_id": "6684991",
+      "market_slug": "will-legacy-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:12468",
+      "team2_id": null,
+      "yes_token_id": "78062059735612489249965264427302366908794790174112272836898900125588454166703",
+      "no_token_id": "96485625964157277738783795722146667510734238238454729976270441649249512989265",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.0115,
+      "no_price": 0.9885,
+      "market_probability": 0.0115,
+      "price_pair_complete": true,
+      "liquidity": "41234.26778",
+      "volume": "85110.095934",
+      "spread": 0.001,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=78062059735612489249965264427302366908794790174112272836898900125588454166703&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "0a059ec3a8a8703ff5e70de691e43127910a487c84b9ce8201bc8cd36f160660",
+        "fetched_at": "2026-12-01T18:37:09+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=96485625964157277738783795722146667510734238238454729976270441649249512989265&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "e8bbda6de1334bb7b7af0575594c15151712f72dd9eb14002303689074927d4f",
+        "fetched_at": "2026-12-01T18:37:10+00:00"
+      }
+    },
+    {
+      "market_id": "6684991",
+      "market_slug": "will-legacy-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:12468",
+      "team2_id": null,
+      "yes_token_id": "78062059735612489249965264427302366908794790174112272836898900125588454166703",
+      "no_token_id": "96485625964157277738783795722146667510734238238454729976270441649249512989265",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.0115,
+      "no_price": 0.9885,
+      "market_probability": 0.0115,
+      "price_pair_complete": true,
+      "liquidity": "41234.26778",
+      "volume": "85110.095934",
+      "spread": 0.001,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=78062059735612489249965264427302366908794790174112272836898900125588454166703&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "0a059ec3a8a8703ff5e70de691e43127910a487c84b9ce8201bc8cd36f160660",
+        "fetched_at": "2026-12-01T18:37:09+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=96485625964157277738783795722146667510734238238454729976270441649249512989265&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "e8bbda6de1334bb7b7af0575594c15151712f72dd9eb14002303689074927d4f",
+        "fetched_at": "2026-12-01T18:37:10+00:00"
+      }
+    },
+    {
+      "market_id": "6684992",
+      "market_slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:13286",
+      "team2_id": null,
+      "yes_token_id": "49483308972697161845565973074017078594452217183034102154432094990063924060748",
+      "no_token_id": "55856746303304964076948422549010283510640222065212061976329770420594081683700",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.046,
+      "no_price": 0.954,
+      "market_probability": 0.046,
+      "price_pair_complete": true,
+      "liquidity": "48940.44356",
+      "volume": "157769.99855599998",
+      "spread": 0.018,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=49483308972697161845565973074017078594452217183034102154432094990063924060748&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "5dccf65a3812294169e15d416815991b3a11ce8a094d8975926533a20b25bd4e",
+        "fetched_at": "2026-12-01T18:37:12+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=55856746303304964076948422549010283510640222065212061976329770420594081683700&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "2d901995c3d803923b5374610346fd7491f585073e72afd17d0d87c87decd53a",
+        "fetched_at": "2026-12-01T18:37:13+00:00"
+      }
+    },
+    {
+      "market_id": "6684992",
+      "market_slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:13286",
+      "team2_id": null,
+      "yes_token_id": "49483308972697161845565973074017078594452217183034102154432094990063924060748",
+      "no_token_id": "55856746303304964076948422549010283510640222065212061976329770420594081683700",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.046,
+      "no_price": 0.954,
+      "market_probability": 0.046,
+      "price_pair_complete": true,
+      "liquidity": "48940.44356",
+      "volume": "157769.99855599998",
+      "spread": 0.018,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=49483308972697161845565973074017078594452217183034102154432094990063924060748&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "5dccf65a3812294169e15d416815991b3a11ce8a094d8975926533a20b25bd4e",
+        "fetched_at": "2026-12-01T18:37:12+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=55856746303304964076948422549010283510640222065212061976329770420594081683700&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "2d901995c3d803923b5374610346fd7491f585073e72afd17d0d87c87decd53a",
+        "fetched_at": "2026-12-01T18:37:13+00:00"
+      }
+    },
+    {
+      "market_id": "6684995",
+      "market_slug": "will-g2-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:5995",
+      "team2_id": null,
+      "yes_token_id": "78468968096315609701543513807760870791009115214212356238467966624329562030359",
+      "no_token_id": "104414445475692555853962383459061876494646811801327437629521149089042931388957",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.016,
+      "no_price": 0.984,
+      "market_probability": 0.016,
+      "price_pair_complete": true,
+      "liquidity": "38998.87405",
+      "volume": "103947.93344000001",
+      "spread": 0.005,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=78468968096315609701543513807760870791009115214212356238467966624329562030359&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "65ade83691d039724ac8208673379a1f86deefe413a51764ad5d7bac266f6129",
+        "fetched_at": "2026-12-01T18:37:15+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=104414445475692555853962383459061876494646811801327437629521149089042931388957&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "0824ee67a00af81d4dcf9ede778f8f3d655612324da3f74a733797f249658179",
+        "fetched_at": "2026-12-01T18:37:16+00:00"
+      }
+    },
+    {
+      "market_id": "6684995",
+      "market_slug": "will-g2-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:5995",
+      "team2_id": null,
+      "yes_token_id": "78468968096315609701543513807760870791009115214212356238467966624329562030359",
+      "no_token_id": "104414445475692555853962383459061876494646811801327437629521149089042931388957",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.0185,
+      "no_price": 0.9815,
+      "market_probability": 0.0185,
+      "price_pair_complete": true,
+      "liquidity": "38998.87405",
+      "volume": "103947.93344000001",
+      "spread": 0.005,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=78468968096315609701543513807760870791009115214212356238467966624329562030359&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "65ade83691d039724ac8208673379a1f86deefe413a51764ad5d7bac266f6129",
+        "fetched_at": "2026-12-01T18:37:15+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=104414445475692555853962383459061876494646811801327437629521149089042931388957&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "0824ee67a00af81d4dcf9ede778f8f3d655612324da3f74a733797f249658179",
+        "fetched_at": "2026-12-01T18:37:16+00:00"
+      }
+    },
+    {
+      "market_id": "6685006",
+      "market_slug": "will-ninjas-in-pyjamas-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:4411",
+      "team2_id": null,
+      "yes_token_id": "50205980227979820222282540407004999148080018916990933690900654913536130958207",
+      "no_token_id": "92929596778915322515530168631379469838536526190163895191042449010469350098922",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.0065,
+      "no_price": 0.9935,
+      "market_probability": 0.0065,
+      "price_pair_complete": true,
+      "liquidity": "60124.49331",
+      "volume": "103127.69770600002",
+      "spread": 0.001,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=50205980227979820222282540407004999148080018916990933690900654913536130958207&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "3faab8ece4a7fe515f1b762b3890edd997177dbb334e110a47089d7448025533",
+        "fetched_at": "2026-12-01T18:37:18+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=92929596778915322515530168631379469838536526190163895191042449010469350098922&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "79b28c2260830a6b54d7f29556e0df0be4b34107a8500fcbe0bb7b2bc448d779",
+        "fetched_at": "2026-12-01T18:37:19+00:00"
+      }
+    },
+    {
+      "market_id": "6685006",
+      "market_slug": "will-ninjas-in-pyjamas-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:4411",
+      "team2_id": null,
+      "yes_token_id": "50205980227979820222282540407004999148080018916990933690900654913536130958207",
+      "no_token_id": "92929596778915322515530168631379469838536526190163895191042449010469350098922",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.0065,
+      "no_price": 0.9935,
+      "market_probability": 0.0065,
+      "price_pair_complete": true,
+      "liquidity": "60124.49331",
+      "volume": "103127.69770600002",
+      "spread": 0.001,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=50205980227979820222282540407004999148080018916990933690900654913536130958207&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "3faab8ece4a7fe515f1b762b3890edd997177dbb334e110a47089d7448025533",
+        "fetched_at": "2026-12-01T18:37:18+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=92929596778915322515530168631379469838536526190163895191042449010469350098922&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "79b28c2260830a6b54d7f29556e0df0be4b34107a8500fcbe0bb7b2bc448d779",
+        "fetched_at": "2026-12-01T18:37:19+00:00"
+      }
+    },
+    {
+      "market_id": "6684998",
+      "market_slug": "will-1win-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:10621",
+      "team2_id": null,
+      "yes_token_id": "102750932466990599935890454091674237425620694744418175396539312092543163117586",
+      "no_token_id": "46030717226819005431308755753390236093066366088064076482689857120895999895564",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.011,
+      "no_price": 0.989,
+      "market_probability": 0.011,
+      "price_pair_complete": true,
+      "liquidity": "38518.48968",
+      "volume": "95274.72572799999",
+      "spread": 0.006,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=102750932466990599935890454091674237425620694744418175396539312092543163117586&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "48728715f8fa45d12078757eb9718a8c8cb6febcb4ffbe6e00029051eed048b3",
+        "fetched_at": "2026-12-01T18:37:21+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=46030717226819005431308755753390236093066366088064076482689857120895999895564&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "99deb76a1beddea8b64421b7173aeb5454cb5bee0b55b36a349713128aa2231b",
+        "fetched_at": "2026-12-01T18:37:22+00:00"
+      }
+    },
+    {
+      "market_id": "6684998",
+      "market_slug": "will-1win-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:10621",
+      "team2_id": null,
+      "yes_token_id": "102750932466990599935890454091674237425620694744418175396539312092543163117586",
+      "no_token_id": "46030717226819005431308755753390236093066366088064076482689857120895999895564",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.011,
+      "no_price": 0.989,
+      "market_probability": 0.011,
+      "price_pair_complete": true,
+      "liquidity": "38518.48968",
+      "volume": "95274.72572799999",
+      "spread": 0.006,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=102750932466990599935890454091674237425620694744418175396539312092543163117586&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "48728715f8fa45d12078757eb9718a8c8cb6febcb4ffbe6e00029051eed048b3",
+        "fetched_at": "2026-12-01T18:37:21+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=46030717226819005431308755753390236093066366088064076482689857120895999895564&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "99deb76a1beddea8b64421b7173aeb5454cb5bee0b55b36a349713128aa2231b",
+        "fetched_at": "2026-12-01T18:37:22+00:00"
+      }
+    },
+    {
+      "market_id": "6684999",
+      "market_slug": "will-astralis-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:6665",
+      "team2_id": null,
+      "yes_token_id": "26647982181753289790029702328937523097869932229634765367142762428479906623594",
+      "no_token_id": "44303053054444220538465411360533940648985556124232894261842485346661878554696",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.0055,
+      "no_price": 0.9945,
+      "market_probability": 0.0055,
+      "price_pair_complete": true,
+      "liquidity": "40322.32531",
+      "volume": "81723.977228",
+      "spread": 0.001,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=26647982181753289790029702328937523097869932229634765367142762428479906623594&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "739e9daf9f32a2352ffbdcbaed45faf83e0b55f23a8ad0d6ab391f5e3562a2d2",
+        "fetched_at": "2026-12-01T18:37:25+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=44303053054444220538465411360533940648985556124232894261842485346661878554696&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "1e4779bd6033dc36c07345e8dc749d81c915e4285cfee09a0757020fc20e2bdf",
+        "fetched_at": "2026-12-01T18:37:25+00:00"
+      }
+    },
+    {
+      "market_id": "6684999",
+      "market_slug": "will-astralis-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:6665",
+      "team2_id": null,
+      "yes_token_id": "26647982181753289790029702328937523097869932229634765367142762428479906623594",
+      "no_token_id": "44303053054444220538465411360533940648985556124232894261842485346661878554696",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.0055,
+      "no_price": 0.9945,
+      "market_probability": 0.0055,
+      "price_pair_complete": true,
+      "liquidity": "40322.32531",
+      "volume": "81723.977228",
+      "spread": 0.001,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=26647982181753289790029702328937523097869932229634765367142762428479906623594&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "739e9daf9f32a2352ffbdcbaed45faf83e0b55f23a8ad0d6ab391f5e3562a2d2",
+        "fetched_at": "2026-12-01T18:37:25+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=44303053054444220538465411360533940648985556124232894261842485346661878554696&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "1e4779bd6033dc36c07345e8dc749d81c915e4285cfee09a0757020fc20e2bdf",
+        "fetched_at": "2026-12-01T18:37:25+00:00"
+      }
+    },
+    {
+      "market_id": "6684993",
+      "market_slug": "will-nemiga-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:7969",
+      "team2_id": null,
+      "yes_token_id": "22093781243693067370237462304409237919563078356692338884913370802605249563503",
+      "no_token_id": "10309910211088907512040484663978025490540066462469119282566992800424508654700",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.009,
+      "no_price": 0.991,
+      "market_probability": 0.009,
+      "price_pair_complete": true,
+      "liquidity": "49085.89265",
+      "volume": "98446.93230700002",
+      "spread": 0.003,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=22093781243693067370237462304409237919563078356692338884913370802605249563503&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "c44d8844fc11f9ac410c0daaf086013ec432962a7fe5bf2af483342f51f3d1c1",
+        "fetched_at": "2026-12-01T18:37:28+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=10309910211088907512040484663978025490540066462469119282566992800424508654700&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "eaebdae2701b7c3ca40e7576f9b986a1ee022b68eafcf0eda7809c40118e2fa4",
+        "fetched_at": "2026-12-01T18:37:29+00:00"
+      }
+    },
+    {
+      "market_id": "6684993",
+      "market_slug": "will-nemiga-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:7969",
+      "team2_id": null,
+      "yes_token_id": "22093781243693067370237462304409237919563078356692338884913370802605249563503",
+      "no_token_id": "10309910211088907512040484663978025490540066462469119282566992800424508654700",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.009,
+      "no_price": 0.991,
+      "market_probability": 0.009,
+      "price_pair_complete": true,
+      "liquidity": "49085.89265",
+      "volume": "98446.93230700002",
+      "spread": 0.003,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=22093781243693067370237462304409237919563078356692338884913370802605249563503&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "c44d8844fc11f9ac410c0daaf086013ec432962a7fe5bf2af483342f51f3d1c1",
+        "fetched_at": "2026-12-01T18:37:28+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=10309910211088907512040484663978025490540066462469119282566992800424508654700&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "eaebdae2701b7c3ca40e7576f9b986a1ee022b68eafcf0eda7809c40118e2fa4",
+        "fetched_at": "2026-12-01T18:37:29+00:00"
+      }
+    },
+    {
+      "market_id": "6685009",
+      "market_slug": "will-100-thieves-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:8474",
+      "team2_id": null,
+      "yes_token_id": "106900664577910612595477857349619469800607951904834349856059711890303024385986",
+      "no_token_id": "39632779162565721875597811861129518295121975070061719830453948299797983280171",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.014,
+      "no_price": 0.986,
+      "market_probability": 0.014,
+      "price_pair_complete": true,
+      "liquidity": "48294.09368",
+      "volume": "161125.46367900004",
+      "spread": 0.002,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=106900664577910612595477857349619469800607951904834349856059711890303024385986&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "9d3d5742d0c373205c49d4e6e092741b13d15632fd31be93e51b8f3e921132f0",
+        "fetched_at": "2026-12-01T18:37:31+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=39632779162565721875597811861129518295121975070061719830453948299797983280171&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "90c67b444a5ff95719d49dc3a99fd5f90890550013caf7effd66379161e6b31e",
+        "fetched_at": "2026-12-01T18:37:32+00:00"
+      }
+    },
+    {
+      "market_id": "6685009",
+      "market_slug": "will-100-thieves-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:8474",
+      "team2_id": null,
+      "yes_token_id": "106900664577910612595477857349619469800607951904834349856059711890303024385986",
+      "no_token_id": "39632779162565721875597811861129518295121975070061719830453948299797983280171",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.014,
+      "no_price": 0.986,
+      "market_probability": 0.014,
+      "price_pair_complete": true,
+      "liquidity": "48294.09368",
+      "volume": "161125.46367900004",
+      "spread": 0.002,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=106900664577910612595477857349619469800607951904834349856059711890303024385986&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "9d3d5742d0c373205c49d4e6e092741b13d15632fd31be93e51b8f3e921132f0",
+        "fetched_at": "2026-12-01T18:37:31+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=39632779162565721875597811861129518295121975070061719830453948299797983280171&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "90c67b444a5ff95719d49dc3a99fd5f90890550013caf7effd66379161e6b31e",
+        "fetched_at": "2026-12-01T18:37:32+00:00"
+      }
+    },
+    {
+      "market_id": "6684994",
+      "market_slug": "will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:4608",
+      "team2_id": null,
+      "yes_token_id": "88593127226944391590505857245373551631292314322714768366168608615925648809886",
+      "no_token_id": "90366116446213411229207532988919855718802084346359841621213224798618743485522",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.0595,
+      "no_price": 0.9405,
+      "market_probability": 0.0595,
+      "price_pair_complete": true,
+      "liquidity": "63523.12054",
+      "volume": "147686.32553300002",
+      "spread": 0.023,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=88593127226944391590505857245373551631292314322714768366168608615925648809886&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "21c87609effad86d9f1a0b0b5f14d773f0c9cb6acb72deaf7792c8424c92f1c0",
+        "fetched_at": "2026-12-01T18:37:34+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=90366116446213411229207532988919855718802084346359841621213224798618743485522&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "397110105a5cd37ce12d6fd2dc1bf34deaf996d0ead5f000337c5b93af89ae48",
+        "fetched_at": "2026-12-01T18:37:35+00:00"
+      }
+    },
+    {
+      "market_id": "6684994",
+      "market_slug": "will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000",
+      "team1_id": "hltv:4608",
+      "team2_id": null,
+      "yes_token_id": "88593127226944391590505857245373551631292314322714768366168608615925648809886",
+      "no_token_id": "90366116446213411229207532988919855718802084346359841621213224798618743485522",
+      "snapshot_at": "2026-12-01T18:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.0655,
+      "no_price": 0.9345,
+      "market_probability": 0.0655,
+      "price_pair_complete": true,
+      "liquidity": "63523.12054",
+      "volume": "147686.32553300002",
+      "spread": 0.023,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=88593127226944391590505857245373551631292314322714768366168608615925648809886&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "21c87609effad86d9f1a0b0b5f14d773f0c9cb6acb72deaf7792c8424c92f1c0",
+        "fetched_at": "2026-12-01T18:37:34+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=90366116446213411229207532988919855718802084346359841621213224798618743485522&startTs=1796146200&endTs=1796150205&fidelity=5",
+        "sha256": "397110105a5cd37ce12d6fd2dc1bf34deaf996d0ead5f000337c5b93af89ae48",
+        "fetched_at": "2026-12-01T18:37:35+00:00"
+      }
+    }
+  ],
+  "resolved_markets": [
+    {
+      "market_id": "6684987",
+      "yes_token_id": "28156084479458453900166131626962611451986165185010360331286965073737503053773",
+      "no_token_id": "35682859727525593806209021522198839576573577569683632853700444357759960285993",
+      "yes_points": 15,
+      "no_points": 15,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6684985",
+      "yes_token_id": "17398589075818351186214348193436104679000612043849277413206521415465817153618",
+      "no_token_id": "36777485366349545580637329130993657010868529857067013533047242155658425412116",
+      "yes_points": 15,
+      "no_points": 15,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6684984",
+      "yes_token_id": "21449974998058969470633012519434032326778555080921351600243940089382423955930",
+      "no_token_id": "107284318603127824141296897317338592741299671696589656327590665033388481497376",
+      "yes_points": 15,
+      "no_points": 15,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6684988",
+      "yes_token_id": "2198747309080498868041720534147596376739821460553495976107542057130088083171",
+      "no_token_id": "40287841181956166512677833772473768479760240466582396725689826667188629800757",
+      "yes_points": 15,
+      "no_points": 15,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6684986",
+      "yes_token_id": "35890925428683820969643047597154941081449004447609238803696007879631237882551",
+      "no_token_id": "16164489746425838433589760162477021563252229776914369677965792264740316637907",
+      "yes_points": 15,
+      "no_points": 15,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6684990",
+      "yes_token_id": "93839123996452253886189201200651566471608012670067071961481987957270548766711",
+      "no_token_id": "40740948594165620249939638819684989206145428400708697656464983732601437226713",
+      "yes_points": 15,
+      "no_points": 15,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6684989",
+      "yes_token_id": "68083851799138952935037671207478892387577818798843594388346445204050555389517",
+      "no_token_id": "46326583747362320487792250903792661153994213707333979364388453821224380711650",
+      "yes_points": 15,
+      "no_points": 15,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6684991",
+      "yes_token_id": "78062059735612489249965264427302366908794790174112272836898900125588454166703",
+      "no_token_id": "96485625964157277738783795722146667510734238238454729976270441649249512989265",
+      "yes_points": 15,
+      "no_points": 15,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6684992",
+      "yes_token_id": "49483308972697161845565973074017078594452217183034102154432094990063924060748",
+      "no_token_id": "55856746303304964076948422549010283510640222065212061976329770420594081683700",
+      "yes_points": 15,
+      "no_points": 15,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6684995",
+      "yes_token_id": "78468968096315609701543513807760870791009115214212356238467966624329562030359",
+      "no_token_id": "104414445475692555853962383459061876494646811801327437629521149089042931388957",
+      "yes_points": 15,
+      "no_points": 15,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6685006",
+      "yes_token_id": "50205980227979820222282540407004999148080018916990933690900654913536130958207",
+      "no_token_id": "92929596778915322515530168631379469838536526190163895191042449010469350098922",
+      "yes_points": 15,
+      "no_points": 15,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6684998",
+      "yes_token_id": "102750932466990599935890454091674237425620694744418175396539312092543163117586",
+      "no_token_id": "46030717226819005431308755753390236093066366088064076482689857120895999895564",
+      "yes_points": 15,
+      "no_points": 15,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6684999",
+      "yes_token_id": "26647982181753289790029702328937523097869932229634765367142762428479906623594",
+      "no_token_id": "44303053054444220538465411360533940648985556124232894261842485346661878554696",
+      "yes_points": 15,
+      "no_points": 14,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6684993",
+      "yes_token_id": "22093781243693067370237462304409237919563078356692338884913370802605249563503",
+      "no_token_id": "10309910211088907512040484663978025490540066462469119282566992800424508654700",
+      "yes_points": 14,
+      "no_points": 14,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6685009",
+      "yes_token_id": "106900664577910612595477857349619469800607951904834349856059711890303024385986",
+      "no_token_id": "39632779162565721875597811861129518295121975070061719830453948299797983280171",
+      "yes_points": 14,
+      "no_points": 14,
+      "paired_points": 2
+    },
+    {
+      "market_id": "6684994",
+      "yes_token_id": "88593127226944391590505857245373551631292314322714768366168608615925648809886",
+      "no_token_id": "90366116446213411229207532988919855718802084346359841621213224798618743485522",
+      "yes_points": 14,
+      "no_points": 14,
+      "paired_points": 2
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684987",
+      "fetched_at": "2026-12-01T18:36:46+00:00",
+      "status": 200,
+      "sha256": "cb0c7c0bf3cc431a9d1773e89615e911ed8aadf21c21e26c7fc871af01604817",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "cb0c7c0bf3cc431a9d1773e89615e911ed8aadf21c21e26c7fc871af01604817.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=28156084479458453900166131626962611451986165185010360331286965073737503053773&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:36:47+00:00",
+      "status": 200,
+      "sha256": "d71a85355c242da8daa7daf5c358a218462f7d3ce113ae10b3818e8fb509061b",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:36:47 GMT",
+      "body_file": "d71a85355c242da8daa7daf5c358a218462f7d3ce113ae10b3818e8fb509061b.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=35682859727525593806209021522198839576573577569683632853700444357759960285993&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:36:48+00:00",
+      "status": 200,
+      "sha256": "da8cc4652a1bcdc58e5942c632b553087c368286f6553dedfc294f593582b148",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:36:48 GMT",
+      "body_file": "da8cc4652a1bcdc58e5942c632b553087c368286f6553dedfc294f593582b148.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684985",
+      "fetched_at": "2026-12-01T18:36:49+00:00",
+      "status": 200,
+      "sha256": "2c95f10fc64c8078742f4bed7944d4a9526b452d45ad1171d0cd433e0b089bfd",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "2c95f10fc64c8078742f4bed7944d4a9526b452d45ad1171d0cd433e0b089bfd.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=17398589075818351186214348193436104679000612043849277413206521415465817153618&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:36:50+00:00",
+      "status": 200,
+      "sha256": "aeef1fa7c478cc34d2c5559779dc57cef572efa0aa8601865046d90a23f6a33c",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:36:50 GMT",
+      "body_file": "aeef1fa7c478cc34d2c5559779dc57cef572efa0aa8601865046d90a23f6a33c.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=36777485366349545580637329130993657010868529857067013533047242155658425412116&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:36:51+00:00",
+      "status": 200,
+      "sha256": "8cd938dd4db4e48e897423bdb48fb1c0fd18ab1d780313448b7f27da663c2963",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:36:51 GMT",
+      "body_file": "8cd938dd4db4e48e897423bdb48fb1c0fd18ab1d780313448b7f27da663c2963.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684984",
+      "fetched_at": "2026-12-01T18:36:52+00:00",
+      "status": 200,
+      "sha256": "f24ca0e7a74556522efeaeb550fc11292572a5f5c67df70a7939f4bbbf13c49b",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "f24ca0e7a74556522efeaeb550fc11292572a5f5c67df70a7939f4bbbf13c49b.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=21449974998058969470633012519434032326778555080921351600243940089382423955930&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:36:53+00:00",
+      "status": 200,
+      "sha256": "f4ca52acc8c228c4fc5a30f2f6bcbd3766d3e5d450d4c7a851da71a98ff43170",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:36:53 GMT",
+      "body_file": "f4ca52acc8c228c4fc5a30f2f6bcbd3766d3e5d450d4c7a851da71a98ff43170.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=107284318603127824141296897317338592741299671696589656327590665033388481497376&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:36:54+00:00",
+      "status": 200,
+      "sha256": "480ef09d4bfc696de963bc20b9e0a018008e8f3aef05436fab57072452e24a22",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:36:54 GMT",
+      "body_file": "480ef09d4bfc696de963bc20b9e0a018008e8f3aef05436fab57072452e24a22.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684988",
+      "fetched_at": "2026-12-01T18:36:55+00:00",
+      "status": 200,
+      "sha256": "47712c33013944692e7d8fdc0621004ec636487eabe546b8edbf1833d42e2645",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "47712c33013944692e7d8fdc0621004ec636487eabe546b8edbf1833d42e2645.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=2198747309080498868041720534147596376739821460553495976107542057130088083171&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:36:56+00:00",
+      "status": 200,
+      "sha256": "763e9ebab7ae3bfbb8df7072197b9e167e30ca909f144c7b1ef97892b49788b8",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:36:57 GMT",
+      "body_file": "763e9ebab7ae3bfbb8df7072197b9e167e30ca909f144c7b1ef97892b49788b8.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=40287841181956166512677833772473768479760240466582396725689826667188629800757&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:36:57+00:00",
+      "status": 200,
+      "sha256": "d8f81244be700b2db4997e1cccb804858d5c1b5db22d7d81f94080436e4df02c",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:36:57 GMT",
+      "body_file": "d8f81244be700b2db4997e1cccb804858d5c1b5db22d7d81f94080436e4df02c.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684986",
+      "fetched_at": "2026-12-01T18:36:58+00:00",
+      "status": 200,
+      "sha256": "c3f729093130ef49becf602cf5f8053fe6cc9873b5d43a032d3ff18b078c8cb7",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "c3f729093130ef49becf602cf5f8053fe6cc9873b5d43a032d3ff18b078c8cb7.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=35890925428683820969643047597154941081449004447609238803696007879631237882551&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:36:59+00:00",
+      "status": 200,
+      "sha256": "c124bad238e1e14e336f54eb8a3a1386d71dcf53e5d0d63d91082a57e0abeb11",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:00 GMT",
+      "body_file": "c124bad238e1e14e336f54eb8a3a1386d71dcf53e5d0d63d91082a57e0abeb11.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=16164489746425838433589760162477021563252229776914369677965792264740316637907&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:00+00:00",
+      "status": 200,
+      "sha256": "56f6485c664e21f6e53b0dfcae244836b8296ee6c08a69b60f905bb6d13ee5fb",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:00 GMT",
+      "body_file": "56f6485c664e21f6e53b0dfcae244836b8296ee6c08a69b60f905bb6d13ee5fb.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684990",
+      "fetched_at": "2026-12-01T18:37:02+00:00",
+      "status": 200,
+      "sha256": "ef0da89b27e11979c514aec4d608082a59460d74c3bc77255a1e44aff3af330b",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "ef0da89b27e11979c514aec4d608082a59460d74c3bc77255a1e44aff3af330b.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=93839123996452253886189201200651566471608012670067071961481987957270548766711&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:03+00:00",
+      "status": 200,
+      "sha256": "dfa770ab76af468f793461f0b6ad7775ca0b0a2cb5ed21358f672a39a8b9a202",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:03 GMT",
+      "body_file": "dfa770ab76af468f793461f0b6ad7775ca0b0a2cb5ed21358f672a39a8b9a202.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=40740948594165620249939638819684989206145428400708697656464983732601437226713&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:03+00:00",
+      "status": 200,
+      "sha256": "3b061253aa69d57a999ff82ea074b58b29d6e605849d23242cb3aaa082b199ae",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:04 GMT",
+      "body_file": "3b061253aa69d57a999ff82ea074b58b29d6e605849d23242cb3aaa082b199ae.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684989",
+      "fetched_at": "2026-12-01T18:37:05+00:00",
+      "status": 200,
+      "sha256": "00cc62855b4f7571d5e73ba8fec218832810085589c87d893284f1957b2d6011",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "00cc62855b4f7571d5e73ba8fec218832810085589c87d893284f1957b2d6011.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=68083851799138952935037671207478892387577818798843594388346445204050555389517&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:05+00:00",
+      "status": 200,
+      "sha256": "a2b05313b3e7f17de7db3b7dfa5cf75d5d6ea7f853054634609c25500af7506a",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:06 GMT",
+      "body_file": "a2b05313b3e7f17de7db3b7dfa5cf75d5d6ea7f853054634609c25500af7506a.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=46326583747362320487792250903792661153994213707333979364388453821224380711650&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:07+00:00",
+      "status": 200,
+      "sha256": "dbacd52f97431e2dc98080ed776f4aa7225792ca07aa2692a6b50f6f582d0583",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:07 GMT",
+      "body_file": "dbacd52f97431e2dc98080ed776f4aa7225792ca07aa2692a6b50f6f582d0583.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684991",
+      "fetched_at": "2026-12-01T18:37:08+00:00",
+      "status": 200,
+      "sha256": "5531810d607c43ec28e927a9ae1fb26d90ab7af0158ca29b0e6d4c69f48cfc47",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "5531810d607c43ec28e927a9ae1fb26d90ab7af0158ca29b0e6d4c69f48cfc47.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=78062059735612489249965264427302366908794790174112272836898900125588454166703&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:09+00:00",
+      "status": 200,
+      "sha256": "0a059ec3a8a8703ff5e70de691e43127910a487c84b9ce8201bc8cd36f160660",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:10 GMT",
+      "body_file": "0a059ec3a8a8703ff5e70de691e43127910a487c84b9ce8201bc8cd36f160660.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=96485625964157277738783795722146667510734238238454729976270441649249512989265&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:10+00:00",
+      "status": 200,
+      "sha256": "e8bbda6de1334bb7b7af0575594c15151712f72dd9eb14002303689074927d4f",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:10 GMT",
+      "body_file": "e8bbda6de1334bb7b7af0575594c15151712f72dd9eb14002303689074927d4f.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684992",
+      "fetched_at": "2026-12-01T18:37:11+00:00",
+      "status": 200,
+      "sha256": "7f895a834d4eb78279a2540d8ebcf868eaa7d74e90227c3f1fc997ede4fc57c3",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "7f895a834d4eb78279a2540d8ebcf868eaa7d74e90227c3f1fc997ede4fc57c3.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=49483308972697161845565973074017078594452217183034102154432094990063924060748&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:12+00:00",
+      "status": 200,
+      "sha256": "5dccf65a3812294169e15d416815991b3a11ce8a094d8975926533a20b25bd4e",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:12 GMT",
+      "body_file": "5dccf65a3812294169e15d416815991b3a11ce8a094d8975926533a20b25bd4e.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=55856746303304964076948422549010283510640222065212061976329770420594081683700&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:13+00:00",
+      "status": 200,
+      "sha256": "2d901995c3d803923b5374610346fd7491f585073e72afd17d0d87c87decd53a",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:13 GMT",
+      "body_file": "2d901995c3d803923b5374610346fd7491f585073e72afd17d0d87c87decd53a.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684995",
+      "fetched_at": "2026-12-01T18:37:14+00:00",
+      "status": 200,
+      "sha256": "b117edb7104718ccecdfdccb549628fcd2c110c62312d2ffb7bcb15abcc96e48",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "b117edb7104718ccecdfdccb549628fcd2c110c62312d2ffb7bcb15abcc96e48.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=78468968096315609701543513807760870791009115214212356238467966624329562030359&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:15+00:00",
+      "status": 200,
+      "sha256": "65ade83691d039724ac8208673379a1f86deefe413a51764ad5d7bac266f6129",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:16 GMT",
+      "body_file": "65ade83691d039724ac8208673379a1f86deefe413a51764ad5d7bac266f6129.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=104414445475692555853962383459061876494646811801327437629521149089042931388957&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:16+00:00",
+      "status": 200,
+      "sha256": "0824ee67a00af81d4dcf9ede778f8f3d655612324da3f74a733797f249658179",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:17 GMT",
+      "body_file": "0824ee67a00af81d4dcf9ede778f8f3d655612324da3f74a733797f249658179.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6685006",
+      "fetched_at": "2026-12-01T18:37:17+00:00",
+      "status": 200,
+      "sha256": "8a500018ed90638571d215c8ce09c2417947b8dd515607512a5c835908d47859",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "8a500018ed90638571d215c8ce09c2417947b8dd515607512a5c835908d47859.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=50205980227979820222282540407004999148080018916990933690900654913536130958207&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:18+00:00",
+      "status": 200,
+      "sha256": "3faab8ece4a7fe515f1b762b3890edd997177dbb334e110a47089d7448025533",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:19 GMT",
+      "body_file": "3faab8ece4a7fe515f1b762b3890edd997177dbb334e110a47089d7448025533.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=92929596778915322515530168631379469838536526190163895191042449010469350098922&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:19+00:00",
+      "status": 200,
+      "sha256": "79b28c2260830a6b54d7f29556e0df0be4b34107a8500fcbe0bb7b2bc448d779",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:20 GMT",
+      "body_file": "79b28c2260830a6b54d7f29556e0df0be4b34107a8500fcbe0bb7b2bc448d779.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684998",
+      "fetched_at": "2026-12-01T18:37:21+00:00",
+      "status": 200,
+      "sha256": "9e1129d9a3e756b122602cf7be3d9e47926b84543604edefea5608b4338d2846",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "9e1129d9a3e756b122602cf7be3d9e47926b84543604edefea5608b4338d2846.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=102750932466990599935890454091674237425620694744418175396539312092543163117586&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:21+00:00",
+      "status": 200,
+      "sha256": "48728715f8fa45d12078757eb9718a8c8cb6febcb4ffbe6e00029051eed048b3",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:22 GMT",
+      "body_file": "48728715f8fa45d12078757eb9718a8c8cb6febcb4ffbe6e00029051eed048b3.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=46030717226819005431308755753390236093066366088064076482689857120895999895564&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:22+00:00",
+      "status": 200,
+      "sha256": "99deb76a1beddea8b64421b7173aeb5454cb5bee0b55b36a349713128aa2231b",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:23 GMT",
+      "body_file": "99deb76a1beddea8b64421b7173aeb5454cb5bee0b55b36a349713128aa2231b.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684999",
+      "fetched_at": "2026-12-01T18:37:24+00:00",
+      "status": 200,
+      "sha256": "d213f7b7a5b861fcdedea418a281e26828f5a6b52cfac39998846efee76f23e6",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "d213f7b7a5b861fcdedea418a281e26828f5a6b52cfac39998846efee76f23e6.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=26647982181753289790029702328937523097869932229634765367142762428479906623594&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:25+00:00",
+      "status": 200,
+      "sha256": "739e9daf9f32a2352ffbdcbaed45faf83e0b55f23a8ad0d6ab391f5e3562a2d2",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:25 GMT",
+      "body_file": "739e9daf9f32a2352ffbdcbaed45faf83e0b55f23a8ad0d6ab391f5e3562a2d2.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=44303053054444220538465411360533940648985556124232894261842485346661878554696&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:25+00:00",
+      "status": 200,
+      "sha256": "1e4779bd6033dc36c07345e8dc749d81c915e4285cfee09a0757020fc20e2bdf",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:26 GMT",
+      "body_file": "1e4779bd6033dc36c07345e8dc749d81c915e4285cfee09a0757020fc20e2bdf.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684993",
+      "fetched_at": "2026-12-01T18:37:27+00:00",
+      "status": 200,
+      "sha256": "6e2e5f2232c43b44d83538f73044250737a7fe63cded6179c62d02747460dbbf",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "6e2e5f2232c43b44d83538f73044250737a7fe63cded6179c62d02747460dbbf.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=22093781243693067370237462304409237919563078356692338884913370802605249563503&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:28+00:00",
+      "status": 200,
+      "sha256": "c44d8844fc11f9ac410c0daaf086013ec432962a7fe5bf2af483342f51f3d1c1",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:28 GMT",
+      "body_file": "c44d8844fc11f9ac410c0daaf086013ec432962a7fe5bf2af483342f51f3d1c1.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=10309910211088907512040484663978025490540066462469119282566992800424508654700&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:29+00:00",
+      "status": 200,
+      "sha256": "eaebdae2701b7c3ca40e7576f9b986a1ee022b68eafcf0eda7809c40118e2fa4",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:29 GMT",
+      "body_file": "eaebdae2701b7c3ca40e7576f9b986a1ee022b68eafcf0eda7809c40118e2fa4.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6685009",
+      "fetched_at": "2026-12-01T18:37:30+00:00",
+      "status": 200,
+      "sha256": "d01cba8ed608bc061abc94d5fa93039d157fb448ccfd70ee39815d02f2e3314e",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "d01cba8ed608bc061abc94d5fa93039d157fb448ccfd70ee39815d02f2e3314e.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=106900664577910612595477857349619469800607951904834349856059711890303024385986&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:31+00:00",
+      "status": 200,
+      "sha256": "9d3d5742d0c373205c49d4e6e092741b13d15632fd31be93e51b8f3e921132f0",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:31 GMT",
+      "body_file": "9d3d5742d0c373205c49d4e6e092741b13d15632fd31be93e51b8f3e921132f0.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=39632779162565721875597811861129518295121975070061719830453948299797983280171&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:32+00:00",
+      "status": 200,
+      "sha256": "90c67b444a5ff95719d49dc3a99fd5f90890550013caf7effd66379161e6b31e",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:32 GMT",
+      "body_file": "90c67b444a5ff95719d49dc3a99fd5f90890550013caf7effd66379161e6b31e.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/6684994",
+      "fetched_at": "2026-12-01T18:37:33+00:00",
+      "status": 200,
+      "sha256": "c3fd09e696bdf759fefa9a20d388c4c9533efe9e73ace05424320b6d5f15c56d",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "c3fd09e696bdf759fefa9a20d388c4c9533efe9e73ace05424320b6d5f15c56d.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=88593127226944391590505857245373551631292314322714768366168608615925648809886&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:34+00:00",
+      "status": 200,
+      "sha256": "21c87609effad86d9f1a0b0b5f14d773f0c9cb6acb72deaf7792c8424c92f1c0",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:35 GMT",
+      "body_file": "21c87609effad86d9f1a0b0b5f14d773f0c9cb6acb72deaf7792c8424c92f1c0.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=90366116446213411229207532988919855718802084346359841621213224798618743485522&startTs=1796146200&endTs=1796150205&fidelity=5",
+      "fetched_at": "2026-12-01T18:37:35+00:00",
+      "status": 200,
+      "sha256": "397110105a5cd37ce12d6fd2dc1bf34deaf996d0ead5f000337c5b93af89ae48",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 18:37:35 GMT",
+      "body_file": "397110105a5cd37ce12d6fd2dc1bf34deaf996d0ead5f000337c5b93af89ae48.body",
+      "cache_hit": false
+    }
+  ],
+  "note": "Prices-history supplies paired token prices. Historical order-book depth and spread are not reconstructed."
+}

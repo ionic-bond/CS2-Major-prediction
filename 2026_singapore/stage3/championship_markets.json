@@ -1,0 +1,22 @@
+{
+  "source": "polymarket_gamma",
+  "event_slug": "pgl-major-singapore-2026-winner-1793811600000",
+  "markets": [
+    {"market_id": "6684987", "market_slug": "will-mouz-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:4494", "outcomes": ["Yes", "No"]},
+    {"market_id": "6684985", "market_slug": "will-vitality-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:9565", "outcomes": ["Yes", "No"]},
+    {"market_id": "6684984", "market_slug": "will-furia-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:8297", "outcomes": ["Yes", "No"]},
+    {"market_id": "6684988", "market_slug": "will-aurora-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:11861", "outcomes": ["Yes", "No"]},
+    {"market_id": "6684986", "market_slug": "will-spirit-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:7020", "outcomes": ["Yes", "No"]},
+    {"market_id": "6684990", "market_slug": "will-betboom-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:12394", "outcomes": ["Yes", "No"]},
+    {"market_id": "6684989", "market_slug": "will-falcons-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:11283", "outcomes": ["Yes", "No"]},
+    {"market_id": "6684991", "market_slug": "will-legacy-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:12468", "outcomes": ["Yes", "No"]},
+    {"market_id": "6684992", "market_slug": "will-fut-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:13286", "outcomes": ["Yes", "No"]},
+    {"market_id": "6684995", "market_slug": "will-g2-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:5995", "outcomes": ["Yes", "No"]},
+    {"market_id": "6685006", "market_slug": "will-ninjas-in-pyjamas-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:4411", "outcomes": ["Yes", "No"]},
+    {"market_id": "6684998", "market_slug": "will-1win-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:10621", "outcomes": ["Yes", "No"]},
+    {"market_id": "6684999", "market_slug": "will-astralis-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:6665", "outcomes": ["Yes", "No"]},
+    {"market_id": "6684993", "market_slug": "will-nemiga-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:7969", "outcomes": ["Yes", "No"]},
+    {"market_id": "6685009", "market_slug": "will-100-thieves-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:8474", "outcomes": ["Yes", "No"]},
+    {"market_id": "6684994", "market_slug": "will-natus-vincere-win-the-pgl-major-singapore-2026-1793811600000", "team1_id": "hltv:4608", "outcomes": ["Yes", "No"]}
+  ]
+}

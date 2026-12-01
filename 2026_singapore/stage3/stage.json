@@ -1,0 +1,57 @@
+{
+  "stage": "PGL Major Singapore 2026 Stage 3",
+  "event_id": "hltv:8302",
+  "previous_stage_event_id": "hltv:9304",
+  "post_vrs_discount_exempt": {
+    "Stage 1": "hltv:9303",
+    "Stage 2": "hltv:9304"
+  },
+  "cutoff": "2026-12-02T04:00:00Z",
+  "starts_on": "2026-12-02",
+  "ends_on": "2026-12-06",
+  "advances_to": "淘汰赛",
+  "swiss_best_of": 3,
+  "championship_as_advancement": {
+    "snapshot_file": "championship_history.json",
+    "weight": 0.25
+  },
+  "vrs_date": "2026-11-02",
+  "vrs_prior_strength": 4.0,
+  "map_pool": ["Ancient", "Anubis", "Cache", "Dust2", "Inferno", "Mirage", "Nuke"],
+  "teams": [
+    {"id": "hltv:4494", "name": "MOUZ", "seed": 1, "players": ["hltv:18072", "hltv:18221", "hltv:20312", "hltv:22279", "hltv:24457"]},
+    {"id": "hltv:9565", "name": "Vitality", "seed": 2, "players": ["hltv:7322", "hltv:11816", "hltv:11893", "hltv:16693", "hltv:18462"]},
+    {"id": "hltv:8297", "name": "FURIA", "seed": 3, "players": ["hltv:2023", "hltv:12553", "hltv:15631", "hltv:13915", "hltv:24144"]},
+    {"id": "hltv:11861", "name": "Aurora", "seed": 4, "players": ["hltv:8574", "hltv:7938", "hltv:21243", "hltv:18850", "hltv:19677"]},
+    {"id": "hltv:7020", "name": "Spirit", "seed": 5, "players": ["hltv:16920", "hltv:18317", "hltv:21167", "hltv:19808", "hltv:20423"]},
+    {"id": "hltv:12394", "name": "BETBOOM", "seed": 6, "players": ["hltv:11840", "hltv:15662", "hltv:18506", "hltv:20357", "hltv:21667"]},
+    {"id": "hltv:11283", "name": "Falcons", "seed": 7, "players": ["hltv:429", "hltv:3741", "hltv:19230", "hltv:12018", "hltv:24177"]},
+    {"id": "hltv:12468", "name": "Legacy", "seed": 8, "players": ["hltv:12521", "hltv:15698", "hltv:19045", "hltv:19869", "hltv:22182"]},
+    {"id": "hltv:13286", "name": "FUT", "seed": 9, "players": ["hltv:19164", "hltv:19187", "hltv:23553", "hltv:20584", "hltv:22203"]},
+    {"id": "hltv:5995", "name": "G2", "seed": 10, "players": ["hltv:20425", "hltv:21062", "hltv:3972", "hltv:9436", "hltv:20447"]},
+    {"id": "hltv:4411", "name": "Ninjas in Pyjamas", "seed": 11, "players": ["hltv:14148", "hltv:10994", "hltv:23372", "hltv:20878", "hltv:19899"]},
+    {"id": "hltv:10621", "name": "1win", "seed": 12, "players": ["hltv:16555", "hltv:21348", "hltv:20101", "hltv:16921", "hltv:19235"]},
+    {"id": "hltv:6665", "name": "Astralis", "seed": 13, "players": ["hltv:20417", "hltv:16726", "hltv:20304", "hltv:21217", "hltv:16820"]},
+    {"id": "hltv:7969", "name": "Nemiga", "seed": 14, "players": ["hltv:19920", "hltv:20387", "hltv:22864", "hltv:23317", "hltv:23319"]},
+    {"id": "hltv:8474", "name": "100 Thieves", "seed": 15, "players": ["hltv:22695", "hltv:8183", "hltv:7592", "hltv:21816", "hltv:23397"]},
+    {"id": "hltv:4608", "name": "Natus Vincere", "seed": 16, "players": ["hltv:9816", "hltv:14759", "hltv:18987", "hltv:20127", "hltv:22673"]}
+  ],
+  "first_round": [
+    {"start": "2026-12-02T04:00:00Z", "teams": ["hltv:11283", "hltv:8474"], "source_url": "https://www.hltv.org/matches/2400756/falcons-vs-100-thieves-pgl-major-singapore-2026"},
+    {"start": "2026-12-02T04:00:00Z", "teams": ["hltv:12394", "hltv:7969"], "source_url": "https://www.hltv.org/matches/2400757/betboom-vs-nemiga-pgl-major-singapore-2026"},
+    {"start": "2026-12-02T06:30:00Z", "teams": ["hltv:7020", "hltv:6665"], "source_url": "https://www.hltv.org/matches/2400758/spirit-vs-astralis-pgl-major-singapore-2026"},
+    {"start": "2026-12-02T06:30:00Z", "teams": ["hltv:4494", "hltv:13286"], "source_url": "https://www.hltv.org/matches/2400759/mouz-vs-fut-pgl-major-singapore-2026"},
+    {"start": "2026-12-02T09:00:00Z", "teams": ["hltv:9565", "hltv:5995"], "source_url": "https://www.hltv.org/matches/2400760/vitality-vs-g2-pgl-major-singapore-2026"},
+    {"start": "2026-12-02T09:00:00Z", "teams": ["hltv:12468", "hltv:4608"], "source_url": "https://www.hltv.org/matches/2400761/legacy-vs-natus-vincere-pgl-major-singapore-2026"},
+    {"start": "2026-12-02T11:30:00Z", "teams": ["hltv:8297", "hltv:4411"], "source_url": "https://www.hltv.org/matches/2400762/furia-vs-ninjas-in-pyjamas-pgl-major-singapore-2026"},
+    {"start": "2026-12-02T11:30:00Z", "teams": ["hltv:11861", "hltv:10621"], "source_url": "https://www.hltv.org/matches/2400763/aurora-vs-1win-pgl-major-singapore-2026"}
+  ],
+  "sources": {
+    "seeding": "https://github.com/ValveSoftware/counter-strike_rules_and_regs/blob/main/major-supplemental-rulebook.md#seeding",
+    "initial_matchups": "https://github.com/ValveSoftware/counter-strike_rules_and_regs/blob/main/major-supplemental-rulebook.md#initial-swiss-match-ups",
+    "pre_event_vrs": "https://github.com/ValveSoftware/counter-strike_regional_standings/blob/f8c55f250fdef796d708aa32814587932154fa04/invitation/2026/standings_global_2026_11_02.md",
+    "format": "https://www.pglesports.com/cs2/pgl-major-singapore-2026/",
+    "event_schedule": "https://www.hltv.org/events/8302/pgl-major-singapore-2026",
+    "opening_matches": "https://www.hltv.org/news/46128/pgl-major-singapore-stage-3-opening-round-matchups-set"
+  }
+}

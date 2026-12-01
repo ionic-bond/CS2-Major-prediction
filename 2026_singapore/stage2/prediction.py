@@ -1,4 +1,4 @@
-"""Fit Stage 2 and reuse the Singapore match and Swiss simulation models."""
+"""Fit and simulate the later Singapore Swiss stages."""
 
 from collections import defaultdict
 from datetime import timedelta
@@ -8,6 +8,12 @@ from time import perf_counter
 
 from ..stage1 import prediction as swiss
 from ..stage1.market import load_match_markets
+
+
+class _Bo3SwissSimulator(swiss.SwissSimulator):
+    @staticmethod
+    def _format_for(round_number, state1, state2):
+        return 3
 
 
 def _fit(dataset, stage, reference_day, vrs_date, *, registered=None, cutoff=None):
@@ -24,29 +30,35 @@ def _fit(dataset, stage, reference_day, vrs_date, *, registered=None, cutoff=Non
     data = swiss.build_training_data(matches, stats, reference_date=reference_day,
                                      vrs_cutoff=vrs_date, registered=registered)
 
-    previous_stage = {row["match_id"] for row in matches
-                      if row.get("event_id") == stage["previous_stage_event_id"]}
-    previous_maps = [example for example in data.examples if example.match_id in previous_stage]
-    restored = 0
-    for example in previous_maps:
+    exempt_stages = stage.get("post_vrs_discount_exempt", {"Stage 1": stage["previous_stage_event_id"]})
+    major_training = {
+        event_id: {"event_id": event_id, "series": 0, "maps": 0, "maps_exempted_from_post_vrs_discount": 0}
+        for event_id in exempt_stages.values()
+    }
+    exempt_matches = {}
+    for match in matches:
+        event_id = match.get("event_id")
+        if event_id in major_training:
+            exempt_matches[match["match_id"]] = major_training[event_id]
+            major_training[event_id]["series"] += 1
+    for example in data.examples:
+        counts = exempt_matches.get(example.match_id)
+        if counts is None:
+            continue
+        counts["maps"] += 1
         if vrs_date < example.date < reference_text:
-            # Undo the historical long/LAN discount for this Major's Stage 1.
+            # Completed stages of this Major retain their full long/LAN weight.
             example.weights["long"] /= 0.60
             example.weights["lan_major"] /= 0.60
-            restored += 1
+            counts["maps_exempted_from_post_vrs_discount"] += 1
     strength = swiss._fit_global_strength(
         data, dataset, vrs_date, "global", vrs_prior_strength=stage["vrs_prior_strength"])
     model = swiss.UnifiedMapModel(data, global_strength=strength).fit()
-    return model, {
-        "event_id": stage["previous_stage_event_id"],
-        "series": len(previous_stage),
-        "maps": len(previous_maps),
-        "maps_exempted_from_post_vrs_discount": restored,
-    }
+    return model, major_training
 
 
 def _estimate_stage_form(model, dataset, stage, cutoff):
-    """Fit the three Stage 2 form windows with the same VRS prior as the forecast."""
+    """Fit the three form windows with the same VRS prior as the forecast."""
     reference = model.data.reference_date
     teams_moments = defaultdict(lambda: [0.0, 0.0])
     population_moment = population_mass = 0.0
@@ -145,11 +157,11 @@ def _search(outcomes, names, search_simulations, candidate_k):
     return result
 
 
-def _opening_predictions(first_round, matrix, markets):
+def _opening_predictions(first_round, matrix, markets, best_of):
     predictions = []
     for row in first_round:
         team_id, opponent_id = row["teams"]
-        p = matrix[team_id]["opponents"][opponent_id]["bo1"]
+        p = matrix[team_id]["opponents"][opponent_id][f"bo{best_of}"]
         market = markets.get(frozenset((team_id, opponent_id)))
         market_p = None
         if market is not None:
@@ -168,7 +180,7 @@ def _opening_predictions(first_round, matrix, markets):
 
 def run_stage_prediction(dataset, stage_file, *, simulations, seed, market_file, lambda_match,
                          candidate_k, search_simulations, validation_simulations,
-                         validation_seed, workers, market_lock_at=None):
+                         validation_seed, workers, market_lock_at=None, advancement_calibration=None):
     started_at = perf_counter()
     stage, teams, map_pool, cutoff_text = swiss.load_stage_file(stage_file)
     cutoff = swiss._parse_instant(cutoff_text)
@@ -176,45 +188,57 @@ def run_stage_prediction(dataset, stage_file, *, simulations, seed, market_file,
     seed_pairs = {frozenset((left.team_id, right.team_id)) for left, right in zip(ordered[:8], ordered[8:])}
     scheduled_pairs = {frozenset(row["teams"]) for row in stage["first_round"]}
     if seed_pairs != scheduled_pairs:
-        raise ValueError("Stage 2 seeds do not reproduce the published first round")
+        raise ValueError("Stage seeds do not reproduce the published first round")
     market_lock_at = market_lock_at or cutoff_text
     if swiss._parse_instant(market_lock_at) > cutoff:
         raise ValueError("The market lock must be at or before the stage cutoff")
     markets = load_match_markets(market_file, lambda_match, lock_at=market_lock_at) if market_file else {}
     if markets.keys() - scheduled_pairs:
         raise ValueError("Opening markets must refer to the published first round")
+    calibration = (advancement_calibration(stage, stage_file, teams, market_lock_at)
+                   if advancement_calibration else None)
     if validation_simulations:
         validation_seed = seed + 1 if validation_seed is None else validation_seed
         if seed == validation_seed or (workers == 1 and abs(seed) == abs(validation_seed)):
             raise ValueError("Validation requires a different seed from the primary run")
 
-    model, previous_stage = _fit(
+    model, major_training = _fit(
         dataset, stage, cutoff.date(), stage["vrs_date"],
         registered={team.team_id: team.players for team in teams}, cutoff=cutoff)
     _estimate_stage_form(model, dataset, stage, cutoff)
-    simulator = swiss.SwissSimulator(model, teams, map_pool, stage_name=stage["stage"],
-                                     opening_markets=markets)
+    opening_best_of = stage.get("swiss_best_of", 1)
+    simulator_type = _Bo3SwissSimulator if opening_best_of == 3 else swiss.SwissSimulator
+    simulator = simulator_type(model, teams, map_pool, stage_name=stage["stage"], opening_markets=markets)
     setup_finished_at = perf_counter()
     outcomes = simulator.simulate_many(simulations=simulations, seed=seed, workers=workers)
     simulation_finished_at = perf_counter()
-    result = _search(outcomes, model.data.team_names, search_simulations, candidate_k)
+    if calibration is None:
+        result = _search(outcomes, model.data.team_names, search_simulations, candidate_k)
+    else:
+        result = calibration.search(outcomes, model.data.team_names, search_simulations, candidate_k, seed)
     del outcomes
     matrix = swiss.build_stage_matrix(model, teams, map_pool)
     result.update({
         "stage": stage["stage"], "cutoff": cutoff_text, "seed": seed,
-        "manifest_sha256": dataset.manifest_sha256, "previous_stage_training": previous_stage,
+        "manifest_sha256": dataset.manifest_sha256,
+        "previous_stage_training": major_training[stage["previous_stage_event_id"]],
         "model": model.summary(), "map_pool": list(map_pool),
         "pairing_rule_version": swiss.PAIRING_RULE_VERSION,
         "core_matrix": matrix, "team_intermediates": swiss.build_team_intermediates(model, teams, matrix, map_pool),
-        "opening_predictions": _opening_predictions(stage["first_round"], matrix, markets),
+        "opening_predictions": _opening_predictions(stage["first_round"], matrix, markets, opening_best_of),
         "opening_market_count": len(markets), "market_lambda_match": lambda_match if markets else 0.0,
         "market_lock_at": market_lock_at,
         "market_snapshot_at": max((market.snapshot_at for market in markets.values()), default=None),
         "simulation_workers": workers,
     })
+    if "post_vrs_discount_exempt" in stage:
+        result["major_stage_training"] = {
+            name: major_training[event_id] for name, event_id in stage["post_vrs_discount_exempt"].items()
+        }
     if validation_simulations:
         validation_started = perf_counter()
-        result["validation"] = swiss.validate_recommendations(
+        validate = swiss.validate_recommendations if calibration is None else calibration.validate
+        result["validation"] = validate(
             simulator, result["recommendations"], validation_simulations, validation_seed, workers)
         result["validation"]["elapsed_seconds"] = perf_counter() - validation_started
     result["elapsed_seconds"] = {

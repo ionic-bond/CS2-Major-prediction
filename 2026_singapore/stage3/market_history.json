@@ -1,0 +1,1550 @@
+{
+  "schema_version": 1,
+  "source": "polymarket_clob_prices_history",
+  "collected_at": "2026-12-01T17:57:11+00:00",
+  "start_ts": null,
+  "end_ts": null,
+  "interval": "max",
+  "fidelity": null,
+  "bucket_seconds": 3600,
+  "market_file": "Z:\\Program\\Github\\CS2-Major-prediction\\2026_singapore\\stage3\\markets.json",
+  "markets": [
+    {
+      "market_id": "7500225",
+      "market_slug": "cs2-fal2-100t-2026-12-02",
+      "team1_id": "hltv:11283",
+      "team2_id": "hltv:8474",
+      "yes_token_id": "57560780005816202990505432295184268898851134549191453248222358341191033353554",
+      "no_token_id": "81796588442366918691301260588127721470270061288240070187082686248475209033082",
+      "snapshot_at": "2026-12-01T11:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.7,
+      "no_price": 0.3,
+      "market_probability": 0.7,
+      "price_pair_complete": true,
+      "liquidity": "98446.263",
+      "volume": "8104.7129589999995",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=57560780005816202990505432295184268898851134549191453248222358341191033353554&interval=max",
+        "sha256": "82577ed2a2048125370dc54159666056e6a0014e7e4acb53487fe6734597e4b9",
+        "fetched_at": "2026-12-01T17:56:49+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=81796588442366918691301260588127721470270061288240070187082686248475209033082&interval=max",
+        "sha256": "f60f946530c10723f3516f180f0c2fd04762adf570599fa79440fd379e90b990",
+        "fetched_at": "2026-12-01T17:56:50+00:00"
+      }
+    },
+    {
+      "market_id": "7500225",
+      "market_slug": "cs2-fal2-100t-2026-12-02",
+      "team1_id": "hltv:11283",
+      "team2_id": "hltv:8474",
+      "yes_token_id": "57560780005816202990505432295184268898851134549191453248222358341191033353554",
+      "no_token_id": "81796588442366918691301260588127721470270061288240070187082686248475209033082",
+      "snapshot_at": "2026-12-01T12:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.68,
+      "no_price": 0.32,
+      "market_probability": 0.68,
+      "price_pair_complete": true,
+      "liquidity": "98446.263",
+      "volume": "8104.7129589999995",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=57560780005816202990505432295184268898851134549191453248222358341191033353554&interval=max",
+        "sha256": "82577ed2a2048125370dc54159666056e6a0014e7e4acb53487fe6734597e4b9",
+        "fetched_at": "2026-12-01T17:56:49+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=81796588442366918691301260588127721470270061288240070187082686248475209033082&interval=max",
+        "sha256": "f60f946530c10723f3516f180f0c2fd04762adf570599fa79440fd379e90b990",
+        "fetched_at": "2026-12-01T17:56:50+00:00"
+      }
+    },
+    {
+      "market_id": "7500225",
+      "market_slug": "cs2-fal2-100t-2026-12-02",
+      "team1_id": "hltv:11283",
+      "team2_id": "hltv:8474",
+      "yes_token_id": "57560780005816202990505432295184268898851134549191453248222358341191033353554",
+      "no_token_id": "81796588442366918691301260588127721470270061288240070187082686248475209033082",
+      "snapshot_at": "2026-12-01T13:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.685,
+      "no_price": 0.315,
+      "market_probability": 0.685,
+      "price_pair_complete": true,
+      "liquidity": "98446.263",
+      "volume": "8104.7129589999995",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=57560780005816202990505432295184268898851134549191453248222358341191033353554&interval=max",
+        "sha256": "82577ed2a2048125370dc54159666056e6a0014e7e4acb53487fe6734597e4b9",
+        "fetched_at": "2026-12-01T17:56:49+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=81796588442366918691301260588127721470270061288240070187082686248475209033082&interval=max",
+        "sha256": "f60f946530c10723f3516f180f0c2fd04762adf570599fa79440fd379e90b990",
+        "fetched_at": "2026-12-01T17:56:50+00:00"
+      }
+    },
+    {
+      "market_id": "7500225",
+      "market_slug": "cs2-fal2-100t-2026-12-02",
+      "team1_id": "hltv:11283",
+      "team2_id": "hltv:8474",
+      "yes_token_id": "57560780005816202990505432295184268898851134549191453248222358341191033353554",
+      "no_token_id": "81796588442366918691301260588127721470270061288240070187082686248475209033082",
+      "snapshot_at": "2026-12-01T14:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.685,
+      "no_price": 0.315,
+      "market_probability": 0.685,
+      "price_pair_complete": true,
+      "liquidity": "98446.263",
+      "volume": "8104.7129589999995",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=57560780005816202990505432295184268898851134549191453248222358341191033353554&interval=max",
+        "sha256": "82577ed2a2048125370dc54159666056e6a0014e7e4acb53487fe6734597e4b9",
+        "fetched_at": "2026-12-01T17:56:49+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=81796588442366918691301260588127721470270061288240070187082686248475209033082&interval=max",
+        "sha256": "f60f946530c10723f3516f180f0c2fd04762adf570599fa79440fd379e90b990",
+        "fetched_at": "2026-12-01T17:56:50+00:00"
+      }
+    },
+    {
+      "market_id": "7500225",
+      "market_slug": "cs2-fal2-100t-2026-12-02",
+      "team1_id": "hltv:11283",
+      "team2_id": "hltv:8474",
+      "yes_token_id": "57560780005816202990505432295184268898851134549191453248222358341191033353554",
+      "no_token_id": "81796588442366918691301260588127721470270061288240070187082686248475209033082",
+      "snapshot_at": "2026-12-01T15:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.695,
+      "no_price": 0.305,
+      "market_probability": 0.695,
+      "price_pair_complete": true,
+      "liquidity": "98446.263",
+      "volume": "8104.7129589999995",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=57560780005816202990505432295184268898851134549191453248222358341191033353554&interval=max",
+        "sha256": "82577ed2a2048125370dc54159666056e6a0014e7e4acb53487fe6734597e4b9",
+        "fetched_at": "2026-12-01T17:56:49+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=81796588442366918691301260588127721470270061288240070187082686248475209033082&interval=max",
+        "sha256": "f60f946530c10723f3516f180f0c2fd04762adf570599fa79440fd379e90b990",
+        "fetched_at": "2026-12-01T17:56:50+00:00"
+      }
+    },
+    {
+      "market_id": "7500225",
+      "market_slug": "cs2-fal2-100t-2026-12-02",
+      "team1_id": "hltv:11283",
+      "team2_id": "hltv:8474",
+      "yes_token_id": "57560780005816202990505432295184268898851134549191453248222358341191033353554",
+      "no_token_id": "81796588442366918691301260588127721470270061288240070187082686248475209033082",
+      "snapshot_at": "2026-12-01T16:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.695,
+      "no_price": 0.305,
+      "market_probability": 0.695,
+      "price_pair_complete": true,
+      "liquidity": "98446.263",
+      "volume": "8104.7129589999995",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=57560780005816202990505432295184268898851134549191453248222358341191033353554&interval=max",
+        "sha256": "82577ed2a2048125370dc54159666056e6a0014e7e4acb53487fe6734597e4b9",
+        "fetched_at": "2026-12-01T17:56:49+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=81796588442366918691301260588127721470270061288240070187082686248475209033082&interval=max",
+        "sha256": "f60f946530c10723f3516f180f0c2fd04762adf570599fa79440fd379e90b990",
+        "fetched_at": "2026-12-01T17:56:50+00:00"
+      }
+    },
+    {
+      "market_id": "7500225",
+      "market_slug": "cs2-fal2-100t-2026-12-02",
+      "team1_id": "hltv:11283",
+      "team2_id": "hltv:8474",
+      "yes_token_id": "57560780005816202990505432295184268898851134549191453248222358341191033353554",
+      "no_token_id": "81796588442366918691301260588127721470270061288240070187082686248475209033082",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.705,
+      "no_price": 0.295,
+      "market_probability": 0.705,
+      "price_pair_complete": true,
+      "liquidity": "98446.263",
+      "volume": "8104.7129589999995",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=57560780005816202990505432295184268898851134549191453248222358341191033353554&interval=max",
+        "sha256": "82577ed2a2048125370dc54159666056e6a0014e7e4acb53487fe6734597e4b9",
+        "fetched_at": "2026-12-01T17:56:49+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=81796588442366918691301260588127721470270061288240070187082686248475209033082&interval=max",
+        "sha256": "f60f946530c10723f3516f180f0c2fd04762adf570599fa79440fd379e90b990",
+        "fetched_at": "2026-12-01T17:56:50+00:00"
+      }
+    },
+    {
+      "market_id": "7500660",
+      "market_slug": "cs2-bb3-nemi1-2026-12-02",
+      "team1_id": "hltv:12394",
+      "team2_id": "hltv:7969",
+      "yes_token_id": "114924390000371043068742671294515468495692550130856978139957770071348557790357",
+      "no_token_id": "91897296514753257000475966958236776992170671407603240409163311398597458811199",
+      "snapshot_at": "2026-12-01T12:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.585,
+      "no_price": 0.415,
+      "market_probability": 0.585,
+      "price_pair_complete": true,
+      "liquidity": "117661.8884",
+      "volume": "35738.834135000005",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=114924390000371043068742671294515468495692550130856978139957770071348557790357&interval=max",
+        "sha256": "ad7a681fff9fe6f71cf06a7f84ed6b2b3293286709bad7bee73445487bdc622a",
+        "fetched_at": "2026-12-01T17:56:52+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=91897296514753257000475966958236776992170671407603240409163311398597458811199&interval=max",
+        "sha256": "81b76f659cf1b133272cfaf255167c111319a214d024b36e9d8a4e083b76bc55",
+        "fetched_at": "2026-12-01T17:56:53+00:00"
+      }
+    },
+    {
+      "market_id": "7500660",
+      "market_slug": "cs2-bb3-nemi1-2026-12-02",
+      "team1_id": "hltv:12394",
+      "team2_id": "hltv:7969",
+      "yes_token_id": "114924390000371043068742671294515468495692550130856978139957770071348557790357",
+      "no_token_id": "91897296514753257000475966958236776992170671407603240409163311398597458811199",
+      "snapshot_at": "2026-12-01T13:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.57,
+      "no_price": 0.43,
+      "market_probability": 0.57,
+      "price_pair_complete": true,
+      "liquidity": "117661.8884",
+      "volume": "35738.834135000005",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=114924390000371043068742671294515468495692550130856978139957770071348557790357&interval=max",
+        "sha256": "ad7a681fff9fe6f71cf06a7f84ed6b2b3293286709bad7bee73445487bdc622a",
+        "fetched_at": "2026-12-01T17:56:52+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=91897296514753257000475966958236776992170671407603240409163311398597458811199&interval=max",
+        "sha256": "81b76f659cf1b133272cfaf255167c111319a214d024b36e9d8a4e083b76bc55",
+        "fetched_at": "2026-12-01T17:56:53+00:00"
+      }
+    },
+    {
+      "market_id": "7500660",
+      "market_slug": "cs2-bb3-nemi1-2026-12-02",
+      "team1_id": "hltv:12394",
+      "team2_id": "hltv:7969",
+      "yes_token_id": "114924390000371043068742671294515468495692550130856978139957770071348557790357",
+      "no_token_id": "91897296514753257000475966958236776992170671407603240409163311398597458811199",
+      "snapshot_at": "2026-12-01T14:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.575,
+      "no_price": 0.425,
+      "market_probability": 0.575,
+      "price_pair_complete": true,
+      "liquidity": "117661.8884",
+      "volume": "35738.834135000005",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=114924390000371043068742671294515468495692550130856978139957770071348557790357&interval=max",
+        "sha256": "ad7a681fff9fe6f71cf06a7f84ed6b2b3293286709bad7bee73445487bdc622a",
+        "fetched_at": "2026-12-01T17:56:52+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=91897296514753257000475966958236776992170671407603240409163311398597458811199&interval=max",
+        "sha256": "81b76f659cf1b133272cfaf255167c111319a214d024b36e9d8a4e083b76bc55",
+        "fetched_at": "2026-12-01T17:56:53+00:00"
+      }
+    },
+    {
+      "market_id": "7500660",
+      "market_slug": "cs2-bb3-nemi1-2026-12-02",
+      "team1_id": "hltv:12394",
+      "team2_id": "hltv:7969",
+      "yes_token_id": "114924390000371043068742671294515468495692550130856978139957770071348557790357",
+      "no_token_id": "91897296514753257000475966958236776992170671407603240409163311398597458811199",
+      "snapshot_at": "2026-12-01T15:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.565,
+      "no_price": 0.435,
+      "market_probability": 0.565,
+      "price_pair_complete": true,
+      "liquidity": "117661.8884",
+      "volume": "35738.834135000005",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=114924390000371043068742671294515468495692550130856978139957770071348557790357&interval=max",
+        "sha256": "ad7a681fff9fe6f71cf06a7f84ed6b2b3293286709bad7bee73445487bdc622a",
+        "fetched_at": "2026-12-01T17:56:52+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=91897296514753257000475966958236776992170671407603240409163311398597458811199&interval=max",
+        "sha256": "81b76f659cf1b133272cfaf255167c111319a214d024b36e9d8a4e083b76bc55",
+        "fetched_at": "2026-12-01T17:56:53+00:00"
+      }
+    },
+    {
+      "market_id": "7500660",
+      "market_slug": "cs2-bb3-nemi1-2026-12-02",
+      "team1_id": "hltv:12394",
+      "team2_id": "hltv:7969",
+      "yes_token_id": "114924390000371043068742671294515468495692550130856978139957770071348557790357",
+      "no_token_id": "91897296514753257000475966958236776992170671407603240409163311398597458811199",
+      "snapshot_at": "2026-12-01T16:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.565,
+      "no_price": 0.435,
+      "market_probability": 0.565,
+      "price_pair_complete": true,
+      "liquidity": "117661.8884",
+      "volume": "35738.834135000005",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=114924390000371043068742671294515468495692550130856978139957770071348557790357&interval=max",
+        "sha256": "ad7a681fff9fe6f71cf06a7f84ed6b2b3293286709bad7bee73445487bdc622a",
+        "fetched_at": "2026-12-01T17:56:52+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=91897296514753257000475966958236776992170671407603240409163311398597458811199&interval=max",
+        "sha256": "81b76f659cf1b133272cfaf255167c111319a214d024b36e9d8a4e083b76bc55",
+        "fetched_at": "2026-12-01T17:56:53+00:00"
+      }
+    },
+    {
+      "market_id": "7500660",
+      "market_slug": "cs2-bb3-nemi1-2026-12-02",
+      "team1_id": "hltv:12394",
+      "team2_id": "hltv:7969",
+      "yes_token_id": "114924390000371043068742671294515468495692550130856978139957770071348557790357",
+      "no_token_id": "91897296514753257000475966958236776992170671407603240409163311398597458811199",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.565,
+      "no_price": 0.435,
+      "market_probability": 0.565,
+      "price_pair_complete": true,
+      "liquidity": "117661.8884",
+      "volume": "35738.834135000005",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=114924390000371043068742671294515468495692550130856978139957770071348557790357&interval=max",
+        "sha256": "ad7a681fff9fe6f71cf06a7f84ed6b2b3293286709bad7bee73445487bdc622a",
+        "fetched_at": "2026-12-01T17:56:52+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=91897296514753257000475966958236776992170671407603240409163311398597458811199&interval=max",
+        "sha256": "81b76f659cf1b133272cfaf255167c111319a214d024b36e9d8a4e083b76bc55",
+        "fetched_at": "2026-12-01T17:56:53+00:00"
+      }
+    },
+    {
+      "market_id": "7499713",
+      "market_slug": "cs2-ts7-ast10-2026-12-02",
+      "team1_id": "hltv:7020",
+      "team2_id": "hltv:6665",
+      "yes_token_id": "31426970864560258637748835396747063174042175976352528235267034694006711101441",
+      "no_token_id": "69553038929408778389293106233990492675703571314151484919117579686744322330646",
+      "snapshot_at": "2026-12-01T10:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.795,
+      "no_price": 0.205,
+      "market_probability": 0.795,
+      "price_pair_complete": true,
+      "liquidity": "197132.2813",
+      "volume": "29369.550495",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=31426970864560258637748835396747063174042175976352528235267034694006711101441&interval=max",
+        "sha256": "c436381ccd854ed8bf2d0343f404b9cc01e5a5fc2d4904c635d29c632b67fb98",
+        "fetched_at": "2026-12-01T17:56:55+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69553038929408778389293106233990492675703571314151484919117579686744322330646&interval=max",
+        "sha256": "10cca5a3dec5c87bd6a9c2bb82b6c8f1fba16e4b1bb127afecd4e5c6cc7740a2",
+        "fetched_at": "2026-12-01T17:56:56+00:00"
+      }
+    },
+    {
+      "market_id": "7499713",
+      "market_slug": "cs2-ts7-ast10-2026-12-02",
+      "team1_id": "hltv:7020",
+      "team2_id": "hltv:6665",
+      "yes_token_id": "31426970864560258637748835396747063174042175976352528235267034694006711101441",
+      "no_token_id": "69553038929408778389293106233990492675703571314151484919117579686744322330646",
+      "snapshot_at": "2026-12-01T11:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.79,
+      "no_price": 0.21,
+      "market_probability": 0.79,
+      "price_pair_complete": true,
+      "liquidity": "197132.2813",
+      "volume": "29369.550495",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=31426970864560258637748835396747063174042175976352528235267034694006711101441&interval=max",
+        "sha256": "c436381ccd854ed8bf2d0343f404b9cc01e5a5fc2d4904c635d29c632b67fb98",
+        "fetched_at": "2026-12-01T17:56:55+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69553038929408778389293106233990492675703571314151484919117579686744322330646&interval=max",
+        "sha256": "10cca5a3dec5c87bd6a9c2bb82b6c8f1fba16e4b1bb127afecd4e5c6cc7740a2",
+        "fetched_at": "2026-12-01T17:56:56+00:00"
+      }
+    },
+    {
+      "market_id": "7499713",
+      "market_slug": "cs2-ts7-ast10-2026-12-02",
+      "team1_id": "hltv:7020",
+      "team2_id": "hltv:6665",
+      "yes_token_id": "31426970864560258637748835396747063174042175976352528235267034694006711101441",
+      "no_token_id": "69553038929408778389293106233990492675703571314151484919117579686744322330646",
+      "snapshot_at": "2026-12-01T12:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.785,
+      "no_price": 0.215,
+      "market_probability": 0.785,
+      "price_pair_complete": true,
+      "liquidity": "197132.2813",
+      "volume": "29369.550495",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=31426970864560258637748835396747063174042175976352528235267034694006711101441&interval=max",
+        "sha256": "c436381ccd854ed8bf2d0343f404b9cc01e5a5fc2d4904c635d29c632b67fb98",
+        "fetched_at": "2026-12-01T17:56:55+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69553038929408778389293106233990492675703571314151484919117579686744322330646&interval=max",
+        "sha256": "10cca5a3dec5c87bd6a9c2bb82b6c8f1fba16e4b1bb127afecd4e5c6cc7740a2",
+        "fetched_at": "2026-12-01T17:56:56+00:00"
+      }
+    },
+    {
+      "market_id": "7499713",
+      "market_slug": "cs2-ts7-ast10-2026-12-02",
+      "team1_id": "hltv:7020",
+      "team2_id": "hltv:6665",
+      "yes_token_id": "31426970864560258637748835396747063174042175976352528235267034694006711101441",
+      "no_token_id": "69553038929408778389293106233990492675703571314151484919117579686744322330646",
+      "snapshot_at": "2026-12-01T13:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.785,
+      "no_price": 0.215,
+      "market_probability": 0.785,
+      "price_pair_complete": true,
+      "liquidity": "197132.2813",
+      "volume": "29369.550495",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=31426970864560258637748835396747063174042175976352528235267034694006711101441&interval=max",
+        "sha256": "c436381ccd854ed8bf2d0343f404b9cc01e5a5fc2d4904c635d29c632b67fb98",
+        "fetched_at": "2026-12-01T17:56:55+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69553038929408778389293106233990492675703571314151484919117579686744322330646&interval=max",
+        "sha256": "10cca5a3dec5c87bd6a9c2bb82b6c8f1fba16e4b1bb127afecd4e5c6cc7740a2",
+        "fetched_at": "2026-12-01T17:56:56+00:00"
+      }
+    },
+    {
+      "market_id": "7499713",
+      "market_slug": "cs2-ts7-ast10-2026-12-02",
+      "team1_id": "hltv:7020",
+      "team2_id": "hltv:6665",
+      "yes_token_id": "31426970864560258637748835396747063174042175976352528235267034694006711101441",
+      "no_token_id": "69553038929408778389293106233990492675703571314151484919117579686744322330646",
+      "snapshot_at": "2026-12-01T14:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.805,
+      "no_price": 0.195,
+      "market_probability": 0.805,
+      "price_pair_complete": true,
+      "liquidity": "197132.2813",
+      "volume": "29369.550495",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=31426970864560258637748835396747063174042175976352528235267034694006711101441&interval=max",
+        "sha256": "c436381ccd854ed8bf2d0343f404b9cc01e5a5fc2d4904c635d29c632b67fb98",
+        "fetched_at": "2026-12-01T17:56:55+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69553038929408778389293106233990492675703571314151484919117579686744322330646&interval=max",
+        "sha256": "10cca5a3dec5c87bd6a9c2bb82b6c8f1fba16e4b1bb127afecd4e5c6cc7740a2",
+        "fetched_at": "2026-12-01T17:56:56+00:00"
+      }
+    },
+    {
+      "market_id": "7499713",
+      "market_slug": "cs2-ts7-ast10-2026-12-02",
+      "team1_id": "hltv:7020",
+      "team2_id": "hltv:6665",
+      "yes_token_id": "31426970864560258637748835396747063174042175976352528235267034694006711101441",
+      "no_token_id": "69553038929408778389293106233990492675703571314151484919117579686744322330646",
+      "snapshot_at": "2026-12-01T15:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.795,
+      "no_price": 0.205,
+      "market_probability": 0.795,
+      "price_pair_complete": true,
+      "liquidity": "197132.2813",
+      "volume": "29369.550495",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=31426970864560258637748835396747063174042175976352528235267034694006711101441&interval=max",
+        "sha256": "c436381ccd854ed8bf2d0343f404b9cc01e5a5fc2d4904c635d29c632b67fb98",
+        "fetched_at": "2026-12-01T17:56:55+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69553038929408778389293106233990492675703571314151484919117579686744322330646&interval=max",
+        "sha256": "10cca5a3dec5c87bd6a9c2bb82b6c8f1fba16e4b1bb127afecd4e5c6cc7740a2",
+        "fetched_at": "2026-12-01T17:56:56+00:00"
+      }
+    },
+    {
+      "market_id": "7499713",
+      "market_slug": "cs2-ts7-ast10-2026-12-02",
+      "team1_id": "hltv:7020",
+      "team2_id": "hltv:6665",
+      "yes_token_id": "31426970864560258637748835396747063174042175976352528235267034694006711101441",
+      "no_token_id": "69553038929408778389293106233990492675703571314151484919117579686744322330646",
+      "snapshot_at": "2026-12-01T16:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.795,
+      "no_price": 0.205,
+      "market_probability": 0.795,
+      "price_pair_complete": true,
+      "liquidity": "197132.2813",
+      "volume": "29369.550495",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=31426970864560258637748835396747063174042175976352528235267034694006711101441&interval=max",
+        "sha256": "c436381ccd854ed8bf2d0343f404b9cc01e5a5fc2d4904c635d29c632b67fb98",
+        "fetched_at": "2026-12-01T17:56:55+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69553038929408778389293106233990492675703571314151484919117579686744322330646&interval=max",
+        "sha256": "10cca5a3dec5c87bd6a9c2bb82b6c8f1fba16e4b1bb127afecd4e5c6cc7740a2",
+        "fetched_at": "2026-12-01T17:56:56+00:00"
+      }
+    },
+    {
+      "market_id": "7499713",
+      "market_slug": "cs2-ts7-ast10-2026-12-02",
+      "team1_id": "hltv:7020",
+      "team2_id": "hltv:6665",
+      "yes_token_id": "31426970864560258637748835396747063174042175976352528235267034694006711101441",
+      "no_token_id": "69553038929408778389293106233990492675703571314151484919117579686744322330646",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.795,
+      "no_price": 0.205,
+      "market_probability": 0.795,
+      "price_pair_complete": true,
+      "liquidity": "197132.2813",
+      "volume": "29369.550495",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=31426970864560258637748835396747063174042175976352528235267034694006711101441&interval=max",
+        "sha256": "c436381ccd854ed8bf2d0343f404b9cc01e5a5fc2d4904c635d29c632b67fb98",
+        "fetched_at": "2026-12-01T17:56:55+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69553038929408778389293106233990492675703571314151484919117579686744322330646&interval=max",
+        "sha256": "10cca5a3dec5c87bd6a9c2bb82b6c8f1fba16e4b1bb127afecd4e5c6cc7740a2",
+        "fetched_at": "2026-12-01T17:56:56+00:00"
+      }
+    },
+    {
+      "market_id": "7499702",
+      "market_slug": "cs2-mouz-fut-2026-12-01",
+      "team1_id": "hltv:4494",
+      "team2_id": "hltv:13286",
+      "yes_token_id": "69686914847496400427593242275464706007734090877465086316942759241323340431496",
+      "no_token_id": "78268352125411519007433307336727362234666744168833775576471982186416192246745",
+      "snapshot_at": "2026-12-01T10:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.635,
+      "no_price": 0.365,
+      "market_probability": 0.635,
+      "price_pair_complete": true,
+      "liquidity": "124488.2516",
+      "volume": "7265.742644",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69686914847496400427593242275464706007734090877465086316942759241323340431496&interval=max",
+        "sha256": "fa284ef22aef96cdc48e0c0564ad2ef783e37d4222bc69cbc9e62bc94ab95450",
+        "fetched_at": "2026-12-01T17:56:58+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=78268352125411519007433307336727362234666744168833775576471982186416192246745&interval=max",
+        "sha256": "6981d90734a9003b5d5174e4924b3b3de0b4f769797cdf04ec77c671443de567",
+        "fetched_at": "2026-12-01T17:56:59+00:00"
+      }
+    },
+    {
+      "market_id": "7499702",
+      "market_slug": "cs2-mouz-fut-2026-12-01",
+      "team1_id": "hltv:4494",
+      "team2_id": "hltv:13286",
+      "yes_token_id": "69686914847496400427593242275464706007734090877465086316942759241323340431496",
+      "no_token_id": "78268352125411519007433307336727362234666744168833775576471982186416192246745",
+      "snapshot_at": "2026-12-01T11:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.64,
+      "no_price": 0.36,
+      "market_probability": 0.64,
+      "price_pair_complete": true,
+      "liquidity": "124488.2516",
+      "volume": "7265.742644",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69686914847496400427593242275464706007734090877465086316942759241323340431496&interval=max",
+        "sha256": "fa284ef22aef96cdc48e0c0564ad2ef783e37d4222bc69cbc9e62bc94ab95450",
+        "fetched_at": "2026-12-01T17:56:58+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=78268352125411519007433307336727362234666744168833775576471982186416192246745&interval=max",
+        "sha256": "6981d90734a9003b5d5174e4924b3b3de0b4f769797cdf04ec77c671443de567",
+        "fetched_at": "2026-12-01T17:56:59+00:00"
+      }
+    },
+    {
+      "market_id": "7499702",
+      "market_slug": "cs2-mouz-fut-2026-12-01",
+      "team1_id": "hltv:4494",
+      "team2_id": "hltv:13286",
+      "yes_token_id": "69686914847496400427593242275464706007734090877465086316942759241323340431496",
+      "no_token_id": "78268352125411519007433307336727362234666744168833775576471982186416192246745",
+      "snapshot_at": "2026-12-01T12:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.635,
+      "no_price": 0.365,
+      "market_probability": 0.635,
+      "price_pair_complete": true,
+      "liquidity": "124488.2516",
+      "volume": "7265.742644",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69686914847496400427593242275464706007734090877465086316942759241323340431496&interval=max",
+        "sha256": "fa284ef22aef96cdc48e0c0564ad2ef783e37d4222bc69cbc9e62bc94ab95450",
+        "fetched_at": "2026-12-01T17:56:58+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=78268352125411519007433307336727362234666744168833775576471982186416192246745&interval=max",
+        "sha256": "6981d90734a9003b5d5174e4924b3b3de0b4f769797cdf04ec77c671443de567",
+        "fetched_at": "2026-12-01T17:56:59+00:00"
+      }
+    },
+    {
+      "market_id": "7499702",
+      "market_slug": "cs2-mouz-fut-2026-12-01",
+      "team1_id": "hltv:4494",
+      "team2_id": "hltv:13286",
+      "yes_token_id": "69686914847496400427593242275464706007734090877465086316942759241323340431496",
+      "no_token_id": "78268352125411519007433307336727362234666744168833775576471982186416192246745",
+      "snapshot_at": "2026-12-01T13:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.635,
+      "no_price": 0.365,
+      "market_probability": 0.635,
+      "price_pair_complete": true,
+      "liquidity": "124488.2516",
+      "volume": "7265.742644",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69686914847496400427593242275464706007734090877465086316942759241323340431496&interval=max",
+        "sha256": "fa284ef22aef96cdc48e0c0564ad2ef783e37d4222bc69cbc9e62bc94ab95450",
+        "fetched_at": "2026-12-01T17:56:58+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=78268352125411519007433307336727362234666744168833775576471982186416192246745&interval=max",
+        "sha256": "6981d90734a9003b5d5174e4924b3b3de0b4f769797cdf04ec77c671443de567",
+        "fetched_at": "2026-12-01T17:56:59+00:00"
+      }
+    },
+    {
+      "market_id": "7499702",
+      "market_slug": "cs2-mouz-fut-2026-12-01",
+      "team1_id": "hltv:4494",
+      "team2_id": "hltv:13286",
+      "yes_token_id": "69686914847496400427593242275464706007734090877465086316942759241323340431496",
+      "no_token_id": "78268352125411519007433307336727362234666744168833775576471982186416192246745",
+      "snapshot_at": "2026-12-01T14:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.635,
+      "no_price": 0.365,
+      "market_probability": 0.635,
+      "price_pair_complete": true,
+      "liquidity": "124488.2516",
+      "volume": "7265.742644",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69686914847496400427593242275464706007734090877465086316942759241323340431496&interval=max",
+        "sha256": "fa284ef22aef96cdc48e0c0564ad2ef783e37d4222bc69cbc9e62bc94ab95450",
+        "fetched_at": "2026-12-01T17:56:58+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=78268352125411519007433307336727362234666744168833775576471982186416192246745&interval=max",
+        "sha256": "6981d90734a9003b5d5174e4924b3b3de0b4f769797cdf04ec77c671443de567",
+        "fetched_at": "2026-12-01T17:56:59+00:00"
+      }
+    },
+    {
+      "market_id": "7499702",
+      "market_slug": "cs2-mouz-fut-2026-12-01",
+      "team1_id": "hltv:4494",
+      "team2_id": "hltv:13286",
+      "yes_token_id": "69686914847496400427593242275464706007734090877465086316942759241323340431496",
+      "no_token_id": "78268352125411519007433307336727362234666744168833775576471982186416192246745",
+      "snapshot_at": "2026-12-01T15:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.645,
+      "no_price": 0.355,
+      "market_probability": 0.645,
+      "price_pair_complete": true,
+      "liquidity": "124488.2516",
+      "volume": "7265.742644",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69686914847496400427593242275464706007734090877465086316942759241323340431496&interval=max",
+        "sha256": "fa284ef22aef96cdc48e0c0564ad2ef783e37d4222bc69cbc9e62bc94ab95450",
+        "fetched_at": "2026-12-01T17:56:58+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=78268352125411519007433307336727362234666744168833775576471982186416192246745&interval=max",
+        "sha256": "6981d90734a9003b5d5174e4924b3b3de0b4f769797cdf04ec77c671443de567",
+        "fetched_at": "2026-12-01T17:56:59+00:00"
+      }
+    },
+    {
+      "market_id": "7499702",
+      "market_slug": "cs2-mouz-fut-2026-12-01",
+      "team1_id": "hltv:4494",
+      "team2_id": "hltv:13286",
+      "yes_token_id": "69686914847496400427593242275464706007734090877465086316942759241323340431496",
+      "no_token_id": "78268352125411519007433307336727362234666744168833775576471982186416192246745",
+      "snapshot_at": "2026-12-01T16:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.645,
+      "no_price": 0.355,
+      "market_probability": 0.645,
+      "price_pair_complete": true,
+      "liquidity": "124488.2516",
+      "volume": "7265.742644",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69686914847496400427593242275464706007734090877465086316942759241323340431496&interval=max",
+        "sha256": "fa284ef22aef96cdc48e0c0564ad2ef783e37d4222bc69cbc9e62bc94ab95450",
+        "fetched_at": "2026-12-01T17:56:58+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=78268352125411519007433307336727362234666744168833775576471982186416192246745&interval=max",
+        "sha256": "6981d90734a9003b5d5174e4924b3b3de0b4f769797cdf04ec77c671443de567",
+        "fetched_at": "2026-12-01T17:56:59+00:00"
+      }
+    },
+    {
+      "market_id": "7499702",
+      "market_slug": "cs2-mouz-fut-2026-12-01",
+      "team1_id": "hltv:4494",
+      "team2_id": "hltv:13286",
+      "yes_token_id": "69686914847496400427593242275464706007734090877465086316942759241323340431496",
+      "no_token_id": "78268352125411519007433307336727362234666744168833775576471982186416192246745",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.645,
+      "no_price": 0.355,
+      "market_probability": 0.645,
+      "price_pair_complete": true,
+      "liquidity": "124488.2516",
+      "volume": "7265.742644",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=69686914847496400427593242275464706007734090877465086316942759241323340431496&interval=max",
+        "sha256": "fa284ef22aef96cdc48e0c0564ad2ef783e37d4222bc69cbc9e62bc94ab95450",
+        "fetched_at": "2026-12-01T17:56:58+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=78268352125411519007433307336727362234666744168833775576471982186416192246745&interval=max",
+        "sha256": "6981d90734a9003b5d5174e4924b3b3de0b4f769797cdf04ec77c671443de567",
+        "fetched_at": "2026-12-01T17:56:59+00:00"
+      }
+    },
+    {
+      "market_id": "7499691",
+      "market_slug": "cs2-vit-g2-2026-12-01",
+      "team1_id": "hltv:9565",
+      "team2_id": "hltv:5995",
+      "yes_token_id": "100358007358931002411818835794686098949632460947320799979702312371460337912581",
+      "no_token_id": "73291181807897360674174351395823648331817582986502668994489954560479759452726",
+      "snapshot_at": "2026-12-01T10:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.735,
+      "no_price": 0.265,
+      "market_probability": 0.735,
+      "price_pair_complete": true,
+      "liquidity": "328749.307",
+      "volume": "52393.84411500001",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=100358007358931002411818835794686098949632460947320799979702312371460337912581&interval=max",
+        "sha256": "f080fd8ee412dbbd12749e41c1741a328e513dd0c198a8834a0bdbbd0c9a05e2",
+        "fetched_at": "2026-12-01T17:57:01+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=73291181807897360674174351395823648331817582986502668994489954560479759452726&interval=max",
+        "sha256": "f19580f70a8feb0abf9e583914dfb45e585ad12cc3a523543f73e51e74f10513",
+        "fetched_at": "2026-12-01T17:57:02+00:00"
+      }
+    },
+    {
+      "market_id": "7499691",
+      "market_slug": "cs2-vit-g2-2026-12-01",
+      "team1_id": "hltv:9565",
+      "team2_id": "hltv:5995",
+      "yes_token_id": "100358007358931002411818835794686098949632460947320799979702312371460337912581",
+      "no_token_id": "73291181807897360674174351395823648331817582986502668994489954560479759452726",
+      "snapshot_at": "2026-12-01T11:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.735,
+      "no_price": 0.265,
+      "market_probability": 0.735,
+      "price_pair_complete": true,
+      "liquidity": "328749.307",
+      "volume": "52393.84411500001",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=100358007358931002411818835794686098949632460947320799979702312371460337912581&interval=max",
+        "sha256": "f080fd8ee412dbbd12749e41c1741a328e513dd0c198a8834a0bdbbd0c9a05e2",
+        "fetched_at": "2026-12-01T17:57:01+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=73291181807897360674174351395823648331817582986502668994489954560479759452726&interval=max",
+        "sha256": "f19580f70a8feb0abf9e583914dfb45e585ad12cc3a523543f73e51e74f10513",
+        "fetched_at": "2026-12-01T17:57:02+00:00"
+      }
+    },
+    {
+      "market_id": "7499691",
+      "market_slug": "cs2-vit-g2-2026-12-01",
+      "team1_id": "hltv:9565",
+      "team2_id": "hltv:5995",
+      "yes_token_id": "100358007358931002411818835794686098949632460947320799979702312371460337912581",
+      "no_token_id": "73291181807897360674174351395823648331817582986502668994489954560479759452726",
+      "snapshot_at": "2026-12-01T12:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.765,
+      "no_price": 0.235,
+      "market_probability": 0.765,
+      "price_pair_complete": true,
+      "liquidity": "328749.307",
+      "volume": "52393.84411500001",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=100358007358931002411818835794686098949632460947320799979702312371460337912581&interval=max",
+        "sha256": "f080fd8ee412dbbd12749e41c1741a328e513dd0c198a8834a0bdbbd0c9a05e2",
+        "fetched_at": "2026-12-01T17:57:01+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=73291181807897360674174351395823648331817582986502668994489954560479759452726&interval=max",
+        "sha256": "f19580f70a8feb0abf9e583914dfb45e585ad12cc3a523543f73e51e74f10513",
+        "fetched_at": "2026-12-01T17:57:02+00:00"
+      }
+    },
+    {
+      "market_id": "7499691",
+      "market_slug": "cs2-vit-g2-2026-12-01",
+      "team1_id": "hltv:9565",
+      "team2_id": "hltv:5995",
+      "yes_token_id": "100358007358931002411818835794686098949632460947320799979702312371460337912581",
+      "no_token_id": "73291181807897360674174351395823648331817582986502668994489954560479759452726",
+      "snapshot_at": "2026-12-01T13:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.755,
+      "no_price": 0.245,
+      "market_probability": 0.755,
+      "price_pair_complete": true,
+      "liquidity": "328749.307",
+      "volume": "52393.84411500001",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=100358007358931002411818835794686098949632460947320799979702312371460337912581&interval=max",
+        "sha256": "f080fd8ee412dbbd12749e41c1741a328e513dd0c198a8834a0bdbbd0c9a05e2",
+        "fetched_at": "2026-12-01T17:57:01+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=73291181807897360674174351395823648331817582986502668994489954560479759452726&interval=max",
+        "sha256": "f19580f70a8feb0abf9e583914dfb45e585ad12cc3a523543f73e51e74f10513",
+        "fetched_at": "2026-12-01T17:57:02+00:00"
+      }
+    },
+    {
+      "market_id": "7499691",
+      "market_slug": "cs2-vit-g2-2026-12-01",
+      "team1_id": "hltv:9565",
+      "team2_id": "hltv:5995",
+      "yes_token_id": "100358007358931002411818835794686098949632460947320799979702312371460337912581",
+      "no_token_id": "73291181807897360674174351395823648331817582986502668994489954560479759452726",
+      "snapshot_at": "2026-12-01T14:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.755,
+      "no_price": 0.245,
+      "market_probability": 0.755,
+      "price_pair_complete": true,
+      "liquidity": "328749.307",
+      "volume": "52393.84411500001",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=100358007358931002411818835794686098949632460947320799979702312371460337912581&interval=max",
+        "sha256": "f080fd8ee412dbbd12749e41c1741a328e513dd0c198a8834a0bdbbd0c9a05e2",
+        "fetched_at": "2026-12-01T17:57:01+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=73291181807897360674174351395823648331817582986502668994489954560479759452726&interval=max",
+        "sha256": "f19580f70a8feb0abf9e583914dfb45e585ad12cc3a523543f73e51e74f10513",
+        "fetched_at": "2026-12-01T17:57:02+00:00"
+      }
+    },
+    {
+      "market_id": "7499691",
+      "market_slug": "cs2-vit-g2-2026-12-01",
+      "team1_id": "hltv:9565",
+      "team2_id": "hltv:5995",
+      "yes_token_id": "100358007358931002411818835794686098949632460947320799979702312371460337912581",
+      "no_token_id": "73291181807897360674174351395823648331817582986502668994489954560479759452726",
+      "snapshot_at": "2026-12-01T15:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.775,
+      "no_price": 0.225,
+      "market_probability": 0.775,
+      "price_pair_complete": true,
+      "liquidity": "328749.307",
+      "volume": "52393.84411500001",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=100358007358931002411818835794686098949632460947320799979702312371460337912581&interval=max",
+        "sha256": "f080fd8ee412dbbd12749e41c1741a328e513dd0c198a8834a0bdbbd0c9a05e2",
+        "fetched_at": "2026-12-01T17:57:01+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=73291181807897360674174351395823648331817582986502668994489954560479759452726&interval=max",
+        "sha256": "f19580f70a8feb0abf9e583914dfb45e585ad12cc3a523543f73e51e74f10513",
+        "fetched_at": "2026-12-01T17:57:02+00:00"
+      }
+    },
+    {
+      "market_id": "7499691",
+      "market_slug": "cs2-vit-g2-2026-12-01",
+      "team1_id": "hltv:9565",
+      "team2_id": "hltv:5995",
+      "yes_token_id": "100358007358931002411818835794686098949632460947320799979702312371460337912581",
+      "no_token_id": "73291181807897360674174351395823648331817582986502668994489954560479759452726",
+      "snapshot_at": "2026-12-01T16:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.775,
+      "no_price": 0.225,
+      "market_probability": 0.775,
+      "price_pair_complete": true,
+      "liquidity": "328749.307",
+      "volume": "52393.84411500001",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=100358007358931002411818835794686098949632460947320799979702312371460337912581&interval=max",
+        "sha256": "f080fd8ee412dbbd12749e41c1741a328e513dd0c198a8834a0bdbbd0c9a05e2",
+        "fetched_at": "2026-12-01T17:57:01+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=73291181807897360674174351395823648331817582986502668994489954560479759452726&interval=max",
+        "sha256": "f19580f70a8feb0abf9e583914dfb45e585ad12cc3a523543f73e51e74f10513",
+        "fetched_at": "2026-12-01T17:57:02+00:00"
+      }
+    },
+    {
+      "market_id": "7499691",
+      "market_slug": "cs2-vit-g2-2026-12-01",
+      "team1_id": "hltv:9565",
+      "team2_id": "hltv:5995",
+      "yes_token_id": "100358007358931002411818835794686098949632460947320799979702312371460337912581",
+      "no_token_id": "73291181807897360674174351395823648331817582986502668994489954560479759452726",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.775,
+      "no_price": 0.225,
+      "market_probability": 0.775,
+      "price_pair_complete": true,
+      "liquidity": "328749.307",
+      "volume": "52393.84411500001",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=100358007358931002411818835794686098949632460947320799979702312371460337912581&interval=max",
+        "sha256": "f080fd8ee412dbbd12749e41c1741a328e513dd0c198a8834a0bdbbd0c9a05e2",
+        "fetched_at": "2026-12-01T17:57:01+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=73291181807897360674174351395823648331817582986502668994489954560479759452726&interval=max",
+        "sha256": "f19580f70a8feb0abf9e583914dfb45e585ad12cc3a523543f73e51e74f10513",
+        "fetched_at": "2026-12-01T17:57:02+00:00"
+      }
+    },
+    {
+      "market_id": "7504305",
+      "market_slug": "cs2-lgc-navi-2026-12-02",
+      "team1_id": "hltv:12468",
+      "team2_id": "hltv:4608",
+      "yes_token_id": "8607098989877836828034759825168077415402875697805256910581218339060352360976",
+      "no_token_id": "107564323821629794184134844087925513945275636492533933674256431120850964076764",
+      "snapshot_at": "2026-12-01T16:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.285,
+      "no_price": 0.715,
+      "market_probability": 0.285,
+      "price_pair_complete": true,
+      "liquidity": "72684.9007",
+      "volume": "3888.773707",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=8607098989877836828034759825168077415402875697805256910581218339060352360976&interval=max",
+        "sha256": "7742cb4873f464ee318024920fd7ba56234fa8cbc96e6049a0f2dfca58cd0ffa",
+        "fetched_at": "2026-12-01T17:57:04+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=107564323821629794184134844087925513945275636492533933674256431120850964076764&interval=max",
+        "sha256": "c7ac23e8e4041428ce98e45fbdd3deb94408b603104bd4edf015dc975fdcc595",
+        "fetched_at": "2026-12-01T17:57:05+00:00"
+      }
+    },
+    {
+      "market_id": "7504305",
+      "market_slug": "cs2-lgc-navi-2026-12-02",
+      "team1_id": "hltv:12468",
+      "team2_id": "hltv:4608",
+      "yes_token_id": "8607098989877836828034759825168077415402875697805256910581218339060352360976",
+      "no_token_id": "107564323821629794184134844087925513945275636492533933674256431120850964076764",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.285,
+      "no_price": 0.715,
+      "market_probability": 0.285,
+      "price_pair_complete": true,
+      "liquidity": "72684.9007",
+      "volume": "3888.773707",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=8607098989877836828034759825168077415402875697805256910581218339060352360976&interval=max",
+        "sha256": "7742cb4873f464ee318024920fd7ba56234fa8cbc96e6049a0f2dfca58cd0ffa",
+        "fetched_at": "2026-12-01T17:57:04+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=107564323821629794184134844087925513945275636492533933674256431120850964076764&interval=max",
+        "sha256": "c7ac23e8e4041428ce98e45fbdd3deb94408b603104bd4edf015dc975fdcc595",
+        "fetched_at": "2026-12-01T17:57:05+00:00"
+      }
+    },
+    {
+      "market_id": "7504316",
+      "market_slug": "cs2-furia-nip-2026-12-02",
+      "team1_id": "hltv:8297",
+      "team2_id": "hltv:4411",
+      "yes_token_id": "26417804997141581397998082903421445768420779046023828892275592401574973785593",
+      "no_token_id": "26637723953753494609590983821269769410310964702065069430956707275020096896091",
+      "snapshot_at": "2026-12-01T16:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.745,
+      "no_price": 0.255,
+      "market_probability": 0.745,
+      "price_pair_complete": true,
+      "liquidity": "33069.226",
+      "volume": "3326.132812",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=26417804997141581397998082903421445768420779046023828892275592401574973785593&interval=max",
+        "sha256": "ec815e3c2dcdc6d1e18d663d96bb53dcb59102f06bfa650dafa49eff57564055",
+        "fetched_at": "2026-12-01T17:57:07+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=26637723953753494609590983821269769410310964702065069430956707275020096896091&interval=max",
+        "sha256": "2a90028362e30b318c56953d7f42278f667167ba68efa774ce586511f0edbc3a",
+        "fetched_at": "2026-12-01T17:57:08+00:00"
+      }
+    },
+    {
+      "market_id": "7504316",
+      "market_slug": "cs2-furia-nip-2026-12-02",
+      "team1_id": "hltv:8297",
+      "team2_id": "hltv:4411",
+      "yes_token_id": "26417804997141581397998082903421445768420779046023828892275592401574973785593",
+      "no_token_id": "26637723953753494609590983821269769410310964702065069430956707275020096896091",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.745,
+      "no_price": 0.255,
+      "market_probability": 0.745,
+      "price_pair_complete": true,
+      "liquidity": "33069.226",
+      "volume": "3326.132812",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=26417804997141581397998082903421445768420779046023828892275592401574973785593&interval=max",
+        "sha256": "ec815e3c2dcdc6d1e18d663d96bb53dcb59102f06bfa650dafa49eff57564055",
+        "fetched_at": "2026-12-01T17:57:07+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=26637723953753494609590983821269769410310964702065069430956707275020096896091&interval=max",
+        "sha256": "2a90028362e30b318c56953d7f42278f667167ba68efa774ce586511f0edbc3a",
+        "fetched_at": "2026-12-01T17:57:08+00:00"
+      }
+    },
+    {
+      "market_id": "7504327",
+      "market_slug": "cs2-aur1-1win-2026-12-02",
+      "team1_id": "hltv:11861",
+      "team2_id": "hltv:10621",
+      "yes_token_id": "9729953474569971602775274460461980257316315061351880431669051342232982808944",
+      "no_token_id": "101899996600919138654363638616737691168346306219817722804734857786377253564954",
+      "snapshot_at": "2026-12-01T16:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.645,
+      "no_price": 0.355,
+      "market_probability": 0.645,
+      "price_pair_complete": true,
+      "liquidity": "79983.498",
+      "volume": "1050.2019440000001",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=9729953474569971602775274460461980257316315061351880431669051342232982808944&interval=max",
+        "sha256": "8cbe63547ac1ab2301c2f5cc7a57b3b91f624b834994c3bd6050e8fcbb918f15",
+        "fetched_at": "2026-12-01T17:57:10+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=101899996600919138654363638616737691168346306219817722804734857786377253564954&interval=max",
+        "sha256": "806b5935d46016ad61c08581909faeb06c6c970b4d08731fbc07416a02d3ab92",
+        "fetched_at": "2026-12-01T17:57:11+00:00"
+      }
+    },
+    {
+      "market_id": "7504327",
+      "market_slug": "cs2-aur1-1win-2026-12-02",
+      "team1_id": "hltv:11861",
+      "team2_id": "hltv:10621",
+      "yes_token_id": "9729953474569971602775274460461980257316315061351880431669051342232982808944",
+      "no_token_id": "101899996600919138654363638616737691168346306219817722804734857786377253564954",
+      "snapshot_at": "2026-12-01T17:00:00+00:00",
+      "time_bucket": "3600s",
+      "yes_price": 0.635,
+      "no_price": 0.365,
+      "market_probability": 0.635,
+      "price_pair_complete": true,
+      "liquidity": "79983.498",
+      "volume": "1050.2019440000001",
+      "spread": 0.01,
+      "source": "polymarket_clob_prices_history",
+      "yes_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=9729953474569971602775274460461980257316315061351880431669051342232982808944&interval=max",
+        "sha256": "8cbe63547ac1ab2301c2f5cc7a57b3b91f624b834994c3bd6050e8fcbb918f15",
+        "fetched_at": "2026-12-01T17:57:10+00:00"
+      },
+      "no_source": {
+        "url": "https://clob.polymarket.com/prices-history?market=101899996600919138654363638616737691168346306219817722804734857786377253564954&interval=max",
+        "sha256": "806b5935d46016ad61c08581909faeb06c6c970b4d08731fbc07416a02d3ab92",
+        "fetched_at": "2026-12-01T17:57:11+00:00"
+      }
+    }
+  ],
+  "resolved_markets": [
+    {
+      "market_id": "7500225",
+      "yes_token_id": "57560780005816202990505432295184268898851134549191453248222358341191033353554",
+      "no_token_id": "81796588442366918691301260588127721470270061288240070187082686248475209033082",
+      "yes_points": 39,
+      "no_points": 39,
+      "paired_points": 7
+    },
+    {
+      "market_id": "7500660",
+      "yes_token_id": "114924390000371043068742671294515468495692550130856978139957770071348557790357",
+      "no_token_id": "91897296514753257000475966958236776992170671407603240409163311398597458811199",
+      "yes_points": 33,
+      "no_points": 33,
+      "paired_points": 6
+    },
+    {
+      "market_id": "7499713",
+      "yes_token_id": "31426970864560258637748835396747063174042175976352528235267034694006711101441",
+      "no_token_id": "69553038929408778389293106233990492675703571314151484919117579686744322330646",
+      "yes_points": 46,
+      "no_points": 46,
+      "paired_points": 8
+    },
+    {
+      "market_id": "7499702",
+      "yes_token_id": "69686914847496400427593242275464706007734090877465086316942759241323340431496",
+      "no_token_id": "78268352125411519007433307336727362234666744168833775576471982186416192246745",
+      "yes_points": 48,
+      "no_points": 48,
+      "paired_points": 8
+    },
+    {
+      "market_id": "7499691",
+      "yes_token_id": "100358007358931002411818835794686098949632460947320799979702312371460337912581",
+      "no_token_id": "73291181807897360674174351395823648331817582986502668994489954560479759452726",
+      "yes_points": 47,
+      "no_points": 47,
+      "paired_points": 8
+    },
+    {
+      "market_id": "7504305",
+      "yes_token_id": "8607098989877836828034759825168077415402875697805256910581218339060352360976",
+      "no_token_id": "107564323821629794184134844087925513945275636492533933674256431120850964076764",
+      "yes_points": 13,
+      "no_points": 13,
+      "paired_points": 2
+    },
+    {
+      "market_id": "7504316",
+      "yes_token_id": "26417804997141581397998082903421445768420779046023828892275592401574973785593",
+      "no_token_id": "26637723953753494609590983821269769410310964702065069430956707275020096896091",
+      "yes_points": 12,
+      "no_points": 12,
+      "paired_points": 2
+    },
+    {
+      "market_id": "7504327",
+      "yes_token_id": "9729953474569971602775274460461980257316315061351880431669051342232982808944",
+      "no_token_id": "101899996600919138654363638616737691168346306219817722804734857786377253564954",
+      "yes_points": 12,
+      "no_points": 12,
+      "paired_points": 2
+    }
+  ],
+  "requests": [
+    {
+      "url": "https://gamma-api.polymarket.com/markets/7500225",
+      "fetched_at": "2026-12-01T17:56:48+00:00",
+      "status": 200,
+      "sha256": "4858ea666ca9266d51305473693b14da485da720ea51113bf23a80b977fc61cb",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "4858ea666ca9266d51305473693b14da485da720ea51113bf23a80b977fc61cb.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=57560780005816202990505432295184268898851134549191453248222358341191033353554&interval=max",
+      "fetched_at": "2026-12-01T17:56:49+00:00",
+      "status": 200,
+      "sha256": "82577ed2a2048125370dc54159666056e6a0014e7e4acb53487fe6734597e4b9",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:56:49 GMT",
+      "body_file": "82577ed2a2048125370dc54159666056e6a0014e7e4acb53487fe6734597e4b9.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=81796588442366918691301260588127721470270061288240070187082686248475209033082&interval=max",
+      "fetched_at": "2026-12-01T17:56:50+00:00",
+      "status": 200,
+      "sha256": "f60f946530c10723f3516f180f0c2fd04762adf570599fa79440fd379e90b990",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:56:50 GMT",
+      "body_file": "f60f946530c10723f3516f180f0c2fd04762adf570599fa79440fd379e90b990.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/7500660",
+      "fetched_at": "2026-12-01T17:56:51+00:00",
+      "status": 200,
+      "sha256": "9545e1310c52d333bf8528bffa0c7d918d9ccc9c85d5c63bf582f2ceb16f3f06",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "9545e1310c52d333bf8528bffa0c7d918d9ccc9c85d5c63bf582f2ceb16f3f06.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=114924390000371043068742671294515468495692550130856978139957770071348557790357&interval=max",
+      "fetched_at": "2026-12-01T17:56:52+00:00",
+      "status": 200,
+      "sha256": "ad7a681fff9fe6f71cf06a7f84ed6b2b3293286709bad7bee73445487bdc622a",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:56:52 GMT",
+      "body_file": "ad7a681fff9fe6f71cf06a7f84ed6b2b3293286709bad7bee73445487bdc622a.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=91897296514753257000475966958236776992170671407603240409163311398597458811199&interval=max",
+      "fetched_at": "2026-12-01T17:56:53+00:00",
+      "status": 200,
+      "sha256": "81b76f659cf1b133272cfaf255167c111319a214d024b36e9d8a4e083b76bc55",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:56:53 GMT",
+      "body_file": "81b76f659cf1b133272cfaf255167c111319a214d024b36e9d8a4e083b76bc55.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/7499713",
+      "fetched_at": "2026-12-01T17:56:54+00:00",
+      "status": 200,
+      "sha256": "702cba0c5716c9fb92423b4c01b09fcf3d5ebf8a1a96441aef62ad786325dc86",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "702cba0c5716c9fb92423b4c01b09fcf3d5ebf8a1a96441aef62ad786325dc86.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=31426970864560258637748835396747063174042175976352528235267034694006711101441&interval=max",
+      "fetched_at": "2026-12-01T17:56:55+00:00",
+      "status": 200,
+      "sha256": "c436381ccd854ed8bf2d0343f404b9cc01e5a5fc2d4904c635d29c632b67fb98",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:56:55 GMT",
+      "body_file": "c436381ccd854ed8bf2d0343f404b9cc01e5a5fc2d4904c635d29c632b67fb98.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=69553038929408778389293106233990492675703571314151484919117579686744322330646&interval=max",
+      "fetched_at": "2026-12-01T17:56:56+00:00",
+      "status": 200,
+      "sha256": "10cca5a3dec5c87bd6a9c2bb82b6c8f1fba16e4b1bb127afecd4e5c6cc7740a2",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:56:56 GMT",
+      "body_file": "10cca5a3dec5c87bd6a9c2bb82b6c8f1fba16e4b1bb127afecd4e5c6cc7740a2.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/7499702",
+      "fetched_at": "2026-12-01T17:56:57+00:00",
+      "status": 200,
+      "sha256": "6903ef1cae7d85a79ba2b7608563ce7127615efd5256f73fa97ac2c21b941774",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "6903ef1cae7d85a79ba2b7608563ce7127615efd5256f73fa97ac2c21b941774.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=69686914847496400427593242275464706007734090877465086316942759241323340431496&interval=max",
+      "fetched_at": "2026-12-01T17:56:58+00:00",
+      "status": 200,
+      "sha256": "fa284ef22aef96cdc48e0c0564ad2ef783e37d4222bc69cbc9e62bc94ab95450",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:56:59 GMT",
+      "body_file": "fa284ef22aef96cdc48e0c0564ad2ef783e37d4222bc69cbc9e62bc94ab95450.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=78268352125411519007433307336727362234666744168833775576471982186416192246745&interval=max",
+      "fetched_at": "2026-12-01T17:56:59+00:00",
+      "status": 200,
+      "sha256": "6981d90734a9003b5d5174e4924b3b3de0b4f769797cdf04ec77c671443de567",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:56:59 GMT",
+      "body_file": "6981d90734a9003b5d5174e4924b3b3de0b4f769797cdf04ec77c671443de567.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/7499691",
+      "fetched_at": "2026-12-01T17:57:00+00:00",
+      "status": 200,
+      "sha256": "4cdf75bc18f546af42fe95c3269d4ce35d908f199d24b9fb25d14bf83f56ec07",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "4cdf75bc18f546af42fe95c3269d4ce35d908f199d24b9fb25d14bf83f56ec07.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=100358007358931002411818835794686098949632460947320799979702312371460337912581&interval=max",
+      "fetched_at": "2026-12-01T17:57:01+00:00",
+      "status": 200,
+      "sha256": "f080fd8ee412dbbd12749e41c1741a328e513dd0c198a8834a0bdbbd0c9a05e2",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:57:01 GMT",
+      "body_file": "f080fd8ee412dbbd12749e41c1741a328e513dd0c198a8834a0bdbbd0c9a05e2.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=73291181807897360674174351395823648331817582986502668994489954560479759452726&interval=max",
+      "fetched_at": "2026-12-01T17:57:02+00:00",
+      "status": 200,
+      "sha256": "f19580f70a8feb0abf9e583914dfb45e585ad12cc3a523543f73e51e74f10513",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:57:02 GMT",
+      "body_file": "f19580f70a8feb0abf9e583914dfb45e585ad12cc3a523543f73e51e74f10513.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/7504305",
+      "fetched_at": "2026-12-01T17:57:03+00:00",
+      "status": 200,
+      "sha256": "2594e351bcccd07bb6caacd7aa2320dfff6ad09b0ee35d6cfd8928f316de9625",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "2594e351bcccd07bb6caacd7aa2320dfff6ad09b0ee35d6cfd8928f316de9625.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=8607098989877836828034759825168077415402875697805256910581218339060352360976&interval=max",
+      "fetched_at": "2026-12-01T17:57:04+00:00",
+      "status": 200,
+      "sha256": "7742cb4873f464ee318024920fd7ba56234fa8cbc96e6049a0f2dfca58cd0ffa",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:57:04 GMT",
+      "body_file": "7742cb4873f464ee318024920fd7ba56234fa8cbc96e6049a0f2dfca58cd0ffa.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=107564323821629794184134844087925513945275636492533933674256431120850964076764&interval=max",
+      "fetched_at": "2026-12-01T17:57:05+00:00",
+      "status": 200,
+      "sha256": "c7ac23e8e4041428ce98e45fbdd3deb94408b603104bd4edf015dc975fdcc595",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:57:05 GMT",
+      "body_file": "c7ac23e8e4041428ce98e45fbdd3deb94408b603104bd4edf015dc975fdcc595.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/7504316",
+      "fetched_at": "2026-12-01T17:57:06+00:00",
+      "status": 200,
+      "sha256": "fd6e62bc12260f8d521127ee569e7d0dded86e454b19b428e960a24f42524963",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "fd6e62bc12260f8d521127ee569e7d0dded86e454b19b428e960a24f42524963.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=26417804997141581397998082903421445768420779046023828892275592401574973785593&interval=max",
+      "fetched_at": "2026-12-01T17:57:07+00:00",
+      "status": 200,
+      "sha256": "ec815e3c2dcdc6d1e18d663d96bb53dcb59102f06bfa650dafa49eff57564055",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:57:07 GMT",
+      "body_file": "ec815e3c2dcdc6d1e18d663d96bb53dcb59102f06bfa650dafa49eff57564055.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=26637723953753494609590983821269769410310964702065069430956707275020096896091&interval=max",
+      "fetched_at": "2026-12-01T17:57:08+00:00",
+      "status": 200,
+      "sha256": "2a90028362e30b318c56953d7f42278f667167ba68efa774ce586511f0edbc3a",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:57:08 GMT",
+      "body_file": "2a90028362e30b318c56953d7f42278f667167ba68efa774ce586511f0edbc3a.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://gamma-api.polymarket.com/markets/7504327",
+      "fetched_at": "2026-12-01T17:57:09+00:00",
+      "status": 200,
+      "sha256": "91a77cb405ff493c2d702dea4afbd1a8cff7c695b2895983435b16be28893a48",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": null,
+      "body_file": "91a77cb405ff493c2d702dea4afbd1a8cff7c695b2895983435b16be28893a48.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=9729953474569971602775274460461980257316315061351880431669051342232982808944&interval=max",
+      "fetched_at": "2026-12-01T17:57:10+00:00",
+      "status": 200,
+      "sha256": "8cbe63547ac1ab2301c2f5cc7a57b3b91f624b834994c3bd6050e8fcbb918f15",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:57:10 GMT",
+      "body_file": "8cbe63547ac1ab2301c2f5cc7a57b3b91f624b834994c3bd6050e8fcbb918f15.body",
+      "cache_hit": false
+    },
+    {
+      "url": "https://clob.polymarket.com/prices-history?market=101899996600919138654363638616737691168346306219817722804734857786377253564954&interval=max",
+      "fetched_at": "2026-12-01T17:57:11+00:00",
+      "status": 200,
+      "sha256": "806b5935d46016ad61c08581909faeb06c6c970b4d08731fbc07416a02d3ab92",
+      "content_type": "application/json",
+      "etag": null,
+      "last_modified": "Tue, 01 Dec 2026 17:57:11 GMT",
+      "body_file": "806b5935d46016ad61c08581909faeb06c6c970b4d08731fbc07416a02d3ab92.body",
+      "cache_hit": false
+    }
+  ],
+  "note": "Prices-history supplies paired token prices. Historical order-book depth and spread are not reconstructed."
+}
